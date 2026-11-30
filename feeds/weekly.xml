@@ -1,0 +1,727 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>每周SCI文献速览</title>
+    <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
+    <description>个人整理的神经外科、神经介入及相关领域 SCI 文献周报全文订阅源。用于阅读已发表文献的要点，不是官方期刊或学会公报。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 30 Nov 2026 21:41:00 +0800</lastBuildDate>
+    <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/weekly.xml" rel="self" type="application/rss+xml"/>
+    <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>每周SCI文献速览（2026-11-30）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-11-30</link>
+      <guid isPermaLink="false">weekly-sci-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
+      <description>本周最值得先停下来看的，是未破裂颅内动脉瘤“介入还是夹闭”的比较。日本 9 家中心登记了 3330 次治疗（介入 2473、显微手术 857）：出院时改良 Rankin 量表（mRS）升高至少 1 分的比例，介入组 2.5%、手术组 7.4%。这个数字很容易被读成“介入更安全”。但作者同时写了另一面：长期功能状态能评估的有 2633 次，若把恶化门槛从“差 1 分”提高到“差 3 分”，关联方向会翻转；介入还伴随更低的完全闭塞和更高的再治疗（校正风险比约 6 倍）。围手术期死亡（8 例）和治疗后破裂（23 例）都太少，无法比较。这和同时做手术与介入的中心很近：问题往往不是“哪一种永远更好”，而是出院时的神经功能代价、长期耐久性和再治疗之间怎么权衡，以及观察性数据能回答到哪一步。
+
+建议先读这一篇。理由有二：它是本周与神经介入/神外实践贴得最近的大样本比较；作者把限制写进了结论——非盲的本地评估、选择偏倚、随访不全，因而不能建立因果优势，也不能替某个具体患者做选择。把这篇读准，比多记一个“2.5% 对 7.4%”更重要。
+
+其余四篇可按需接着看：远端闭塞取栓加用球囊导引导管，在倾向评分匹配后仍未见独立获益，提醒不要把近端大血管的经验直接搬到远端；Tourette 的 Op-TICS 是本周证据级别最高的随机试验，但盲法期短、完成评估的只有 18 例，作者自己也说长期获益可能没被短时评估抓住；静脉窦支架对 IIH 眼科结局的汇总数字看起来漂亮，但连续指标只来自 53 项研究中的 17 项，残余压力梯度的分析还是探索性的；淀粉样蛋白与白质高信号的“协同还是并行”，在认知正常和轻度认知障碍阶段并不一样——这对理解认知下降有帮助，但白质高信号主要是小血管标记，不能直接等同于大血管狭窄伴慢性低灌注。
+
+先读这篇时需要的一个概念：恶化阈值
+
+比较两种治疗谁“更好”，取决于你把什么叫做变差。这篇登记的主要终点是出院时 mRS 升高至少 1 分——这是一把很敏感的尺子，轻微变差也会被算进去，介入组看起来明显更好。把同一批长期随访数据换成“至少差 2 分”，校正后的关联变得不显著；再换成“至少差 3 分”（更接近明显的功能丧失），点估计反而偏向手术一侧：介入组出现这类较重恶化的校正比值比为 4.27，但置信区间很宽（1.30–18.12）。这并不等于已经证明手术长期更优——选择偏倚、随访不全，以及较重恶化事件可能不多，都可能扭曲结果——但它说明：只盯着最敏感的出院终点，会把“早期神经功能代价更小”误读成“长期全面更优”。再治疗更高、完全闭塞更低，是同一枚硬币的另一面。读到这里，结论就可以落得很具体：这是一条关于权衡的观察性证据，还不是选择某一种治疗的因果依据。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-11-30）</h1>
+<p><strong>窗口：</strong> 2026-11-23 – 2026-11-30（期刊 online / 首次公开日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：日本 9 中心登记显示未破裂动脉瘤介入治疗出院时神经功能恶化更少，但长期比较随“恶化”如何定义而变化，且再治疗明显更多（Neurosurgery）；远端血管闭塞取栓中球囊导引导管并未独立改善再通或 90 天预后（JNIS）；优化后的前内侧苍白球 DBS 在严重、难治性 Tourette 综合征的双盲交叉期仍能降低抽动评分，但例数少、盲法评估只有 2 周（Lancet Neurol）；静脉窦支架成形与 IIH 患者视盘水肿消退和视野/视力改善相关，残余压力梯度更高则获益较小（JNIS）；在认知正常阶段，淀粉样蛋白与白质高信号对认知下降的联合关联大于二者相加，进入 MCI 后则各自独立起作用（Neurology）。</p>
+<h2>约一分钟概览</h2>
+<p>本周最值得先停下来看的，是未破裂颅内动脉瘤“介入还是夹闭”的比较。日本 9 家中心登记了 3330 次治疗（介入 2473、显微手术 857）：出院时改良 Rankin 量表（mRS）升高至少 1 分的比例，介入组 2.5%、手术组 7.4%。这个数字很容易被读成“介入更安全”。但作者同时写了另一面：长期功能状态能评估的有 2633 次，若把恶化门槛从“差 1 分”提高到“差 3 分”，关联方向会翻转；介入还伴随更低的完全闭塞和更高的再治疗（校正风险比约 6 倍）。围手术期死亡（8 例）和治疗后破裂（23 例）都太少，无法比较。这和同时做手术与介入的中心很近：问题往往不是“哪一种永远更好”，而是出院时的神经功能代价、长期耐久性和再治疗之间怎么权衡，以及观察性数据能回答到哪一步。</p>
+<p>建议先读这一篇。理由有二：它是本周与神经介入/神外实践贴得最近的大样本比较；作者把限制写进了结论——非盲的本地评估、选择偏倚、随访不全，因而不能建立因果优势，也不能替某个具体患者做选择。把这篇读准，比多记一个“2.5% 对 7.4%”更重要。</p>
+<p>其余四篇可按需接着看：远端闭塞取栓加用球囊导引导管，在倾向评分匹配后仍未见独立获益，提醒不要把近端大血管的经验直接搬到远端；Tourette 的 Op-TICS 是本周证据级别最高的随机试验，但盲法期短、完成评估的只有 18 例，作者自己也说长期获益可能没被短时评估抓住；静脉窦支架对 IIH 眼科结局的汇总数字看起来漂亮，但连续指标只来自 53 项研究中的 17 项，残余压力梯度的分析还是探索性的；淀粉样蛋白与白质高信号的“协同还是并行”，在认知正常和轻度认知障碍阶段并不一样——这对理解认知下降有帮助，但白质高信号主要是小血管标记，不能直接等同于大血管狭窄伴慢性低灌注。</p>
+<h3>先读这篇时需要的一个概念：恶化阈值</h3>
+<p>比较两种治疗谁“更好”，取决于你把什么叫做变差。这篇登记的主要终点是出院时 mRS 升高至少 1 分——这是一把很敏感的尺子，轻微变差也会被算进去，介入组看起来明显更好。把同一批长期随访数据换成“至少差 2 分”，校正后的关联变得不显著；再换成“至少差 3 分”（更接近明显的功能丧失），点估计反而偏向手术一侧：介入组出现这类较重恶化的校正比值比为 4.27，但置信区间很宽（1.30–18.12）。这并不等于已经证明手术长期更优——选择偏倚、随访不全，以及较重恶化事件可能不多，都可能扭曲结果——但它说明：只盯着最敏感的出院终点，会把“早期神经功能代价更小”误读成“长期全面更优”。再治疗更高、完全闭塞更低，是同一枚硬币的另一面。读到这里，结论就可以落得很具体：这是一条关于权衡的观察性证据，还不是选择某一种治疗的因果依据。</p>
+<h2>1. Neurological Outcomes After Endovascular Versus Microsurgical Treatment of Unruptured Intracranial Aneurysms: A Multicenter Registry Study</h2>
+<ul>
+<li>Neurosurgery，online 2026-11-25；<a href="https://doi.org/10.1227/neu.0000000000004304">https://doi.org/10.1227/neu.0000000000004304</a></li>
+<li>(a) 日本 9 中心回顾性登记比较未破裂颅内动脉瘤的血管内治疗（EVT）与显微手术治疗。共 3330 次治疗事件（EVT 2473、显微手术 857）。主要终点为出院时神经功能恶化（mRS 升高≥1 分）：EVT 组 2.5%，手术组 7.4%（校正 OR 0.21，95% CI 0.13–0.37）。该关联方向在预先设定的亚组中总体一致，并与治疗前 mRS 及动脉瘤大小存在交互。长期功能状态可评估者 2633 次：mRS 升高≥1、≥2、≥3 分的校正 OR 分别为 0.57（0.33–0.97）、0.94（0.47–1.96）和 4.27（1.30–18.12）。EVT 的完全闭塞更少、再治疗更多（校正 HR 6.00，95% CI 2.48–14.51）。围手术期死亡 8 例、治疗后破裂 23 例，事件过少，无法做有意义的比较。</li>
+<li>(b) 多中心注册研究的回顾性比较；主要终点为出院时 mRS 恶化，并分析 1 年以后可获得的功能评估、已知早期死亡，以及再治疗或破裂的时间。作者明确指出：评估未设盲、存在治疗选择偏倚、随访不全，观察性结果不能建立因果关系，也不能给出个体化的“更优疗法”。</li>
+<li>(c) 把未破裂动脉瘤的比较从“出院时谁更安全”推进到“长期用哪一把尺子、以及耐久性如何”。对临床最有用的不是再确认介入的早期神经功能代价较低，而是看到：长期结论随恶化阈值而变，再治疗负担真实存在，因此还不能把登记数据写成选择某一种治疗的依据。</li>
+</ul>
+<h2>2. Angiographic and clinical outcomes of endovascular thrombectomy of distal vessel occlusion using a balloon guide catheter</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-23；<a href="https://doi.org/10.1136/jnis-2026-026389">https://doi.org/10.1136/jnis-2026-026389</a></li>
+<li>(a) 在近端大血管闭塞取栓中，球囊导引导管（BGC）的作用相对清楚，但它在远端中等血管闭塞（DMVO）中是否同样有用，并不确定。本研究纳入 2018–2024 年多中心回顾队列中 245 例前循环 DMVO（M2、M3 或大脑前动脉）取栓，其中使用 BGC 58 例、未使用 187 例。使用 BGC 的患者入院 NIHSS 更低、全身麻醉更少、最后正常至穿刺时间更长。未调整比较中，首次通过效应、成功再通和 90 天良好预后（mRS 0–2）均无显著差异；多变量分析中 BGC 也不是任何预设终点的独立预测因素，入院 NIHSS 才是功能预后的主要独立预测因素。1:1 倾向评分匹配（每组 58 例；C 统计量 0.70，匹配后标准化均数差均 &lt;0.11）后，结论仍然一致。</li>
+<li>(b) 多机构回顾性队列，主要终点为 90 天 mRS 0–2，次要终点包括首次通过效应、改良首次通过效应、成功再通（mTICI≥2B 及≥2C）以及出院和 30 天 mRS 0–2。因基线不平衡，作者做了按入院 NIHSS、年龄、全身麻醉、最后正常至穿刺时间、高血压和静脉溶栓匹配的敏感性分析。可公开获取的摘要未给出各组确切的再通率和良好预后百分比，本文也不另行估算。</li>
+<li>(c) 在远端取栓适应证仍有争议的背景下，它提供的是一条克制的阴性观察：不能把近端闭塞中 BGC 的经验直接外推到 M2/M3/ACA。这不是随机试验，选择偏倚仍可能存在；作者的实践含义也写得很清楚——BGC 在 DMVO 中的位置，还需要前瞻性随机数据来澄清。</li>
+</ul>
+<h2>3. Safety and efficacy of optimised, anteromedial pallidal deep brain stimulation for severe Tourette's syndrome in the UK (Op-TICS): a single-centre, randomised, double-blind, crossover trial</h2>
+<ul>
+<li>The Lancet Neurology，online 2026-11-27（PubMed 著录 2026-11-28）；<a href="https://doi.org/10.1016/S1474-4422(26)00391-1">https://doi.org/10.1016/S1474-4422(26)00391-1</a></li>
+<li>(a) 针对严重、药物难治的 Tourette 综合征，既往靶向丘脑或内侧苍白球（GPi）的小规模随机试验结论并不一致。Op-TICS 在英国 2 家专科门诊招募成人（Yale 全球抽动严重度量表全球分 &gt;50，至少对 2 种抗精神病药反应不佳，无严重共病），在单一中心全麻植入前内侧 GPi 电极，先经过约 5.5 个月开放标签程控优化，再进入双盲交叉：随机分配先开刺激 2 周或先关刺激 2 周，两阶段之间有 1–6 天保持开刺激的清洗期。2022-08-03 至 2024-06-14 筛查 30 例，20 例接受植入（平均年龄 36.8 岁，SD 10.4；女性 7 例，35%），19 例完成优化，18 例完成盲法阶段。主要终点 Yale 总抽动评分（YGTSS-TTS）在开刺激时平均 29.2（SD 12.0），关刺激时 34.9（SD 10.4），平均降低 5.7 分（95% CI −10.8 至 −0.7；p=0.027）。3/20（15%）出现与手术无关的严重不良事件；盲法阶段不良事件为关刺激 3/18（17%）、开刺激 5/18（28%）。作者认为结果支持在经过选择的严重难治患者中使用前内侧 GPi DBS，同时也指出：更长期的临床获益，可能没有被短期设盲评估完全抓住。</li>
+<li>(b) 单中心、随机、双盲交叉试验（NCT06388291，ISRCTN17008820）。参与者、评估者和分析团队设盲，由一名未设盲的神经病学医师设定参数。主要分析按意向性治疗，纳入所有已随机者，不填补缺失的主要终点。资助方为英国国家卫生与保健研究所（NIHR）和 Boston Scientific。</li>
+<li>(c) 本周证据级别最高的新试验：在优化后再做短时开关交叉，仍看到抽动评分的统计学差异。关键边界同样清楚——完成盲法评估的只有 18 例，交叉期仅 2 周，效应绝对值中等，且有行业共同资助。它可以被理解成“在高度选择的患者中有获益信号”，而不是已经可以放宽手术指征或外推到其他靶点、其他中心的充分依据。</li>
+</ul>
+<h2>4. Ophthalmologic outcomes after venous sinus stenting for idiopathic intracranial hypertension: a systematic review and meta-analysis</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-23；<a href="https://doi.org/10.1136/jnis-2026-026478">https://doi.org/10.1136/jnis-2026-026478</a></li>
+<li>(a) 静脉窦支架成形（VSS）越来越多用于特发性颅内压增高（IIH）以保护视力，但客观的结构和功能眼科结局仍缺少完整汇总。本系统评价纳入 53 项研究，其中 17 项进入连续指标的随机效应荟萃分析。VSS 后盘周视网膜神经纤维层（pRNFL）厚度下降 112.74 µm（95% CI −162.08 至 −63.40），视野平均偏差改善 3.07 dB（1.90–4.25），最佳矫正视力改善 0.07 logMAR（−0.11 至 −0.03）；神经节细胞内丛状层厚度变化不显著。视盘水肿完全消退 89.6%，改善或消退 93.4%；视野和视力改善分别为 76.1% 和 67.8%。探索性荟萃回归显示：支架后残余压力梯度越高，pRNFL 下降越小（β −20.77 µm/mmHg，P=0.014），视盘水肿消退（OR 0.64，P=0.032）和视野改善（OR 0.73，P=0.004）的机会也更低。可公开获取的摘要未给出合并的总患者数，本文不另行估算。</li>
+<li>(b) 系统评价与随机效应荟萃分析，汇总连续眼科指标和分类结局（视盘水肿、视野、视力），并用探索性荟萃回归观察手术/血流动力学调节因素。作者强调残余梯度与结局的关联尚需前瞻性验证。</li>
+<li>(c) 把 IIH 支架的讨论从“头痛是否好转”拉回到可测量的眼科结构与功能，并指出残余压力梯度可能是一个值得在术中和随访里认真看待的变量。局限也很清楚：纳入研究多为观察性、异质性高，连续指标只来自不到三分之一的研究，回归是探索性的，因此这些比例不能当成已经确证的成功率，也不能单独据此改变个案的手术阈值。</li>
+</ul>
+<h2>5. Stage-Dependent Associations of Amyloid Pathology and White Matter Hyperintensities With Cognitive Decline Across the Clinical Continuum</h2>
+<ul>
+<li>Neurology，online 2026-11-24；<a href="https://doi.org/10.1212/WNL.0000000000218823">https://doi.org/10.1212/WNL.0000000000218823</a></li>
+<li>(a) 阿尔茨海默病病理与脑小血管病常常共存，其常用标记分别是淀粉样蛋白相关生物标志物和白质高信号（WMH）。新加坡社区与记忆门诊的 harmonization 队列（448 例，平均年龄 72.45 岁，女性 56%）和北美 ADNI（1245 例，平均年龄 72.56 岁，女性 49%）都做了 MRI、淀粉样蛋白评估（血浆磷酸化 tau 217 或淀粉样 PET）和神经心理随访。在认知正常（CN）阶段，两个队列都检测到统计上的交互：二者同时存在时，与整体认知下降的联合关联大于各自关联之和（harmonization 中淀粉样标志物 × WMH × 时间，整体认知 β=−0.042，95% CI −0.068 至 −0.016，p=0.002，记忆和执行功能方向一致；ADNI 整体认知 β=−0.081，−0.136 至 −0.026，p=0.004，记忆方向一致）。到了轻度认知障碍（MCI）阶段，交互不再出现，两个标记在多个认知域上各自独立相关。到了痴呆阶段，harmonization 中仅淀粉样标志物仍与下降相关，WMH 不再显著；ADNI 中二者都未达显著，作者认为可能与随访更短有关。</li>
+<li>(b) 两项观察性队列的纵向分析，按临床阶段分层，用线性混合效应模型同时估计淀粉样标志物与 WMH 的主效应和交互。作者说明：这是统计学交互，不一定等于生物学上的协同机制；观察性设计也不能做因果推断。</li>
+<li>(c) 它把“两种病理是相加还是相互放大”这个问题，回答成“取决于处在哪一个临床阶段”。作者提到，在理解疾病修饰治疗的反应时，也许需要同时考虑临床阶段和 WMH 负荷，但这只是解释层面的提示，不是已经可以改处方的证据。对关注慢性缺血与认知的读者，它提供的是小血管损伤与淀粉样蛋白如何在早期叠加的线索；WMH 不能直接等同于颅内外大血管狭窄伴低灌注。</li>
+</ul>
+<hr>
+<p><strong>近窗备选（未入选主五）：</strong> Nature Medicine 对 BrainGate 临床试验中皮层微电极阵列的 20 年汇总（online 2026-11-26，10.1038/s41591-026-04530-3；14 名受试者、20 套阵列、2289 次记录，平均 35.6% 的电极能记录到锋电位波形，最长随访 7.3 年仅下降约 7 个百分点，11/14 套阵列在参与期间保持有意义的运动解码）；Brain 血浆 p-tau217 随时间变化与淀粉样蛋白积累、认知下降的阶段依赖性关系（online 2026-11-26，10.1093/brain/awag418）；Neurology 步态导向物理治疗在帕金森病和非典型帕金森综合征中的 MobilityAPP 随机试验（online 2026-11-24，10.1212/WNL.0000000000218585；主要终点未显示优于标准物理治疗）；European Stroke Journal 对 INTERACT1/2 的二次分析：脑出血后使用 ACEI 与 90 天死亡或依赖降低相关，ARB 未见同等关联（online 2026-11-26，10.1093/esj/aakag146；观察性分类，混杂风险高）；Movement Disorders 抗 α-突触核蛋白抗体 TAK-341 治疗多系统萎缩的 2 期试验阴性，尽管脑脊液游离 α-突触核蛋白下降（online 2026-11-28，10.1002/mds.70624）；Annals of Neurology 针对 HML-2 的联合抗逆转录病毒治疗 ALS 非随机试验（online 2026-11-27，10.1002/ana.78414；病毒学指标下降，临床评分无显著变化）；Stroke 关于卒中后失语恢复预测因素的综述（online 2026-11-24，10.1161/STROKEAHA.126.055602）；Nature Neuroscience 海马重放厌恶经历并促进慢呼吸恢复状态（online 2026-11-27，10.1038/s41593-026-02519-2）。本周主五已覆盖未破裂动脉瘤治疗权衡、远端取栓辅助技术、功能神经外科随机证据、IIH 静脉窦支架的眼科结局，以及淀粉样蛋白与小血管标记在认知下降中的阶段依赖关系，故上述研究未再挤入主五。</p>
+<p><strong>阅读提示：</strong> 如果有人只记住未破裂动脉瘤登记里“出院时介入组恶化更少（2.5% 对 7.4%）”，忽略长期随访中把恶化门槛提高到 3 分后关联方向改变、以及再治疗风险约高 6 倍，会怎样影响你对“是不是应该更偏向介入”的判断？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-11-23）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-11-23</link>
+      <guid isPermaLink="false">weekly-sci-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate>
+      <description>本周最值得先停下来看的，是慢性硬膜下血肿的脑膜中动脉（MMA）栓塞。法国 6 中心开放标签随机试验 OTEMACS 比较“标准治疗 + 尽早 MMA 栓塞（Onyx；若手术，则在术后 5 天内完成）”与“单用标准治疗”：90 天复合终点（再手术/补救手术、残余血肿厚度 &gt;10 mm、或死亡）从 49.0% 降到 32.7%，再手术从 18.3% 降到 7.3%，死亡和严重不良事件没有明显增加。这对同时做手术和介入的中心很近：问题已不是概念新不新，而是现有证据能不能支撑把“早期辅助栓塞”写成常规路径。
+
+建议先读这一篇。理由有二：它是本周与神经介入/神外实践贴得最近的随机证据；作者把限制写得很清楚——因 DSMB 建议提前停入组，却没有越过预先设定的 Haybittle-Peto 确证界值（双侧 p&lt;0.001），主要分析还排除了无法评估终点的患者，因此 p=0.015 只是名义值，效益可能被高估，尚不能作为常规推广的确证依据。把这篇读准，比多记几组数字更重要。
+
+其余四篇可按需接着看：ESUS 抗凝在总人群再一次阴性，左房增大只是待验证的假说；晚时间窗溶栓对影像筛选后的“优异预后”有总体获益，但在已计划取栓的患者中仍不确定（这对有取栓能力的中心尤其关键）；夹闭术后随访要用三维造影来理解残余与再发；小脑刺激则提供了卒中恢复的一条远端调控线索，目前还是小鼠实验。
+
+先读这篇时需要的一个概念：提前中止和“名义 p 值”
+
+随机试验如果在中期看起来已经很好（或很差），数据安全监察委员会（DSMB）可能建议提前停入组。麻烦在于：中途多次查看数据，假阳性会被抬高。所以试验通常会预设一条很严的有效性界值。OTEMACS 用的是 Haybittle-Peto 规则，双侧 p 要小于 0.001 才算越过确证线。这次停了，但没有越过这条线，所以作者强调现在的 p=0.015 只是“名义 p 值”，不能当成已经确证阳性。提前中止还常常把效应估得偏大；主要分析只纳入“终点可评估”的患者，也可能让结果看起来比真实效益更漂亮。读到这里，结论就可以落得很具体：这是一条值得重视的信号，但还不是把早期 MMA 栓塞写成常规的充分证据。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-11-23）</h1>
+<p><strong>窗口：</strong> 2026-11-16 – 2026-11-23（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：OTEMACS 显示症状性慢性硬膜下血肿在标准治疗上尽早加做 MMA 栓塞，90 天复合不良结局与再手术更低，但试验提前中止、名义 p 值不能当作确证阳性（Lancet Neurol）；ESUS 个体数据汇总确认抗凝并不比阿司匹林更能减少复发（Lancet Neurol）；影像筛选下 4.5–24 小时静脉溶栓提高 90 天“优异预后”（mRS 0–1），对即将取栓的患者仍不确定（JNNP）；三维 DSA 下夹闭残余比过去以为的更多，完全夹闭后再发极低而残余再生长常见（JNS）；刺激对侧小脑外侧核可恢复小鼠梗死后运动皮层活动并改善行为（Brain）。</p>
+<h2>约一分钟概览</h2>
+<p>本周最值得先停下来看的，是慢性硬膜下血肿的脑膜中动脉（MMA）栓塞。法国 6 中心开放标签随机试验 OTEMACS 比较“标准治疗 + 尽早 MMA 栓塞（Onyx；若手术，则在术后 5 天内完成）”与“单用标准治疗”：90 天复合终点（再手术/补救手术、残余血肿厚度 &gt;10 mm、或死亡）从 49.0% 降到 32.7%，再手术从 18.3% 降到 7.3%，死亡和严重不良事件没有明显增加。这对同时做手术和介入的中心很近：问题已不是概念新不新，而是现有证据能不能支撑把“早期辅助栓塞”写成常规路径。</p>
+<p>建议先读这一篇。理由有二：它是本周与神经介入/神外实践贴得最近的随机证据；作者把限制写得很清楚——因 DSMB 建议提前停入组，却没有越过预先设定的 Haybittle-Peto 确证界值（双侧 p&lt;0.001），主要分析还排除了无法评估终点的患者，因此 p=0.015 只是名义值，效益可能被高估，尚不能作为常规推广的确证依据。把这篇读准，比多记几组数字更重要。</p>
+<p>其余四篇可按需接着看：ESUS 抗凝在总人群再一次阴性，左房增大只是待验证的假说；晚时间窗溶栓对影像筛选后的“优异预后”有总体获益，但在已计划取栓的患者中仍不确定（这对有取栓能力的中心尤其关键）；夹闭术后随访要用三维造影来理解残余与再发；小脑刺激则提供了卒中恢复的一条远端调控线索，目前还是小鼠实验。</p>
+<h3>先读这篇时需要的一个概念：提前中止和“名义 p 值”</h3>
+<p>随机试验如果在中期看起来已经很好（或很差），数据安全监察委员会（DSMB）可能建议提前停入组。麻烦在于：中途多次查看数据，假阳性会被抬高。所以试验通常会预设一条很严的有效性界值。OTEMACS 用的是 Haybittle-Peto 规则，双侧 p 要小于 0.001 才算越过确证线。这次停了，但没有越过这条线，所以作者强调现在的 p=0.015 只是“名义 p 值”，不能当成已经确证阳性。提前中止还常常把效应估得偏大；主要分析只纳入“终点可评估”的患者，也可能让结果看起来比真实效益更漂亮。读到这里，结论就可以落得很具体：这是一条值得重视的信号，但还不是把早期 MMA 栓塞写成常规的充分证据。</p>
+<h2>1. Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial</h2>
+<ul>
+<li>The Lancet Neurology，December 2026 期，online 2026-11-18；<a href="https://doi.org/10.1016/S1474-4422(26)00360-1">https://doi.org/10.1016/S1474-4422(26)00360-1</a></li>
+<li>(a) 法国 6 家医院纳入症状性慢性硬膜下血肿成人，比较标准治疗加早期 MMA 栓塞（Onyx 液体栓塞剂；若行手术，则在术后 5 天内完成）与单用标准治疗。2021-10-12 至 2025-03-12 共随机 247 例；9 例随机后排除，保留 238 例（女性 23.9%），其中改良意向性治疗（mITT，有可评估主要终点）214 例（栓塞 110 例、对照 104 例）。入组因 DSMB 建议提前停止，但预先设定的 Haybittle-Peto 有效性界值（双侧 p&lt;0.001）并未越过。90 天复合终点在栓塞组 36/110（32.7%）、对照组 51/104（49.0%），绝对风险差 −16.31 个百分点（95% CI −29.32 至 −3.30），名义 p=0.015。再手术 8/110（7.3%）对 19/104（18.3%）。90 天死亡 5/110（4.5%）对 4/104（3.8%）。与操作相关的严重不良事件 10/110（9.1%）对 9/104（8.7%）；栓塞组有 6/110（5.5%）出现一过性栓塞相关不良事件，无栓塞相关死亡或缺血性卒中。</li>
+<li>(b) 多中心、开放标签、结局评估设盲的随机对照试验（NCT04742920）。主要疗效终点为 90 天复合结局（再手术或补救手术、残余血肿厚度 &gt;10 mm、或死亡），主要安全性终点为 90 天全因死亡。主要分析在 mITT 人群中进行（随机且主要终点可评估）；安全性按随机分配分析。资助方为 Medtronic 与蒙彼利埃大学医学中心。</li>
+<li>(c) 把“早期辅助 MMA 栓塞”直接接到再手术和复合临床终点上，是本周对神经介入实践最贴近的随机证据。关键突破不在于再报一次阳性趋势，而在于作者明确写出：提前中止未越过确证界值、排除不可评估终点可能高估效益，因而名义 p 值不能当作确证阳性，常规采用前还需要更多确认。开放标签、复合终点里包含影像厚度、以及行业资助，解读时也需要一并看到。</li>
+</ul>
+<h2>2. Anticoagulants compared with aspirin in patients with embolic strokes of undetermined source: an individual participant data meta-analysis of randomised trials</h2>
+<ul>
+<li>The Lancet Neurology，online 2026-11-20；<a href="https://doi.org/10.1016/S1474-4422(26)00366-2">https://doi.org/10.1016/S1474-4422(26)00366-2</a></li>
+<li>(a) 汇集 4 项比较直接口服抗凝药（DOAC）与阿司匹林治疗 ESUS 的随机试验，共 13 970 例（平均年龄 66 岁，女性 39.3%；DOAC 6989 例，阿司匹林 6981 例）。复发卒中风险相近：抗凝组 4.6/100 人年，阿司匹林组 4.8/100 人年（校正 HR 0.94，95% CI 0.78–1.14），研究间异质性很低（I²=5%）。大出血也无显著差别（1.6 对 1.1/100 人年；校正 HR 1.19，95% CI 0.52–2.73），但这条终点存在明显异质性（I²=79%）。作者提到，在左房增大的 ESUS 患者中，抗凝可能有获益信号，但属于假说生成，需专门试验验证。</li>
+<li>(b) 系统评价与个体参与者数据（IPD）荟萃分析（PROSPERO CRD42025644724）。检索 2014-04-01 至 2025-03-01 的 MEDLINE 与 Scopus，向符合条件试验的主要研究者索取个体数据；在各试验内先估计效应，再以随机效应模型汇总，并对预先指定协变量做校正。主要终点为复发卒中与大出血。</li>
+<li>(c) 把既往单试验里并不一致的亚组线索放到同一套个体数据里重估：总人群再一次明确阴性，不支持把 ESUS 一律换成抗凝；左房增大被单独标成待验证假说，而不是已经可以改变处方的依据。大出血终点异质性高，合并的“无显著差别”也不能理解成已经排除出血代价。</li>
+</ul>
+<h2>3. Extended window thrombolysis (4.5–24 hours) in acute ischaemic stroke: a systematic review and meta-analysis of randomised controlled trials</h2>
+<ul>
+<li>Journal of Neurology, Neurosurgery &amp; Psychiatry，online 2026-11-18；<a href="https://doi.org/10.1136/jnnp-2026-339416">https://doi.org/10.1136/jnnp-2026-339416</a></li>
+<li>(a) 汇总 8 项随机试验、2548 例发病或最后正常 4.5–24 小时的缺血性卒中（平均年龄 67.7 岁，中位 NIHSS 9.5；除 1 项外均用组织不匹配影像筛选），比较阿替普酶或替奈普酶静脉溶栓与标准治疗/安慰剂。静脉溶栓提高 90 天优异预后（mRS 0–1：OR 1.45，95% CI 1.23–1.72，p&lt;0.0001），也提高早期神经功能改善（OR 1.59，95% CI 1.02–2.46，p=0.04）；但 90 天良好预后（mRS 0–2）未达显著（OR 1.27，95% CI 0.96–1.67，p=0.10）。症状性颅内出血升高（3% 对 1.2%；OR 2.2，95% CI 1.17–4.13，p=0.01），90 天死亡几乎相同（10% 对 9.8%；OR 1.01，95% CI 0.77–1.32）。主要终点上，按是否允许取栓、按溶栓药物划分的亚组交互均未达到 p&lt;0.05，但作者认为检验力不足；次要终点的探索分析提示，在实际接受取栓的患者中获益可能减弱，需谨慎看待。作者的实践含义写得很克制：证据更支持在有不匹配影像、且不适合或无法取栓时，把静脉溶栓窗开到 24 小时；取栓前晚时间窗溶栓仍需专门试验。纳入试验以亚洲、尤其中国居多，按地区未见效应修饰，但非亚洲估计较不稳；允许取栓且取栓比例最高的 TIMELESS、ETERNAL-LVO、CHABLIS T-II 在各自主要终点上均为中性。近期 TRACE-5（允许取栓、含基底动脉）因缺少该时间窗的个体数据未纳入。</li>
+<li>(b) 基于试验水平汇总数据的随机效应荟萃分析（PROSPERO CRD420261356162），并纳入 1 项试验的患者水平数据；主要终点为 90 天 mRS 0–1，次要终点包括早期神经功能改善、mRS 0–2 及安全性。预先设定按“是否允许取栓”和溶栓药物做亚组分析，并用试验序贯分析（TSA）评估累计信息量是否足够。</li>
+<li>(c) 把晚时间窗溶栓从“单项试验结果不一”推进到更完整的总体估计，并对有取栓能力的中心给出清晰边界：总体优异预后获益较扎实（TSA 也提示不太像信息量不足造成的假阳性），但不能把结论直接搬到“取栓前常规溶栓”。对华山这类取栓可及的中心，更该记住的是“不适合/无法取栓且有不匹配影像”这一适用场景，以及 mRS 0–2 并未显著、出血代价真实存在。</li>
+</ul>
+<h2>4. Risk of recurrence and remnant growth of clipped intracranial aneurysms in the era of 3D digital subtraction angiography: a systematic review and meta-analysis</h2>
+<ul>
+<li>Journal of Neurosurgery，online 2026-11-20；<a href="https://doi.org/10.3171/2026.5.JNS251416">https://doi.org/10.3171/2026.5.JNS251416</a></li>
+<li>(a) 以三维 DSA 为参照，重新估计夹闭后残余、残余生长和再发。筛到 2024-04-11，最终纳入 38 项研究。三维 DSA 下残余比例约 23.5%（95% CI 19%–28.7%）。二维 DSA 漏诊残余的假阴性率整体 51.7%（95% CI 38.6%–64.6%），对 &lt;2 mm 残余更高达 78.9%（95% CI 65.5%–88.1%）。破裂动脉瘤出现残余的相对风险约为未破裂的 2 倍（RR 2.0，95% CI 1.4–2.9）。不完全夹闭后再发 21.5%（95% CI 13.4%–32.6%），完全夹闭后仅 0.7%（95% CI 0.2%–2.3%），相对风险约 15.7 倍（95% CI 7.5–32.7）。再发与破裂与否、残余大小、性别、年龄未见明确关联。作者的概括是：完全夹闭后再发极低甚至可忽略，而平均每 4 到 5 个残余中就有 1 个会再生长。</li>
+<li>(b) 系统评价与荟萃分析；用混合效应逻辑回归（各研究随机截距）估计比例和风险比，并以三维 DSA 为金标准计算二维 DSA 的假阴性率。</li>
+<li>(c) 核心不是“夹闭会不会复发”这一旧问题，而是指出既往很多风险估计建立在会漏掉小残余的二维造影上，因而把“没看见残余”和“真正夹全”混在一起。对临床随访的直接含义是：评价夹闭质量应看三维造影；一旦确认完全夹闭，再发风险很低；若有残余，则需要更认真的个体化随访。局限在于纳入研究的异质性和随访定义并不完全统一，不能把 21.5% 理解成每一个残余的固定概率。</li>
+</ul>
+<h2>5. Cerebellar optogenetic stimulation restores motor cortex activity and behaviour after stroke</h2>
+<ul>
+<li>Brain，online 2026-11-21；<a href="https://doi.org/10.1093/brain/awag396">https://doi.org/10.1093/brain/awag396</a></li>
+<li>(a) 在小鼠短暂性大脑中动脉闭塞后，对清醒、行为中的动物做患侧初级运动皮层第 V 层神经元的纵向钙成像（n=13），并在卒中后第 5–14 天光遗传刺激对侧小脑外侧核（齿状核，CaMKII 驱动的 Channelrhodopsin-2），观察到第 28 天。卒中后亚急性期，患侧运动皮层群体活动下降：钙峰频率（p&lt;0.001）和幅度（p=0.004）均降低；第 6 天频率与病灶体积密切相关（r²=0.88，p&lt;0.001），第 9 天幅度也与病灶体积相关（r²=0.39，p=0.022）。小脑刺激提高频率（p=0.017）和幅度（p&lt;0.001），并改善转杆平衡行为（p=0.027）。更关键的是：刺激后运动皮层活动不再随病灶体积而下降，相当于把恢复轨迹从“伤得有多重”里解耦出来。未刺激动物中，早期皮层功能连接密度能预测长期行为（r²=0.50，p=0.033），刺激后这一关系消失；刺激还保留了更高比例的中等活动神经元（p=0.029）。</li>
+<li>(b) 实验性卒中模型 + 清醒状态下的单光子钙成像，比较刺激与未刺激卒中小鼠的群体神经活动和转杆行为，并分析活动指标与病灶体积、早期网络密度的关系。</li>
+<li>(c) 把“刺激齿状核–丘脑–皮层通路”从行为改善进一步推到细胞分辨率的皮层群体动力学：不仅可以抬高活动，还能让恢复不完全取决于梗死体积。这与临床上探索小脑刺激促进卒中恢复的方向相关，但本实验是小鼠光遗传、样本很小，不能外推为临床刺激方案，也不能据此改变康复或手术决策。</li>
+</ul>
+<hr>
+<p><strong>近窗备选（未入选主五）：</strong> JNS 放射诱导与散发性脑海绵状血管瘤出血风险比较（online 2026-11-20，10.3171/2026.5.JNS26515；XRT-CCM 仅 16 例，放射与症状性出血相关，但生存分析中放射与出血时间关联不显著）；JNS 髓内脊髓 AVM 五型分类及手术策略（online 2026-11-20，10.3171/2026.6.JNS26183）；JNIS 单中心桡动脉/股动脉入路治疗颅内动脉瘤回顾（online 2026-11-19，10.1136/jnis-2025-024498）；Neurosurgery 用微调大语言模型从入院记录预测缺血性卒中功能预后（online 2026-11-19，10.1227/neu.0000000000004298）；Lancet Neurol 口服依达拉奉（FNP122）治疗 ALS 的 3 期阴性试验 ADORE（December 2026 期，PubMed/online 2026-11-18，10.1016/S1474-4422(26)00336-4）；Nature 衰老与阿尔茨海默病下丘脑体积与细胞类型图谱 HypoAD（online 2026-11-18，10.1038/s41586-026-11305-w）；Nature Medicine 西方人群世代认知储备与痴呆发病率下降（online 2026-11-17，10.1038/s41591-026-04759-y）；Cell 5 例多发性硬化 CD19 CAR-T 的中枢免疫重塑早期观察（online 2026-11-19，10.1016/j.cell.2026.10.044）。本周主五已覆盖慢性硬膜下血肿介入、ESUS 二级预防、晚时间窗溶栓、动脉瘤夹闭随访与卒中恢复的基础机制，故上述研究未再挤入主五。</p>
+<p><strong>阅读提示：</strong> 如果有人只记住 OTEMACS 的“再手术少了、p=0.015”，忽略作者写明的提前中止（未越过 p&lt;0.001 确证界值）和“只分析终点可评估者”，会怎样影响你对“是否把早期 MMA 栓塞写成常规”的判断？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-11-16）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-11-16</link>
+      <guid isPermaLink="false">weekly-sci-2026-11-16</guid>
+      <pubDate>Mon, 16 Nov 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：ANGEL-REBOOT 事后分析显示 ICAS-LVO 取栓后残余狭窄与 1 年靶血管卒中复发相关、补救成形/支架或经此路径起作用（JNIS）；急性串联病变紧急颈动脉支架后即刻双抗并不增加出血、复合不良结局更低（JNIS）；ENCHANTED2/MT 探索性分析提示取栓后再灌注后强化降压主要损害男性预后（Neurology）；成人缺血型烟雾病伴 misery perfusion 行间接血管重建后脉络膜周围室吻合可消退（Neurosurgery）；标准 CTP 推算的代谢核心/半暗带可减少早期“幽灵核心”高估（Stroke）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-11-16）</h1>
+<p><strong>窗口：</strong> 2026-11-09 – 2026-11-16（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：ANGEL-REBOOT 事后分析显示 ICAS-LVO 取栓后残余狭窄与 1 年靶血管卒中复发相关、补救成形/支架或经此路径起作用（JNIS）；急性串联病变紧急颈动脉支架后即刻双抗并不增加出血、复合不良结局更低（JNIS）；ENCHANTED2/MT 探索性分析提示取栓后再灌注后强化降压主要损害男性预后（Neurology）；成人缺血型烟雾病伴 misery perfusion 行间接血管重建后脉络膜周围室吻合可消退（Neurosurgery）；标准 CTP 推算的代谢核心/半暗带可减少早期“幽灵核心”高估（Stroke）。</p>
+<h2>1. Postprocedural residual stenosis and 1-year stroke recurrence in acute intracranial atherosclerotic occlusion: a post-hoc analysis of ANGEL-REBOOT</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-10；<a href="https://doi.org/10.1136/jnis-2026-026166">https://doi.org/10.1136/jnis-2026-026166</a></li>
+<li>(a) 对 ANGEL-REBOOT 试验中完成 1 年随访的急性颅内动脉粥样硬化性大血管闭塞（ICAS-LVO）取栓患者 306 例做事后分析（中位年龄 62 岁，女性 25.2%）。1 年靶血管卒中复发 26 例（8.5%）。术后残余狭窄每增加 1 个单位，复发风险升高（HR 1.03，95% CI 1.01–1.05，P=0.003）。限制性立方样条提示非线性：风险随残余狭窄上升至某拐点（HR 1.05，95% CI 1.02–1.08），之后维持在较高水平但不再继续显著攀升（HR 0.95，95% CI 0.85–1.06）。探索性中介分析显示，补救血管成形或支架（BAOS）可能部分通过降低残余狭窄减少复发（间接效应 βind=−0.060，95% CI −0.128 至 −0.0003，P=0.049）。</li>
+<li>(b) 随机对照试验的事后分析（NCT05122286）；LASSO-Cox 筛选复发相关变量，Cox 模型结合限制性立方样条看剂量–反应，再用自助法中介分析评估 BAOS 是否经残余狭窄起作用。</li>
+<li>(c) 把“取栓后还剩多少狭窄”接到 1 年靶血管再发这一临床硬终点，并为“为什么要做补救成形/支架”提供机制性解释，贴近国内 ICAS-LVO 实践。局限：事后、假设生成，拐点阈值未在摘要中给出可直接套用的数值，外推需前瞻验证。</li>
+</ul>
+<h2>2. Safety and efficacy of emergent dual antiplatelet therapy after carotid stenting in acute ischemic stroke with tandem lesions</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-10；<a href="https://doi.org/10.1136/jnis-2026-026235">https://doi.org/10.1136/jnis-2026-026235</a></li>
+<li>(a) 加泰罗尼亚人群队列纳入 2017-01 至 2023-03 因动脉粥样硬化性串联病变接受取栓并紧急颈动脉支架（eCAS）的 297 例成人（平均年龄 70.6±10.3 岁），其中 86 例（29.0%）术中/围术期即刻启用双抗（DAPT），其余为单抗或不用抗血小板。主要复合终点（症状性颅内出血或 30 天死亡）在 DAPT 组更低（10.5% vs 25.6%；校正 OR 0.41，95% CI 0.18–0.94，P=0.035）；90 天 mRS 序次移位也更好（common OR 1.94，95% CI 1.19–3.15，P=0.008）。任何出血转化（aOR 0.71，95% CI 0.37–1.34）与 72 小时内急性支架内血栓（10.5% vs 7.1%，P=0.336，事件数不足做校正分析）无显著差别。24 小时内用上 DAPT 的患者中，即刻启用与推迟启用结局相近。</li>
+<li>(b) 人群为基础的观察性研究；用逆概率治疗加权（IPTW）校正混杂，比较即刻 DAPT 与其他抗血小板方案。</li>
+<li>(c) 针对 eCAS 后“立刻双抗会不会出血”这一术中决策痛点，给出较大真实世界证据：复合不良结局更低、功能更好，未看到出血转化或支架血栓的显著代价。局限：观察性，残余混杂无法排除，支架血栓分析检验力不足，不能替代随机试验。</li>
+</ul>
+<h2>3. Sex Differences in Blood Pressure Dynamics and Outcomes After Endovascular Thrombectomy</h2>
+<ul>
+<li>Neurology，online 2026-11-09；<a href="https://doi.org/10.1212/WNL.0000000000218703">https://doi.org/10.1212/WNL.0000000000218703</a></li>
+<li>(a) 对中国 44 家中心 ENCHANTED2/MT 随机试验的探索性二次分析：816 例大血管闭塞取栓成功、再灌注后 3 小时内收缩压仍高的成人（平均年龄 67.6±12.0 岁，女性 38%）。强化降压在男性与更差的 90 天 mRS 相关（校正 common OR 1.91，95% CI 1.29–2.83），女性接近无效（acOR 0.94，95% CI 0.56–1.57；两组 acOR 比值 0.49，95% CI 0.26–0.94）。随机后平均收缩压每高 5 mmHg，男性 90 天功能更差（acOR 1.11，95% CI 1.03–1.20），女性未见明确不良关联（acOR 0.95，95% CI 0.85–1.05）。收缩压变异性的性别差异较弱、不一致。</li>
+<li>(b) 多中心、开放标签、盲法终点 RCT（NCT04140110）的探索性二次分析；用位置–尺度混合效应模型估计再灌注后 72 小时个体平均血压轨迹与短期变异，再以性别作为效应修饰因子，评估平均血压、变异性及强化 vs 标准降压与 90 天 mRS 的关联。</li>
+<li>(c) 在“取栓成功后要不要强化降压”仍有争议的背景下，提示策略效应可能因性别而异，且主要信号来自男性。贴近国内多中心 RCT 数据。作者明确为假设生成，需在预先设计的研究中验证，尚不能据此制定分性别降压方案；关联也可能部分反映基线临床与血管特征差异，而非单纯生物学性别。</li>
+</ul>
+<h2>4. Regression of Periventricular Anastomosis After Indirect Revascularization in Adult Ischemic Moyamoya Disease With Misery Perfusion</h2>
+<ul>
+<li>Neurosurgery，online 2026-11-09；<a href="https://doi.org/10.1227/neu.0000000000004290">https://doi.org/10.1227/neu.0000000000004290</a></li>
+<li>(a) 纳入 2011–2024 年因成人缺血型烟雾病伴 misery perfusion 接受间接血管重建的 87 例患者、108 个半球。术后 1 年用 MRA 与动脉自旋标记（ASL）评估侧支与脑室周围吻合（PA）及脑血流量。良好术后侧支见于 70.4% 的半球，并与 PA 消退相关；脉络膜型 PA（CHO-PA）完全消退在多变量分析中与更好的术后侧支独立相关（OR 4.17，95% CI 1.55–12.11，P=0.005）。RNF213 p.R4810K 变异与 CHO-PA 消退相关。长期随访中，源自残留 PA 的再出血很少见（0.57%/人年）。</li>
+<li>(b) 单病种临床队列；术前及术后 1 年 MRA+ASL；分析术后侧支、PA 消退与年龄、ASL-CBF、RNF213 p.R4810K 等基线因素的关联，并记录长期出血事件。</li>
+<li>(c) 把间接重建后的侧支质量直接接到出血高危的脑室周围（尤其脉络膜）吻合消退，且对象是伴 misery perfusion 的成人缺血型烟雾病，贴近慢性大血管低灌注与侧支重建这条线。RNF213 变异提供了可能的遗传修饰线索。局限：观察性，PA 消退是否真正降低远期出血仍需更长随访；摘要未给出各型 PA 消退的详细比例。</li>
+</ul>
+<h2>5. Mapping the Metabolic Penumbra From Standard CT Perfusion: CTP-Derived CMRO₂/OEF Estimates Versus CBF/Tmax</h2>
+<ul>
+<li>Stroke，online 2026-11-12；<a href="https://doi.org/10.1161/STROKEAHA.126.056543">https://doi.org/10.1161/STROKEAHA.126.056543</a></li>
+<li>(a) 单中心回顾纳入前循环大血管闭塞、行取栓、有入院 CTP 及约 48 小时 DWI 的连续病例 227 例（中位年龄 70 岁，男性 46%；中位发病至 CTP 108 分钟；162 例再通）。用预先设定的相对脑氧代谢率（rCMRO₂）与氧摄取分数（OEF）阈值定义代谢核心/半暗带，对照传统 rCBF≤30% 与 Tmax≥6 s。rCMRO₂≤30% 对核心的高估明显小于 rCBF≤30%（偏倚 +2.6 mL vs +20.0 mL，Dice 0.20 vs 0.18，均 P&lt;0.001），在时间验证中可重复；但超过 10 mL 的低估更常见（17% vs 6%）。rCBF 误差随发病至再通时间延长而减小（ρ=−0.30），rCMRO₂ 则几乎不受此影响（ρ=0.01）。在 65 例未再通患者中，相对 OEF≥125% 在偏倚与 Dice 上优于 Tmax。代谢模型对 48 小时病灶体积的解释更好（交叉验证 R² 0.32 vs 0.22，P=0.002），且仅代谢模型在临床协变量之外改善了 24 小时与出院 NIHSS 预测。</li>
+<li>(b) 回顾性单中心队列（2015-10 至 2025-10 取栓数据库中筛选）；将两种影像模型（核心与半暗带体积）加入临床协变量，用线性回归预测 48 小时病灶体积、用 ANCOVA 预测 NIHSS，并以嵌套 F 检验与成对自助法比较交叉验证 R²。</li>
+<li>(c) 不另做特殊扫描，从常规 CTP 估计代谢核心/半暗带，针对早期就诊者“幽灵核心”（ghost core）高估这一取栓决策痛点，并更好地解释最终梗死与早期神经功能。局限：单中心回顾，入组仅 227/3011 例取栓患者，选择偏倚难免；Dice 绝对值仍偏低，临床能否据此改变选择仍需前瞻验证。</li>
+</ul>
+<hr>
+<p><strong>近窗备选（未入选主五）：</strong> JNIS 四中心 pRELAX 支架回撤治疗动脉瘤性蛛网膜下腔出血后血管痉挛（pRELACSS，online 2026-11-10，10.1136/jnis-2026-026232；115 段中 50.4% 为远端，即刻造影成功 83.5%，无再治疗，但 80% 随后用了动脉内扩血管药）；JNIS 16 中心 CONDOR 幕下硬脑膜动静脉瘘栓塞（online 2026-11-10，10.1136/jnis-2026-025812；119 例栓塞，成功 66%、完全闭塞 59%，永久神经功能缺损 6%，低于显微手术的治愈率 90% 且永久病残高于手术的 2%）；Neurology 取栓前 MRI 出血性梗死与转化及预后（online 2026-11-10，10.1212/WNL.0000000000218742）；Stroke Andexanet 治疗 FXa 抑制剂相关出血后血栓与死亡预测因素的 ANNEXA-I/4 汇总（online 2026-11-13，10.1161/STROKEAHA.125.053981）；Stroke 亚急性期 1 Hz rTMS 预防痉挛的假刺激对照 RCT（online 2026-11-12，10.1161/STROKEAHA.126.055772）；Brain 74 个欧洲为主三联体扩展烟雾病遗传谱（online 2026-11-11，10.1093/brain/awag393）；JAMA Neurology KV7 开放剂 azetukalner 治疗局灶性癫痫的 3 期 RCT（online 2026-11-09，10.1001/jamaneurol.2026.4141）；J Neurosurg 多中心术前 MRI 机器学习预测脑膜瘤分级（online 2026-11-13，10.3171/2026.5.JNS252856）。本周主五已覆盖 ICAS 取栓、串联支架抗血小板、取栓后血压、慢性低灌注重建与灌注影像，故血管痉挛新技术、dAVF、癫痫 RCT 与基础遗传/肿瘤影像未再挤入主五。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-11-09）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-11-09</link>
+      <guid isPermaLink="false">weekly-sci-2026-11-09</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：术前 CTA 颈段曲率可分层前循环取栓再通失败风险（阈值约 11.6）（Stroke）、新一代 BOBBY 球囊导引导管前瞻多中心 STRAIT 研究显示高再通与良好安全性（JNIS）、Pipeline Shield 术后约 3 个月停用双抗并不增加缺血事件（JNIS）、囊内血流干扰装置在说明书内外位置的真实世界出院安全性相近（J Neurosurg）、终身雌激素暴露与老年女性更低的小血管病负荷及更好的白质完整性相关（Neurology）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-11-09）</h1>
+<p><strong>窗口：</strong> 2026-11-02 – 2026-11-09（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：术前 CTA 颈段曲率可分层前循环取栓再通失败风险（阈值约 11.6）（Stroke）、新一代 BOBBY 球囊导引导管前瞻多中心 STRAIT 研究显示高再通与良好安全性（JNIS）、Pipeline Shield 术后约 3 个月停用双抗并不增加缺血事件（JNIS）、囊内血流干扰装置在说明书内外位置的真实世界出院安全性相近（J Neurosurg）、终身雌激素暴露与老年女性更低的小血管病负荷及更好的白质完整性相关（Neurology）。</p>
+<h2>1. Preprocedural Curvature Assessment Can Stratify Recanalization Risk Before Device Selection in Mechanical Thrombectomy</h2>
+<ul>
+<li>Stroke，online 2026-11-03；<a href="https://doi.org/10.1161/STROKEAHA.126.055838">https://doi.org/10.1161/STROKEAHA.126.055838</a></li>
+<li>(a) 单中心 160 例前循环大血管闭塞取栓，用术前 CTA 三维血管中心线计算颈段曲率（均值 9.80±2.85）。成功再通（最终 mTICI≥2b）总体 86%，按曲率三分位分别为低 91%、中 93%、高 75%（P=0.017）。曲率每增加 1 个单位，再通失败的校正 OR 为 1.21（95% CI 1.02–1.43）；ROC 阈值 &gt;11.54 时，高危组校正 OR 达 5.10（95% CI 1.88–13.84）。中位颅内到位时间 24 分钟（IQR 17–32），与曲率无相关（ρ=0.054）。</li>
+<li>(b) 回顾性单中心队列；多变量回归校正年龄、入院 NIHSS、一线器械与入路；并用随机森林 / 梯度提升及 SHAP 解释特征重要性，曲率是主导预测因子（SHAP 峰值约 11.65）。</li>
+<li>(c) 把术者口中的“迂曲难穿”落成术前 CTA 可重复计算的曲率阈值，有望在选择球囊导引导管、远端通路或联合技术前做风险分层。局限：单中心回顾，并未真正按曲率改变器械选择，外推需多中心验证。</li>
+</ul>
+<h2>2. Performance of the new generation BOBBY balloon guide catheter for endovascular treatment of acute ischemic stroke: results of the prospective, multicentric STRAIT study</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-06；<a href="https://doi.org/10.1136/jnis-2026-025301">https://doi.org/10.1136/jnis-2026-025301</a></li>
+<li>(a) 德、瑞 9 中心前瞻入组前循环 LVO 171 例（中位年龄 73 岁，中位 NIHSS 15；计划 270 例，中期分析达标后提前结束）。独立核心实验室判定最终成功再通（TICI 2b–3）94.7%，改良首次通过效应 63.1%，中位手术时间 51 分钟。无器械故障相关严重不良事件；研究者报告的症状性颅内出血为 0%；90 天良好功能（mRS≤2 或回至病前 mRS）65.2%，死亡 8.5%。98.8% 可送达目标颈动脉，56.1% 头端可放到颅底或以上。</li>
+<li>(b) 前瞻、单臂、核心实验室阅片、独立 CEC 裁决不良事件的上市后多中心观察研究（NCT05361187）；纳入远段 ICA 至近端 M2、发病至穿刺≤8 小时、NIHSS≥5、ASPECTS≥6。</li>
+<li>(c) 在 PROTECT-MT 对老一代球囊导引导管提出安全性质疑之后，STRAIT 为新一代大内腔、更易追踪的 BGC 提供了前瞻真实世界对照：高再通、低 sICH、可接受的时间指标。局限：无对照、同意多在术后、非连续入组、提前终止，不能直接反驳 RCT。</li>
+</ul>
+<h2>3. Three-month versus prolonged dual antiplatelet therapy after pipeline flow diversion with shield technology: a multicenter registry analysis</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-11-04；<a href="https://doi.org/10.1136/jnis-2026-026093">https://doi.org/10.1136/jnis-2026-026093</a></li>
+<li>(a) 汇总 PFLEX、SHIELD、INSPIRE-A 三个上市后注册，最终 721 例未破裂动脉瘤接受 Pipeline Shield 或 PED Vantage 021：约 3 个月 DAPT（76–104 天）172 例，延长 DAPT（≥105 天）549 例。以第 75 天为界标，此后任何缺血性卒中 1.2%（2/172）vs 0.5%（3/549），校正 P=0.23；大出血 0.0% vs 0.9%，校正 P=0.23。探索性分析见出血多发生在仍用 DAPT 期间，缺血/血栓事件在用药中与停药后都有、停药后未见明显抬升。6 个月完全闭塞 70.2% vs 64.9%，12 个月 78.2% vs 73.5%，组间无显著差别。</li>
+<li>(b) 前瞻注册数据的回顾性分析；独立临床事件委员会裁决；用倾向评分分位数校正年龄、性别、植入枚数、房颤等基线与动脉瘤特征。排除了破裂急性期、单抗、DAPT≤75 天以及已召回的 Vantage 027。</li>
+<li>(c) 针对目前使用最广的 Shield 表面修饰 Pipeline，给出“约 3 个月停双抗并不增加缺血”的器械特异性证据，呼应日常缩短 DAPT 的讨论。局限：观察性、事件率很低、检验力有限，23% 延长组停药日期需用末次随访填补，结果不宜外推到其他血流导向装置。</li>
+</ul>
+<h2>4. Real-world safety of intrasaccular flow disruption for unruptured cerebral aneurysms: a multicenter analysis of on-label versus off-label aneurysm location treatment in the NeuroVascular Quality Initiative–Quality Outcomes Database registry</h2>
+<ul>
+<li>Journal of Neurosurgery，online 2026-11-06；<a href="https://doi.org/10.3171/2026.6.JNS26202">https://doi.org/10.3171/2026.6.JNS26202</a></li>
+<li>(a) NVQI-QOD 注册中 401 例未破裂动脉瘤行囊内血流干扰（IFD，主要为 WEB）：说明书适应证位置 329 例（82%），超适应证位置 72 例（18%）。平均年龄 64.6 岁，on-label 瘤体略大（最大径 6.9 mm vs 6.2 mm）。出院 mRS≤2 为 94.1% vs 97.5%（P=0.615）；任何术中并发症 3.6% vs 2.8%；出院 Raymond-Roy 1 级 54.1% vs 56%。平均随访 512 天；倾向评分匹配各 68 例后，主要与次要终点仍无显著差异。末次随访闭塞因缺失数据未能分析。</li>
+<li>(b) 多中心前瞻质量注册；先直接比较，再用倾向评分匹配复核出院功能、术中并发症与即刻闭塞。</li>
+<li>(c) 迄今最大前瞻注册支持 IFD 在说明书内外位置的出院安全性相近，对宽颈分叉以外的“超适应证”使用有实务参考。局限：长期闭塞与疗效数据不足，安全性不能等同于远期有效性。</li>
+</ul>
+<h2>5. Reproductive Lifespan and Hormonal Therapy in Relation to Later-Life Neurovascular Health in Community-Dwelling Older Women</h2>
+<ul>
+<li>Neurology，online 2026-11-04；<a href="https://doi.org/10.1212/WNL.0000000000218706">https://doi.org/10.1212/WNL.0000000000218706</a></li>
+<li>(a) 哥德堡 H70-1944 出生队列中 352 名认知正常的 70 岁女性接受脑 MRI（其中 205 人有 5 年随访影像）。更长的生殖年限与更低的脑小血管病（SVD）负荷相关（SVD≥2 的 OR 0.92，95% CI 0.86–0.99），效应主要来自较晚绝经。围绝经/绝经后激素治疗（MHT）与更少的血管周围间隙、微出血及更高的白质分数各向异性（FA）相关（SVD≥2 的 OR 0.41；FA β=0.28）；口服避孕药与 MHT 都用过的女性 FA 最高（β=0.45，95% CI 0.12–0.78）。仅在 APOE-ε4 携带者中，MHT 与 AD 易损区皮质更厚相关（β=0.38）。5 年随访中皮质厚度与 WMH 体积轨迹未见明确组间差异。</li>
+<li>(b) 人群队列；内源性暴露用生殖年限（绝经/卵巢切除年龄−初潮年龄），外源性暴露为口服避孕药与 MHT 的曾经使用；结局包括 STRIVE 标准的 SVD 复合评分、DTI-FA 与 AD cortical signature；线性/多项逻辑回归及混合效应模型，并按 APOE-ε4 分层。</li>
+<li>(c) 把终身雌激素暴露接到晚发脑血管完整性（SVD、微出血、白质微结构），为女性脑衰老中的血管路径提供影像学证据，也贴近慢性低灌注/认知研究方向。局限：观察性、暴露靠回顾自评、缺少制剂/剂量/启动时机，不能直接指导是否启动激素治疗；认知结局仍待后续研究。</li>
+</ul>
+<hr>
+<p><strong>近窗备选（未入选主五）：</strong> Stroke 经颅磁刺激运动诱发电位变异性预测卒中后运动恢复（online 2026-11-03，10.1161/STROKEAHA.126.056786）；Stroke 亚急性期非步行患者轻强度活动与一月内独立步行（online 2026-11-04，10.1161/STROKEAHA.126.056467）；Stroke 卒中遗传学临床影响综述（online 2026-11-06，10.1161/STROKEAHA.126.051399，综述未作主选）；J Neurosurg 职业摔跤手反复轻型颅脑损伤相关中脑外侧被盖进行性病变（online 2026-11-06，10.3171/2026.6.JNS252700）；J Neurosurg Pediatr 儿童脑 AVM 25 年单中心治疗经验（online 2026-11-06，10.3171/2026.5.PEDS26103）；Nat Neurosci 人类视觉皮层单神经元快速学习编码（online 2026-11-04，10.1038/s41593-026-02496-6）及五中心裸盖菇素小鼠行为重复研究（online 2026-11-02，10.1038/s41593-026-02500-z）。本周已有两篇取栓/导管与两篇动脉瘤介入研究，故上述康复、儿科、基础感知/精神药理及综述未再挤入主五。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-11-02）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-11-02</link>
+      <guid isPermaLink="false">weekly-sci-2026-11-02</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：DISTAL 二次分析用 TabPFN 预测 MeVO/远端闭塞早期优良结局并揭示 EVT 异质性（Stroke）、OPTICH 前瞻多中心 ASL 近乎排除 ICH 动静脉分流（Neurology）、复杂 MCA 动脉瘤搭桥 10 年单中心 82 例+文献综述（J Neurosurg）、Htr2b+ 单核来源巨噬细胞经 Tfe3 溶酶体轴增强卒中后吞噬（Nat Neurosci）、胶质瘤操控 GABA 能信号（Slc6a1、DBI）驱动过度兴奋与进展（Neuron）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-11-02）</h1>
+<p><strong>窗口：</strong> 2026-10-26 – 2026-11-02（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：DISTAL 二次分析用 TabPFN 预测 MeVO/远端闭塞早期优良结局并揭示 EVT 异质性（Stroke）、OPTICH 前瞻多中心 ASL 近乎排除 ICH 动静脉分流（Neurology）、复杂 MCA 动脉瘤搭桥 10 年单中心 82 例+文献综述（J Neurosurg）、Htr2b+ 单核来源巨噬细胞经 Tfe3 溶酶体轴增强卒中后吞噬（Nat Neurosci）、胶质瘤操控 GABA 能信号（Slc6a1、DBI）驱动过度兴奋与进展（Neuron）。</p>
+<h2>1. Differential Effect of Endovascular Treatment in Medium or Distal Vessel Occlusion: A Distal Secondary Analysis</h2>
+<ul>
+<li>Stroke，online 2026-10-30；<a href="https://doi.org/10.1161/STROKEAHA.126.057558">https://doi.org/10.1161/STROKEAHA.126.057558</a></li>
+<li>(a) 在 DISTAL RCT（BMT 270 vs EVT+BMT 269）上，用伯尔尼登记训练的 TabPFN 预测“仅药物治疗下 24 h NIHSS 0–2（EENO）”，外推判别 AUC 0.73。预测可获 EENO 的 152 例中 EVT 反而更差（90 天 mRS 共有 OR 0.48，95% CI 0.27–0.84）；预测不能获 EENO 的 387 例无获益。仅用入院 NIHSS 的模型（AUC 0.71）表现相近：NIHSS≤4 时 EVT 有害，&gt;4 时无效应。</li>
+<li>(b) 外训 ML 风险分层 + 多中心 RCT 二次交互分析；主终点 90 天 mRS shift；对照仅 NIHSS 模型。</li>
+<li>(c) 把“MeVO/远端取栓总体中性”拆成可识别的有害亚组，提示对预测早期自愈/轻症者慎行 EVT。局限：二次分析、外推判别中等、模型未改变随机。</li>
+</ul>
+<h2>2. Exclusion of Arteriovenous Shunts in Intracerebral Hemorrhage Using MRI Arterial Spin Labeling: A Prospective Multicenter Study</h2>
+<ul>
+<li>Neurology，online 2026-10-29；<a href="https://doi.org/10.1212/WNL.0000000000218705">https://doi.org/10.1212/WNL.0000000000218705</a></li>
+<li>(a) OPTICH 队列中 277 例非创伤 ICH 一周内标准化含 ASL 的 MRI；AVS 确诊 24 例（8.7%，主要为 AVM）。盲评 ASL 灵敏度 95.8%、特异度 94.5%、NPV 99.6%、准确度 94.6%；初始 DSA 检出的 AVS 均被 ASL 抓到，另有 3 例 ASL 阳性而初诊 DSA 隐匿。</li>
+<li>(b) 法三国三中心前瞻诊断准确性研究；双人盲评 ASL；病因金标准含随访与全部影像，AVS 均经 DSA 确认。</li>
+<li>(c) 在低患病率真实 ICH 人群中给出近乎完美的阴性预测值，支持 ASL 作为 DSA 门控。局限：DSA 选择性使用、非 AVM 分流很少、扫描仪异质性待外验。</li>
+</ul>
+<h2>3. Evaluation of the effectiveness of using various types of bypasses for complex middle cerebral artery aneurysms</h2>
+<ul>
+<li>Journal of Neurosurgery，online 2026-10-30；<a href="https://doi.org/10.3171/2026.5.JNS252539">https://doi.org/10.3171/2026.5.JNS252539</a></li>
+<li>(a) 单中心 2012–2022 复杂 MCA 动脉瘤 82 例（高流量搭桥 7、低流量 75），通畅 97.6%，术后并发症 18.3%。文献综述 18 篇共 298 例，通畅约 90.9%，并发症约 30.2%。</li>
+<li>(b) 回顾队列 + 文献综述；按术前/术中评估选高/低流量搭桥。</li>
+<li>(c) 把复杂 MCA 无法单纯夹闭或介入时的搭桥选择落到“个体化、高通畅、可接受并发症”的实务证据。局限：单中心回顾、技术选择非随机。</li>
+</ul>
+<h2>4. Serotonin signaling enhances phagocytosis by brain macrophages through Htr2b and alleviates brain injury after stroke</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-28；<a href="https://doi.org/10.1038/s41593-026-02482-y">https://doi.org/10.1038/s41593-026-02482-y</a></li>
+<li>(a) scRNA-seq + MDM 特异命运示踪（Ms4a3-creERT2）鉴定梗死周边 Htr2b+ 单核来源巨噬细胞，吞噬与炎症消退基因签名更强；Htr2b 激活促 Tfe3 入核、溶酶体发生与吞噬。MDM 特异敲除加重损伤；激动或 Tfe3 激活可改善卒中结局。</li>
+<li>(b) 小鼠缺血模型；单细胞与命运图谱；遗传消融 + 药理激动。</li>
+<li>(c) 把 5-HT–Htr2b–Tfe3 溶酶体轴接到卒中后碎片清除，契合卒中后神经炎症转化兴趣点。局限：临床转化窗口、感染风险与人脑定位仍缺。</li>
+</ul>
+<h2>5. Glioma regulates GABAergic signaling to drive hyperactivity and tumor progression</h2>
+<ul>
+<li>Neuron，online 2026-10-27；<a href="https://doi.org/10.1016/j.neuron.2026.10.001">https://doi.org/10.1016/j.neuron.2026.10.001</a></li>
+<li>(a) 原位胶质瘤模型体内筛选显示丢失 GABA 转运体 Slc6a1 促进肿瘤进展与网络过度兴奋，并影响肿瘤 tonic GABA 释放；刺激抑制性神经元可抑制生长。进一步锁定分泌型 GABA-A 负向变构调节因子 DBI，连接过度兴奋与增殖。</li>
+<li>(b) 原位胶质瘤体内筛选；抑制性神经元操纵；机制筛选至 DBI。</li>
+<li>(c) 把胶质瘤–神经元对话从兴奋性突触扩展到抑制回路操控，给出 Slc6a1/DBI 抓手。主战场是胶质瘤，非卒中直接外推。</li>
+</ul>
+<hr>
+<p><strong>近窗备选（未入选主五）：</strong> Stroke ANGEL-TNK eTICI 事后分析（10.1161/STROKEAHA.126.057260）；同窗已有 DISTAL 二次分析覆盖血管内卒中，未再挤入。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-10-26）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-10-26</link>
+      <guid isPermaLink="false">weekly-sci-2026-10-26</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：Zoom 超大口径导引导管取栓匹配对照（JNIS）、二甲双胍降低未破 VBDA 瘤壁强化 RCT（JNIS）、ABCA1 胆固醇外排驱动帕金森病理（Nature Neuroscience）、SIK3 磷酸化 GluN1 决定突触 NMDAR（Nature Neuroscience），以及血/脑脊液神经元外泌体 NRXN3 标记（Nature Neuroscience）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-10-26）</h1>
+<p><strong>窗口：</strong> 2026-10-19 – 2026-10-26（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：Zoom 超大口径导引导管取栓匹配对照（JNIS）、二甲双胍降低未破 VBDA 瘤壁强化 RCT（JNIS）、ABCA1 胆固醇外排驱动帕金森病理（Nature Neuroscience）、SIK3 磷酸化 GluN1 决定突触 NMDAR（Nature Neuroscience），以及血/脑脊液神经元外泌体 NRXN3 标记（Nature Neuroscience）。</p>
+<h2>1. A propensity score matched single-center experience with Zoom System superbore guide catheters</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-10-22；<a href="https://doi.org/10.1136/jnis-2026-025880">https://doi.org/10.1136/jnis-2026-025880</a></li>
+<li>(a) 单中心机械取栓回顾队列，倾向评分匹配后 Zoom 0.088" superbore 与其他导引导管各 132 例。Zoom 组首次通过时间更短（18.11±10.54 vs 21.74±13.55 min，P=0.021）；穿刺至最大再通、透视时间与对比剂用量均显著下降；mFPE 数值更高但未达显著（50.8% vs 39.4%，P=0.083）；最终 mTICI≥2b 相近（90.2% vs 88.6%），围术并发症与死亡率无差异。</li>
+<li>(b) 2019–2024 取栓病例；按年龄、NIHSS、闭塞血管、静脉溶栓与 LKW–穿刺时间最近邻匹配；主要终点含首次通过时间、mFPE、最终再通。</li>
+<li>(c) 在可比最终再通与安全性下，把 superbore 平台的优势落到“更快到达与更省透视/对比剂”。局限：单中心回顾、匹配后 NIHSS 仍有轻度不平衡（SMD=0.215）。</li>
+</ul>
+<h2>2. Metformin reduces aneurysm wall enhancement on high-resolution vessel wall MRI in unruptured vertebrobasilar dissecting aneurysms: a randomized controlled clinical trial</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-10-22；<a href="https://doi.org/10.1136/jnis-2026-026266">https://doi.org/10.1136/jnis-2026-026266</a></li>
+<li>(a) 多中心双盲安慰剂对照 RCT（NCT06405971）：未破 VBDA 且 HR-VWI 有瘤壁强化者共 60 例，1:1 接受二甲双胍 250 mg 每日两次或安慰剂 6 个月。二甲双胍组 WEVR 与 WEI 降幅显著更大（ΔWEVR −8.91% vs +6.71%，P&lt;0.001；ΔWEI −0.16 vs +0.09，P&lt;0.001）；有壁内血肿者 IHV 增加更小（145.60 vs 245.30 mm³，P=0.025）；CRP、TNF-α、IL-1β 下降更明显。</li>
+<li>(b) 前瞻随机双盲；共主要终点为 6 个月 WEVR 与 WEI 变化；次要终点含外径/内径、壁内血肿体积与循环炎症标志物。</li>
+<li>(c) 把“抗炎药能否改变瘤壁影像炎症表型”推进到 RCT 层面，HR-VWI 强化成为可干预的替代终点。局限：样本量中等、随访 6 个月、未以破裂/缺血事件为硬终点，临床获益尚待更长随访。</li>
+</ul>
+<h2>3. Dysregulated cholesterol trafficking through ABCA1 drives neurodegeneration in Parkinson’s disease</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-20；<a href="https://doi.org/10.1038/s41593-026-02487-7">https://doi.org/10.1038/s41593-026-02487-7</a></li>
+<li>(a) 尸检 PD 黑质与 PD 小鼠中 ABCA1 升高；星形胶质 ABCA1 过度胆固醇外排导致神经元胆固醇过载，神经元溶酶体 ABCA1 促进胆固醇导入、自噬受损与 α-synuclein 病理。星形胶质或多巴胺能神经元敲低 Abca1 可减轻变性与行为缺损；柠檬酸镁被鉴定为 ABCA1 抑制剂并可减少多巴胺能神经元丢失。</li>
+<li>(b) 人尸检 + 小鼠模型；细胞类型特异遗传沉默；药理抑制实验。</li>
+<li>(c) 把 PD 胆固醇问题从“合成抑制”转向“ABCA1 转运轴”，星形胶质–神经元脂质对话成为可干预节点。对慢性低灌注/脂质–胶质轴的外延仍需谨慎，本文主战场是 PD 而非大血管低灌注。</li>
+</ul>
+<h2>4. SIK3 controls synaptic localization of NMDA receptors by phosphorylating GluN1</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-21；<a href="https://doi.org/10.1038/s41593-026-02469-9">https://doi.org/10.1038/s41593-026-02469-9</a></li>
+<li>(a) 突触激酶 SIK3 在单一位点磷酸化 GluN1，决定 NMDAR 入突触。敲除 SIK3 使突触 GluN1 约降 60%，AMPAR 与主要转录大体不受影响；药理抑制约 45 分钟内削弱突触 NMDAR 反应；磷酸化位点突变阻断募集；Sleepy 功能获得突变则升高磷酸化并增加突触 NMDAR。</li>
+<li>(b) 遗传敲除/点突变 + 药理抑制；突触电生理与受体定量。</li>
+<li>(c) 给出“可快速调节突触 NMDAR 储量”的激酶开关，对兴奋毒性、睡眠与突触稳态假说都有抓手。急性卒中窗的转化仍缺直接证据。</li>
+</ul>
+<h2>5. Identification of candidate markers for the isolation of neuron-specific extracellular vesicles</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-23；<a href="https://doi.org/10.1038/s41593-026-02466-y">https://doi.org/10.1038/s41593-026-02466-y</a></li>
+<li>(a) 基于表达与 EV 蛋白质组筛选跨膜候选，建立高纯度人 CSF/血浆 EV 蛋白目录，计算神经元/星形胶质/少突/小胶质特异标记；超敏免疫测定确认 NRXN3 存在于 CSF 与血浆 EV，并完成 NRXN3+ EV 免疫分离。</li>
+<li>(b) 生物信息候选 + 纯化蛋白组 + 超敏 immunoassay + 免疫捕获。</li>
+<li>(c) 为“液体活检读脑细胞状态”提供可复用方法学底座；后续疾病队列（卒中、cSDH、认知）可在此标记上做验证，本文本身不做疾病诊断声明。</li>
+</ul>
+<hr>
+<p><strong>近窗但未入选：</strong> 草稿中 J Neurosurg 夹闭后新生/未治动脉瘤长期监测（doi 10.3171/2026.1.jns252387）经 Crossref 核实为 2026-06 上线，落在窗外，已替换为上述二甲双胍 RCT。同日 JNIS Online First 还有 Artisse 囊内装置多中心短期结果（10.1136/jnis-2026-026339）、MeVO 取栓通过次数与结局（10.1136/jnis-2026-026328）、瘤壁强化与不稳定系统综述等，因本周已有 Zoom+二甲双胍 RCT 覆盖神经介入，未再挤入。Nat Neurosci 杏仁核社会困境（10.1038/s41593-026-02473-z，10-19）偏认知社会神经，与本周临床/转化主线较远。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-10-25）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-10-25</link>
+      <guid isPermaLink="false">weekly-sci-2026-10-25</guid>
+      <pubDate>Sun, 25 Oct 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：Zoom 超大口径导引导管取栓匹配对照（JNIS）、夹闭后新生/未治动脉瘤长期监测（J Neurosurg）、ABCA1 胆固醇外排驱动帕金森病理（Nature Neuroscience）、SIK3 磷酸化 GluN1 决定突触 NMDAR（Nature Neuroscience），以及血/脑脊液神经元外泌体 NRXN3 标记（Nature Neuroscience）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-10-25）</h1>
+<p><strong>窗口：</strong> 2026-10-19 – 2026-10-25（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：Zoom 超大口径导引导管取栓匹配对照（JNIS）、夹闭后新生/未治动脉瘤长期监测（J Neurosurg）、ABCA1 胆固醇外排驱动帕金森病理（Nature Neuroscience）、SIK3 磷酸化 GluN1 决定突触 NMDAR（Nature Neuroscience），以及血/脑脊液神经元外泌体 NRXN3 标记（Nature Neuroscience）。</p>
+<h2>1. A propensity score matched single-center experience with Zoom System superbore guide catheters</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-10-22；<a href="https://doi.org/10.1136/jnis-2026-025880">https://doi.org/10.1136/jnis-2026-025880</a></li>
+<li>(a) 单中心机械取栓回顾队列，倾向评分匹配后 Zoom 0.088" superbore 与其他导引导管各 132 例。Zoom 组首次通过时间更短（18.11±10.54 vs 21.74±13.55 min，P=0.021）；穿刺至最大再通、透视时间与对比剂用量均显著下降；mFPE 数值更高但未达显著（50.8% vs 39.4%，P=0.083）；最终 mTICI≥2b 相近（90.2% vs 88.6%），围术并发症与死亡率无差异。</li>
+<li>(b) 2019–2024 取栓病例；按年龄、NIHSS、闭塞血管、静脉溶栓与 LKW–穿刺时间最近邻匹配；主要终点含首次通过时间、mFPE、最终再通。</li>
+<li>(c) 在可比最终再通与安全性下，把 superbore 平台的优势落到“更快到达与更省透视/对比剂”。局限：单中心回顾、匹配后 NIHSS 仍有轻度不平衡（SMD=0.215）。</li>
+</ul>
+<h2>2. De novo aneurysm formation and untreated aneurysm growth after microsurgical clipping: a 20-year prospective cohort study</h2>
+<ul>
+<li>Journal of Neurosurgery，online ~2026-10-23；<a href="https://doi.org/10.3171/2026.1.jns252387">https://doi.org/10.3171/2026.1.jns252387</a></li>
+<li>(a) 日本前瞻队列：无症状前循环动脉瘤夹闭 930 例（影像分析 896），平均随访 8.31 年（7117.7 人年）。新生动脉瘤 37 例（约 0.52%/年，15 年累积约 8.9%）；160 个未治动脉瘤中 30 个增大（约 2.48%/动脉瘤年，15 年累积约 35.1%）。10 例发生 SAH（局部复发 1、未治瘤 5、新生瘤 4）。未识别出稳健的临床预测因子。</li>
+<li>(b) 2003–2025 连续入组；无未治瘤者年 MRA、有未治瘤者约半年 MRA，可疑者 CTA/DSA 确认。</li>
+<li>(c) 夹闭解决的是“这一枚瘤”，不是终身血管病风险；支持长期监测未治与新生病变。局限：高度选择队列、&gt;15 年随访人数有限，不能把“年 MRA”推成普适间隔。</li>
+</ul>
+<h2>3. Dysregulated cholesterol trafficking through ABCA1 drives neurodegeneration in Parkinson’s disease</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-20；<a href="https://doi.org/10.1038/s41593-026-02487-7">https://doi.org/10.1038/s41593-026-02487-7</a></li>
+<li>(a) 尸检 PD 黑质与 PD 小鼠中 ABCA1 升高；星形胶质 ABCA1 过度胆固醇外排导致神经元胆固醇过载，神经元溶酶体 ABCA1 促进胆固醇导入、自噬受损与 α-synuclein 病理。星形胶质或多巴胺能神经元敲低 Abca1 可减轻变性与行为缺损；柠檬酸镁被鉴定为 ABCA1 抑制剂并可减少多巴胺能神经元丢失。</li>
+<li>(b) 人尸检 + 小鼠模型；细胞类型特异遗传沉默；药理抑制实验。</li>
+<li>(c) 把 PD 胆固醇问题从“合成抑制”转向“ABCA1 转运轴”，星形胶质–神经元脂质对话成为可干预节点。对慢性低灌注/脂质–胶质轴的外延仍需谨慎，本文主战场是 PD 而非大血管低灌注。</li>
+</ul>
+<h2>4. SIK3 controls synaptic localization of NMDA receptors by phosphorylating GluN1</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-21；<a href="https://doi.org/10.1038/s41593-026-02469-9">https://doi.org/10.1038/s41593-026-02469-9</a></li>
+<li>(a) 突触激酶 SIK3 在单一位点磷酸化 GluN1，决定 NMDAR 入突触。敲除 SIK3 使突触 GluN1 约降 60%，AMPAR 与主要转录大体不受影响；药理抑制约 45 分钟内削弱突触 NMDAR 反应；磷酸化位点突变阻断募集；Sleepy 功能获得突变则升高磷酸化并增加突触 NMDAR。</li>
+<li>(b) 遗传敲除/点突变 + 药理抑制；突触电生理与受体定量。</li>
+<li>(c) 给出“可快速调节突触 NMDAR 储量”的激酶开关，对兴奋毒性、睡眠与突触稳态假说都有抓手。急性卒中窗的转化仍缺直接证据。</li>
+</ul>
+<h2>5. Identification of candidate markers for the isolation of neuron-specific extracellular vesicles</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-23；<a href="https://doi.org/10.1038/s41593-026-02466-y">https://doi.org/10.1038/s41593-026-02466-y</a></li>
+<li>(a) 基于表达与 EV 蛋白质组筛选跨膜候选，建立高纯度人 CSF/血浆 EV 蛋白目录，计算神经元/星形胶质/少突/小胶质特异标记；超敏免疫测定确认 NRXN3 存在于 CSF 与血浆 EV，并完成 NRXN3+ EV 免疫分离。</li>
+<li>(b) 生物信息候选 + 纯化蛋白组 + 超敏 immunoassay + 免疫捕获。</li>
+<li>(c) 为“液体活检读脑细胞状态”提供可复用方法学底座；后续疾病队列（卒中、cSDH、认知）可在此标记上做验证，本文本身不做疾病诊断声明。</li>
+</ul>
+<hr>
+<p><strong>近窗但未入选：</strong> JNIS MMA 栓塞失败预测（online ~2026-10-08，已落在上周近窗备注）；Stroke 健康素养科学声明（10-15，非原始研究）；Experimental Neurology CCH 性别差异小鼠研究（Scholar 警报，未达本周“顶刊/1区”硬门槛，故未计入）。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-10-19）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-10-19</link>
+      <guid isPermaLink="false">weekly-sci-2026-10-19</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：自适应脉冲抽吸取栓猪模型（JNIS）、晚到 ICH 血肿扩大“靶向扩大评分”（Neurology）、分泌型磷脂酶 Pla2g2f 抗衰老认知储备（Nature Neuroscience）、组织蛋白酶 B 与 WMH/认知的多组学因果证据（Stroke），以及 ICD-11 组织定义对卒中发病率与生存的影响（Neurology）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-10-19）</h1>
+<p><strong>窗口：</strong> 2026-10-12 – 2026-10-19（期刊 online / e-pub 日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：自适应脉冲抽吸取栓猪模型（JNIS）、晚到 ICH 血肿扩大“靶向扩大评分”（Neurology）、分泌型磷脂酶 Pla2g2f 抗衰老认知储备（Nature Neuroscience）、组织蛋白酶 B 与 WMH/认知的多组学因果证据（Stroke），以及 ICD-11 组织定义对卒中发病率与生存的影响（Neurology）。</p>
+<h2>1. Adaptive pulsatile aspiration leads to improved thrombectomy outcomes during in vivo large vessel occlusion for acute ischemic stroke</h2>
+<ul>
+<li>Journal of NeuroInterventional Surgery，online 2026-10-13；<a href="https://doi.org/10.1136/jnis-2026-025650">https://doi.org/10.1136/jnis-2026-025650</a></li>
+<li>(a) 猪颈动脉 LVO 模型共 40 次取栓（APA 30 vs 静态抽吸 Penumbra ENGINE 10）。APA 组再通率 90% vs 60%、完全血栓吞入（CCI）83.3% vs 40%（P=0.014）、首次通过效应（FPE）80% vs 40%（P=0.041）、远端栓塞 0% vs 40%（P=0.002）；整体 CCI 与远端栓塞相关（CCI 达成者远端栓塞为 0）。亚组中，更细导管 + APA 可达 TICI 3+CCI 80%，优于粗导管 + 静态抽吸的 40%。组织学未见 APA 额外血管损伤。</li>
+<li>(b) 中等/坚硬血栓类似物的活体猪模型对照实验；终点含 CCI、FPE、TICI≥2B、远端栓塞与动脉壁组织学评分。</li>
+<li>(c) 把“波形调制抽吸”从体外推到活体，并强化 CCI 作为取栓质量指标；提示脉冲抽吸或可让小口径导管不输大口径静态抽吸。局限：临床前、样本量小，需人体试验验证。</li>
+</ul>
+<h2>2. Intracerebral Hemorrhage Expansion in Late Presenters: Proposed Target Expansion Criteria</h2>
+<ul>
+<li>Neurology，online 2026-10-15；<a href="https://doi.org/10.1212/WNL.0000000000218675">https://doi.org/10.1212/WNL.0000000000218675</a></li>
+<li>(a) 492 例发病/末次正常后 2–12 h 的 ICH（排除脑干、抗凝、基线血肿 &gt;100 mL）。构建 4 分“靶向扩大评分”：超早期生长速率高（uHG&gt;10 mL/h）1 分、NCCT 低密度灶 1 分、CTA spot sign 2 分。开发/验证集 AUC 分别为 0.77 与 0.79；得分 0→4 时 HE 发生率约 9.8%→87.5%，平均绝对扩大约 0.9→26.9 mL。二分阈值 ≥2 预测 HE：验证集灵敏度 0.64、特异度 0.84。</li>
+<li>(b) 多中心国际回顾队列；随机拆分开发/验证；多因素 logistic 回归加权赋分；HE 定义为体积增加 &gt;33% 或 &gt;6 mL。</li>
+<li>(c) 针对“超早期窗口已过、但仍可能扩大”的晚到患者，给出可操作的影像入组标准，有望扩大止血/抗扩大试验的可入组池。局限：回顾性；需前瞻验证。</li>
+</ul>
+<h2>3. An aging-sensitive secreted phospholipase confers neuroprotection and cognitive resilience</h2>
+<ul>
+<li>Nature Neuroscience，online 2026-10-15；<a href="https://doi.org/10.1038/s41593-026-02465-z">https://doi.org/10.1038/s41593-026-02465-z</a></li>
+<li>(a) 在齿状回颗粒细胞（DGC）突触丢失筛选中发现分泌型磷脂酶 Pla2g2f：小鼠与人类衰老过程中表达上调，且与 AD 病理下仍认知保留相关。中年敲除加剧突触丢失、炎性小胶质、反应性星形胶质、脂滴堆积与海马依赖记忆损害；老龄过表达则反向保护并改善物体位置记忆。催化位点突变体失去对脂滴与胶质表型的保护；人 iPSC 神经元条件培养基可降低小胶质脂滴与胆固醇酯负荷。</li>
+<li>(b) 体内基因筛选 + 条件敲除/病毒过表达；行为学；脂质组学；人 iPSC 类器官–小胶质共培养信号实验。</li>
+<li>(c) 把“认知储备/代偿”落到可操作的分子：神经元分泌磷脂酶作为抗衰老广播信号维护脂质稳态。对 VCI/慢性缺血认知线的启示是脂质–胶质轴可能是跨病因的可干预节点。注意：急性 MCAO 外延需谨慎，本文主战场是衰老而非大血管低灌注模型。</li>
+</ul>
+<h2>4. Multiomics Profiling Supports Cathepsin B as a Protective Factor in White Matter Hyperintensities and Cognition</h2>
+<ul>
+<li>Stroke，online 2026-10-16；<a href="https://doi.org/10.1161/STROKEAHA.126.056508">https://doi.org/10.1161/STROKEAHA.126.056508</a></li>
+<li>(a) 四阶段蛋白基因组：UK Biobank 血浆蛋白 + WMH 多基因风险、双向孟德尔随机化/共定位、8 例尸检脑室旁白质单核 RNA-seq、认知结局验证。收敛到 CTSB（组织蛋白酶 B）：血浆 CTSB 越高 WMH 体积越低（β=−0.09），MR 在多套仪器上方向一致；病灶内星形胶质与少突胶质 CTSB 下调；血浆/遗传预测 CTSB 与更好一般认知能力相关。ECHDC3 未能跨阶段稳定。</li>
+<li>(b) 大样本蛋白质组–影像–遗传整合；cis-pQTL/eQTL MR；单核转录组；认知关联。</li>
+<li>(c) 把 CSVD 标志 WMH 从“相关蛋白”推进到“上游保护因子候选”，CTSB 成为潜在治疗靶点。与你主线（大血管慢性低灌注→认知）的衔接：MarkVCID/CSVD 对比时可用；大血管低灌注是否共享同一蛋白轴仍待验证。</li>
+</ul>
+<h2>5. Incidence and Post-Stroke Survival in the Normandy Stroke Population-Based Study (2017–2022): Impact of Time-Based Versus Tissue-Based Definitions</h2>
+<ul>
+<li>Neurology，online 2026-10-16；<a href="https://doi.org/10.1212/WNL.0000000000218457">https://doi.org/10.1212/WNL.0000000000218457</a></li>
+<li>(a) 法国诺曼底人群登记 3826 例首次卒中。组织定义（症状≥24 h，或 &lt;24 h 但影像有缺血损伤）下年龄标化发病率为 161/10 万人年，3 年死亡率 36.4%。相对时间定义（仅症状≥24 h），发病率升高 6.5%、3 年死亡率下降 3.9%；对年轻人群影响更大（&lt;55 岁全卒中 +8.5%，缺血性 +12.5%）。</li>
+<li>(b) 多源重叠捕获的人群研究；并行应用时间定义与 ICD-11 组织定义。</li>
+<li>(c) 提醒 ICD-11 切换会扭曲时间趋势、并呈年龄异质性——比较不同年代/中心发病率与结局时必须固定定义。对登记研究与指南流行病学章节有直接方法学价值。</li>
+</ul>
+<hr>
+<p><strong>近窗但未入选（避免与上周窗口重叠或非首发研究）：</strong> JNIS AUCURA 涂层 FD（online ~2026-10-08）、JAHA 再通后 DSA 灌注持续低灌注（~2026-10-10）；COATING / DISTAL 技术亚分析虽出现在 JNIS “Latest”，但首发 e-pub 更早（2025 末），未计入本周。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-10-12）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-10-12</link>
+      <guid isPermaLink="false">weekly-sci-2026-10-12</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：取栓术中血管内全身低温的 II 期 RCT ReCCLAIM II（Stroke）、经皮枕大池入路磁导微型机器人首个大动物评估（JNS）、≤3 mm 未破裂动脉瘤治疗安全性的 13 年多中心登记（Neurosurgery）、血液标志物 p-tau217/NfL 提前披露的 RCT（JAMA Neurology），以及 CRISPR 筛选发现 Fto/m6A/ATF3 轴保护缺血脑（Brain）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-10-12）</h1>
+<p><strong>窗口：</strong> 2026-10-05 – 2026-10-12（PubMed 入库日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：取栓术中血管内全身低温的 II 期 RCT ReCCLAIM II（Stroke）、经皮枕大池入路磁导微型机器人首个大动物评估（JNS）、≤3 mm 未破裂动脉瘤治疗安全性的 13 年多中心登记（Neurosurgery）、血液标志物 p-tau217/NfL 提前披露的 RCT（JAMA Neurology），以及 CRISPR 筛选发现 Fto/m6A/ATF3 轴保护缺血脑（Brain）。</p>
+<h2>1. Adjuvant Systemic Hypothermia During Mechanical Thrombectomy (ReCCLAIM II): A Multicenter, Randomized, Controlled Trial</h2>
+<ul>
+<li>Stroke，online 2026-10-09；<a href="https://doi.org/10.1161/STROKEAHA.126.056651">https://doi.org/10.1161/STROKEAHA.126.056651</a></li>
+<li>(a) 66 例近端 MCA/ICA 闭塞（ASPECTS 6–10，24 h 内）随机分取栓 + 血管内降温 vs 标准治疗。治疗组 30/33（91%）在穿刺后 1 h 内达到低温，23/33（70%）在再通前达到 &lt;34 °C，中位达标 10 分钟；门到再通时间无差异（95 vs 94 min，P=0.70）。终末梗死体积数值上更小（11 vs 30 cm³，P=0.13），出血转化和肺炎无差异，但严重不良事件偏多（45.5% vs 24.2%，P=0.12）。</li>
+<li>(b) 美国 10 中心 II 期可行性 RCT（NCT03804060），29 例 roll-in + 66 例随机；新型血管内降温导管；核心实验室判读 36 h 出血转化。</li>
+<li>(c) 首个证明取栓同时快速诱导全身低温、且不拖延再通的临床试验，为“再通 + 神经保护”联合策略提供可行性依据。注意：样本小、未按疗效和 SAE 设计效能，SAE 升高需要 III 期回答。</li>
+</ul>
+<h2>2. Magnetically guided microrobot via minimally invasive percutaneous cisternal access: a first preclinical evaluation</h2>
+<ul>
+<li>Journal of Neurosurgery，online 2026-10-09；<a href="https://doi.org/10.3171/2026.4.JNS252541">https://doi.org/10.3171/2026.4.JNS252541</a></li>
+<li>(a) Mayo Clinic 团队在绵羊身上经皮穿刺枕大池，放入 3.5×7 mm、Parylene-C 涂层、钕磁芯的带刃微型机器人，在电磁线圈平台下沿 CSF 空间导航、停留后回收。3 只治疗羊全流程完成，无中转或补救，一次穿刺成功、一次回收成功；28 天无神经功能缺损，CSF 正常，仅局部硬膜纤维化/薄粘连，2/3 见 ≤2 mm 浅表蚓部胶质增生，无出血坏死。</li>
+<li>(b) GLP 规范绵羊研究（7 只：MRI 对照、屈颈对照、3 只治疗、2 只备用）；术前 MRI 规划 + 术中锥束 CT 融合 + 双平面透视；28 天随访含神经查体、血液学、CSF 和尸检病理；描述性结局。</li>
+<li>(c) 首次在大动物中验证“不穿越脑实质、走 CSF 腔隙”的无缆磁控微型机器人递送—导航—回收全流程，目标是 Dandy-Walker 囊肿开窗。离临床还远（n=3，无疗效终点），但对导航/介入器械思路有启发。</li>
+</ul>
+<h2>3. Tiny (≤3 mm) Unruptured Intracranial Aneurysms: A 13-Year Contemporary Insight on Treatment Safety From a Multicenter Registry</h2>
+<ul>
+<li>Neurosurgery，online 2026-10-05；<a href="https://doi.org/10.1227/neu.0000000000004245">https://doi.org/10.1227/neu.0000000000004245</a></li>
+<li>(a) STAR 登记 5107 个治疗的未破裂动脉瘤中 783 个（15.3%）≤3 mm。与 3–5 mm 相比，术中并发症（5.2% vs 5.1%）、术后并发症（8.4% vs 8.7%）、院内死亡和远期结局相当。前交通（OR 4.92）、后交通位置（OR 4.08）和支架辅助弹簧圈（OR 3.98，相对夹闭）预测术中并发症；术前 mRS 0–1 预测术后并发症更少（OR 0.40）。</li>
+<li>(b) 多中心前瞻登记数据的回顾性队列（2013–2025）；倾向评分匹配 + 多因素 logistic 回归。</li>
+<li>(c) 给“微小动脉瘤要不要治、怎么治”提供大样本的手术风险数据：破裂风险低但治疗风险并不更高，AComA/PComA 和 SAC 是需要权衡的高风险因素。局限：回顾性，治疗选择存在偏倚。</li>
+</ul>
+<h2>4. Earlier Disclosure of Blood-Based Biomarkers, Diagnostic Certainty, and Clinical Management: A Randomized Clinical Trial</h2>
+<ul>
+<li>JAMA Neurology，online 2026-10-05；<a href="https://doi.org/10.1001/jamaneurol.2026.3497">https://doi.org/10.1001/jamaneurol.2026.3497</a></li>
+<li>(a) 220 例记忆门诊新患者（SCD/MCI/轻度痴呆）随机在 3 个月或 9 个月时向医生和患者披露血浆 p-tau217 与 NfL。3 个月时达到极高置信（≥90%）病因诊断：50.0% vs 4.6%（P&lt;.001）；提前披露组更多启动 AD 对症治疗（14.3% vs 4.6%）、更少安排神经心理复查（30.4% vs 52.8%）、更多转回基层（31.3% vs 12.0%），焦虑、抑郁、压力和生活质量未变差。</li>
+<li>(b) 西班牙单中心前瞻 RCT（NCT06246019，2024 年 2–10 月入组，随访 9 个月）；主要终点为极高置信病因诊断比例。</li>
+<li>(c) 把血液标志物从“诊断准确性”推进到“真实诊疗影响”的随机证据，并回应了披露带来心理负担的顾虑。对 VCI 方向的启示：混合病因鉴别时可借鉴这种设计。局限：单中心。</li>
+</ul>
+<h2>5. CRISPR screen reveals FTO-mediated m6A modification of ATF3 as protective in ischaemic stroke</h2>
+<ul>
+<li>Brain，online 2026-10-05；<a href="https://doi.org/10.1093/brain/awag342">https://doi.org/10.1093/brain/awag342</a></li>
+<li>(a) 在 OGD/R 神经元中对 118 个 RNA 修饰相关基因做 CRISPR 敲除筛选，Fto 为顶级负选择基因；缺血中 Fto 逐渐下降、整体 m6A 升高。神经元特异敲除 Fto 加重梗死、神经功能和认知缺损及凋亡；Atf3 是 Fto 缺失后高甲基化且上调的枢纽基因；体内过表达 Fto 可减轻缺血损伤、降低 Atf3 和 m6A。</li>
+<li>(b) CRISPR-Cas9 功能缺失筛选；小鼠 MCAO/R；神经元条件敲除与体内过表达；RNA-seq + m6A-seq 整合分析；体外敲低验证。</li>
+<li>(c) 用无偏筛选把 RNA 表观转录组（m6A）放进缺血神经元死亡通路，提出 Fto 恢复作为治疗方向。注意：急性 MCAO 模型，非慢性低灌注；作者来自武汉大学中南医院。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-10-05）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-10-05</link>
+      <guid isPermaLink="false">weekly-sci-2026-10-05</guid>
+      <pubDate>Mon, 05 Oct 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇：小胶质细胞 P2Y12 驱动慢性脑低灌注认知损害（Stroke）、非急性颈内动脉闭塞开通的造影分型（JNS）、MCI 合并听损的助听 RCT CHOICE（JAMA Neurology）、INTERACT 四试验汇总看强化降压与血肿周围水肿（Annals of Neurology），以及 tau 毒株在小鼠脑内保持结构的朊病毒样传播（Nature）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-10-05）</h1>
+<p><strong>窗口：</strong> 2026-09-28 – 2026-10-05（PubMed 入库日期）<br>
+<strong>TLDR：</strong> 本周 5 篇：小胶质细胞 P2Y12 驱动慢性脑低灌注认知损害（Stroke）、非急性颈内动脉闭塞开通的造影分型（JNS）、MCI 合并听损的助听 RCT CHOICE（JAMA Neurology）、INTERACT 四试验汇总看强化降压与血肿周围水肿（Annals of Neurology），以及 tau 毒株在小鼠脑内保持结构的朊病毒样传播（Nature）。</p>
+<h2>1. Microglial P2Y12 Drives Chronic Cerebral Hypoperfusion via Ca2+ Activity-Mediated Neuroinflammation and Vascular Injury</h2>
+<ul>
+<li>Stroke，online 2026-09-28；<a href="https://doi.org/10.1161/STROKEAHA.126.056302">https://doi.org/10.1161/STROKEAHA.126.056302</a></li>
+<li>(a) 慢性低灌注使海马小胶质细胞 P2Y12 持续上调；小胶质细胞特异敲除 P2Y12 可改善认知损害、海马萎缩与神经元丢失，保住脑灌注，抑制炎症与小胶质—微血管异常互作。机制是 P2Y12 介导血管周小胶质细胞 ATP 诱发的 Ca2+ 过度活动；造模 42 天后给尼莫地平可复现保护效应。</li>
+<li>(b) 成年雄鼠 ACAS 模型；P2Y12flox/flox:CX3CR1CreER；物体位置识别、三箱社交、Morris 水迷宫；激光散斑 + 功能超声；免疫荧光、流式、双光子 GCaMP6f。</li>
+<li>(c) 把小胶质嘌呤能/钙信号放进低灌注 VCI 通路，并用临床已用药提供转化抓手。作者含复旦脑科学研究院与华山康复科。局限：仅雄性小鼠。</li>
+</ul>
+<h2>2. Angiographic classification of nonacute carotid artery occlusion to predict the feasibility and clinical outcomes of endovascular recanalization</h2>
+<ul>
+<li>Journal of Neurosurgery，online 2026-10-02；<a href="https://doi.org/10.3171/2026.4.JNS251437">https://doi.org/10.3171/2026.4.JNS251437</a></li>
+<li>(a) 425 例非急性症状性颈内动脉闭塞（NASCAO）开通，总成功率 55.8%，30 天大卒中 3.8%。A/B/C/D 型技术成功率 80.7% / 80.7% / 40.9% / 11.5%（p&lt;0.001），术中并发症与 30 天卒中各型无差异；中位随访 37 个月，A/B 型缺血事件风险更低（aHR 0.274，95% CI 0.144–0.520）。</li>
+<li>(b) 全国前瞻性登记连续病例；按远端重建水平、远端逆向残端形态、近端残端形态分 4 型；比较技术成功、并发症、30 天卒中与长期结局。</li>
+<li>(c) 给 NASCAO 开通提供术前可用的造影分型；与大血管闭塞—低灌注方向直接相关。</li>
+</ul>
+<h2>3. Hearing Intervention for Older Adults With Mild Cognitive Impairment: The CHOICE Randomized Clinical Trial</h2>
+<ul>
+<li>JAMA Neurology，online 2026-09-28；<a href="https://doi.org/10.1001/jamaneurol.2026.3395">https://doi.org/10.1001/jamaneurol.2026.3395</a></li>
+<li>(a) 703 例 ≥60 岁 MCI 合并中重度听损随机分助听器组 / 听力宣教组。24 个月转为痴呆级损害：3.09% vs 4.74%（RR 0.59，95% CI 0.25–1.38，P=.23），主要终点阴性；预设次要分析中认知改善（CDR=0）15.34% vs 2.36%（RR 5.94）。无研究相关不良事件。</li>
+<li>(b) 上海多中心、平行组、开放标签 RCT（ChiCTR2000036139）；主要终点 CDR 全局分 ≥1。</li>
+<li>(c) 以痴呆转化为硬终点检验听力干预；结果阴性但次要终点信号强。局限：开放标签、事件率低致把握度有限。</li>
+</ul>
+<h2>4. Effects of Intensive Blood Pressure Lowering on Perihematomal Edema in Acute Intracerebral Hemorrhage: Pooled Analysis of the Four INTERACT Trials</h2>
+<ul>
+<li>Annals of Neurology，online 2026-09-28；<a href="https://doi.org/10.1002/ana.78377">https://doi.org/10.1002/ana.78377</a></li>
+<li>(a) 2,549 例有 24 小时 PHE 数据。早期强化降压使 24 小时 PHE 绝对增长减少 1.13 mL（95% CI −1.94 至 −0.33，p=0.006），增长速率与 7 天指标校正后无影响；越早治疗获益越大，2.2 小时内最明显（交互 p=0.009）。</li>
+<li>(b) INTERACT 1–4 个体患者数据汇总（收缩压 &lt;140 vs &lt;180 mmHg，1 小时内达标）；线性回归校正基线血肿体积；按发病—随机时间做异质性分析。</li>
+<li>(c) 用大样本 IPD 补上“降压是否减轻水肿”的证据，并提示时间窗依赖。</li>
+</ul>
+<h2>5. Prion-like transmission of human tau strains in the mouse brain</h2>
+<ul>
+<li>Nature，online 2026-09-30；<a href="https://doi.org/10.1038/s41586-026-11061-x">https://doi.org/10.1038/s41586-026-11061-x</a></li>
+<li>(a) 把 AD 或皮质基底节变性患者脑源 tau 纤维注入野生型小鼠脑，诱导小鼠 tau 形成与种子结构相同的淀粉样纤维，首次证实 tau“毒株”在传播中保持结构身份。</li>
+<li>(b) 人脑 tau 纤维接种野生型小鼠；对新形成的小鼠 tau 纤维做冷冻电镜结构比对（Scheres / Goedert 团队）。</li>
+<li>(c) 补上神经退行“毒株假说”的关键一环，并确立野生型小鼠可用于研究不同 tau 折叠如何驱动疾病特异病理。</li>
+</ul>
+<p>核验：5 篇均经 PubMed 核对标题、期刊、日期与 DOI，结果数字取自摘要；无短缺；与前两周不重复。ANGEL-TNK 1 年结局（JAMA，2026-09-28，10.1001/jama.2026.17558）为 Research Letter，全文处于禁运期，读不到数据，未纳入。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-09-28）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-09-28</link>
+      <guid isPermaLink="false">weekly-sci-2026-09-28</guid>
+      <pubDate>Mon, 28 Sep 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇均过刊级门槛——ICAS 支架前 HR-VWI 预测再狭窄（JNIS）、SOFIA 主导取栓真实世界 RESTORE（JNIS）、TIA 后长期痴呆风险人口学队列（Neurology）、中国 MATCH 登记 AVM-NOS 预后模型（JNS），以及骨细胞 PIEZO1 介导的骨—脑修复轴（Nature Neuroscience）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-09-28）</h1>
+<p><strong>窗口：</strong> 2026-09-21 – 2026-09-28（相对上周 09-14–09-21 的新发）<br><br>
+<strong>TLDR：</strong> 本周 5 篇均过刊级门槛——ICAS 支架前 HR-VWI 预测再狭窄（JNIS）、SOFIA 主导取栓真实世界 RESTORE（JNIS）、TIA 后长期痴呆风险人口学队列（Neurology）、中国 MATCH 登记 AVM-NOS 预后模型（JNS），以及骨细胞 PIEZO1 介导的骨—脑修复轴（Nature Neuroscience）。</p>
+<hr>
+<h2>1. Preprocedural high-resolution vessel wall MRI predicts in-stent restenosis after intracranial stenting</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Journal of NeuroInterventional Surgery</em>，online 2026-09-24  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1136/jnis-2026-025964">https://doi.org/10.1136/jnis-2026-025964</a></li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+回顾 237 例颅内动脉粥样硬化狭窄（ICAS）行颅内支架、术前有高分辨血管壁成像（HR-VWI）且有随访的患者，支架内再狭窄（ISR）发生率 17.7%（1 年内 16.0%）。术前平均标准化管壁指数（NWI）、斑块长度、强化比，以及术后残余狭窄，独立关联 ISR；据此构建 1 年风险列线图（C-index 0.79）。高危切点大致为平均 NWI ≥0.88、斑块长度 ≥8 mm、强化比 ≥1.07 或残余狭窄 ≥39%。</p>
+<p><strong>(b) 研究方法</strong><br>
+单中心回顾性队列；术前 HR-VWI 参数 + 临床变量；LASSO Cox 筛选预测因子；校准、决策曲线与 bootstrap 验证；Kaplan–Meier 描述 ISR 时间过程。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+把 <strong>术前斑块负荷与炎症样强化</strong> 和 <strong>术中残余狭窄</strong> 放进同一 ISR 风险框架，对 ICAS 支架随访分层很实用；需更大前瞻队列外推。与华山大血管狭窄—低灌注语境直接相关。</p>
+<hr>
+<h2>2. RESTORE: REal-world analyses of Stroke-Thrombus Occlusion REtrieval study: effectiveness, safety, and technical outcomes</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Journal of NeuroInterventional Surgery</em>，online 2026-09-24  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1136/jnis-2026-025721">https://doi.org/10.1136/jnis-2026-025721</a></li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+前瞻性多中心真实世界注册（36 中心，分析队列 688/710），以 Terumo Neuro 装置（SOFIA 主导抽吸）作为一线机械取栓策略。最终再通 mTICI ≥2b 达 93.0%，首过 ≥2b 60.8%；穿刺至接触血栓 / 再通中位时间 13 / 17 分钟；症状性颅内出血 0.6%，90 天全因死亡 16.3%，90 天 mRS ≤2 为 52.9%。作者明确：观察性、单臂，不能当作相对其他策略的优效证据。</p>
+<p><strong>(b) 研究方法</strong><br>
+前瞻性观察注册；独立核心实验室判读血管造影、独立临床事件委员会评估安全；描述性终点（再通、时间、sICH、90 天功能与死亡）。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+在 RCT“抽吸非劣”之后，提供 <strong>大规模常规实践下 SOFIA 主导一线策略的可行性与安全性画像</strong>；对路径选择讨论有参考，但不宜外推为“优于支架取栓”。</p>
+<hr>
+<h2>3. Long-Term Risk of Dementia After TIA: A Population-Wide Matched Cohort Study</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Neurology</em>，online / deposited 2026-09-23（刊期 2026-10-27）  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1212/WNL.0000000000218554">https://doi.org/10.1212/WNL.0000000000218554</a></li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+安大略省人口级匹配队列（2002–2022）：113,081 例首次 TIA（排除既往痴呆/卒中等），平均随访 7.11 年，19.3% 诊断痴呆。相对匹配对照，痴呆率持续更高（2.71 vs 2.03 /100 人年）；HR 在第 1 年最高（1.75），总体约 1.34 并可持续至 20 年。与卒中相比，早期痴呆风险更低，约 5 年后趋于接近。校正后续卒中后关联几乎不减弱——提示 <strong>认知结局本身是 TIA 的长期并发症，而不只是“再次卒中的副产品”</strong>。</p>
+<p><strong>(b) 研究方法</strong><br>
+全省行政健康数据链接；按年龄、性别、社区剥夺、城乡与血管共病匹配对照，并另匹配首次卒中；经验证的痴呆算法；竞争风险（死亡）下的 cause-specific / subdistribution 模型与时变分析。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+用超大样本把 TIA 后痴呆的 <strong>幅度、时间曲线与相对卒中的轨迹</strong> 说清楚，强调防治需覆盖并超出传统卒中二级预防。对“血管事件—慢性认知损害”研究线有直接证据支撑。</p>
+<hr>
+<h2>4. Development and validation of a prediction model for neurological outcomes of brain arteriovenous malformations undergoing microsurgical resection: a nationwide retrospective cohort study</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Journal of Neurosurgery</em>，online / PubMed ArticleDate 2026-09-25  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.3171/2026.4.JNS252453">https://doi.org/10.3171/2026.4.JNS252453</a></li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+基于中国 MATCH 登记，在天坛推导队列（n=1151）建立 AVM 术后神经预后量表 AVM-NOS，并在多中心外验证（n=75）。六个独立不良预后因子：年龄、AVM 体积、重新定义的功能区分级、深穿支供血、纯深静脉引流、静脉瘤样扩张。相对 Spetzler–Martin 与 Lawton–Young，判别更好（推导 AUC 0.77，外验证 0.86）。</p>
+<p><strong>(b) 研究方法</strong><br>
+全国登记回顾性预后队列；多因素 logistic；以末次随访 mRS &gt;2 为主要终点；与经典分级比较 AUC、校准与决策曲线。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+用 <strong>定量体积 + 细化功能区 + 关键血管特征</strong> 升级经典分级，对中国人群显微切除决策更贴地；外验证样本仍偏小，推广需谨慎。</p>
+<hr>
+<h2>5. Tibial bone compression promotes recovery after brain injury through osteocyte PIEZO1</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Nature Neuroscience</em>，online 2026-09-21  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1038/s41593-026-02422-w">https://doi.org/10.1038/s41593-026-02422-w</a></li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+动态胫骨轴向加压（DCTAL）在小鼠卒中与 TBI 模型、以及猪 TBI 模型中提高存活并促进运动与认知恢复；减少神经元丢失、减轻慢性炎症与星形胶质增生、促进再生。敲除骨细胞机械敏感通道 Piezo1 可逆转获益；DCTAL 鼠血清可重现保护效应。骨细胞直接分泌 IL-1R2、APOL11a、HSP70 等，并间接抬高血清 BDNF、PF4、多巴胺，协同对抗脑损伤。</p>
+<p><strong>(b) 研究方法</strong><br>
+小鼠 + 猪脑损伤模型；骨细胞条件性 Piezo1 缺失；血清转移实验；分泌组 / 因子层面的机制解析。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+提出可调制的 <strong>骨—脑内分泌轴</strong>：机械负荷经骨细胞 PIEZO1 驱动脑修复，为卒中/TBI 康复提供全新非颅内干预假说，基础突破色彩强。</p>
+<hr>
+<p><strong>核验说明：</strong> 5 篇均经 PubMed + Crossref 核对标题、期刊与 DOI；窗口内无合格论文短缺。上周 digest（09-21）条目未重复纳入。JNIS / JNS / Neurology / Nature Neuroscience 均属领域顶刊或 Q1/中科院高区门槛。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>每周SCI文献速览（2026-09-21）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-09-21</link>
+      <guid isPermaLink="false">weekly-sci-2026-09-21</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 +0800</pubDate>
+      <description>本周 5 篇均过刊级门槛——PROTECT-MT 球囊导引导管按闭塞部位的探索性分析（JNIS）、aSAH 合并颈动脉粥样硬化与迟发梗死（JNS）、左乙拉西坦靶向 DMG 的 GABA 突触（Nature Medicine）、单枚高密度 ECoG 同时解码言语与手势（Nature Neuroscience），以及颅颈动脉夹层超急性期复发形态学风险（Neurology）。</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-09-21）</h1>
+<p><strong>TLDR：</strong> 本周 5 篇均过刊级门槛——PROTECT-MT 球囊导引导管按闭塞部位的探索性分析（JNIS）、aSAH 合并颈动脉粥样硬化与迟发梗死（JNS）、左乙拉西坦靶向 DMG 的 GABA 突触（Nature Medicine）、单枚高密度 ECoG 同时解码言语与手势（Nature Neuroscience），以及颅颈动脉夹层超急性期复发形态学风险（Neurology）。</p>
+<hr>
+<h2>1. Balloon guide catheter outcomes by occlusion site in the randomized PROTECT-MT trial</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Journal of NeuroInterventional Surgery</em>，online 2026-09-18  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1136/jnis-2026-025857">https://doi.org/10.1136/jnis-2026-025857</a>  </li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+PROTECT-MT 随机试验的探索性二次分析，在 329 例有核心实验室判定前循环闭塞部位的患者中，比较球囊导引导管（BGC）相对对照对 90 天 mRS 分布的影响是否随闭塞部位（颅内 ICA / M1 / M2）而改变。交互作用未达统计显著（P=0.072）；按部位的校正 common OR 方向不一致（ICA、M1 偏向不利，M2 估计极不稳定），作者结论是<strong>尚不能据此做部位特异的导引导管选择</strong>。</p>
+<p><strong>(b) 研究方法</strong><br>
+随机对照试验的预设/探索性二次分析；核心实验室判定闭塞部位；主要终点为 90 天 mRS 分布；用校正有序 logistic 回归检验 treatment×occlusion-site 交互；ICA vs MCA 为父方案预设，三分类与多重校正后的次级交互为探索性。注册号 NCT05592054。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+在已完成的 BGC 随机证据上，把“闭塞部位是否修饰效应”说清楚，并明确 <strong>M2 亚组效力不足、不可外推</strong>——对取栓路径与导引导管选择讨论很有节制的价值，避免把探索性交互当成操作指南。</p>
+<hr>
+<h2>2. Carotid atherosclerotic disease in aneurysmal subarachnoid hemorrhage: an underrated risk for cerebral infarction</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Journal of Neurosurgery</em>，online / PubMed 2026-09-18（Europe PMC firstPublicationDate 同日）  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.3171/2026.3.JNS252031">https://doi.org/10.3171/2026.3.JNS252031</a>  </li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+单中心回顾性队列（2004–2016，有 CTA 的 aSAH 378/799），用 NASCET 评分量化颈动脉粥样硬化疾病（CAD）。校正出血严重度、ICA 血管痉挛、吸烟、高血压等后，CAD 独立关联 6 个月不良预后（mRS≥4）及 <strong>ICA 供血区梗死</strong>；时间分层上主要与 <strong>迟发梗死（&gt;48 h）</strong> 相关，与早期梗死无关——提示低灌注/侧支储备在迟发缺血中可能被低估。</p>
+<p><strong>(b) 研究方法</strong><br>
+连续病例回顾；CTA 计算 NASCET；终点含梗死发生、时间（≤48 h vs &gt;48 h）、ICA 及亚区定位、6 个月 mRS≥4；二分类 logistic 回归多因素校正。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+把 <strong>颅外 CAD/狭窄—低灌注</strong> 拉回 aSAH 预后框架，而不只盯着痉挛；对华山侧“大血管狭窄—慢性低灌注—认知/缺血”语境也有直接对话价值——aSAH 急性期亦需重视基线颈动脉粥样硬化负荷。</p>
+<hr>
+<h2>3. Levetiracetam therapeutically targets GABAergic synapses in diffuse midline glioma</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Nature Medicine</em>，online 2026-09-17  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1038/s41591-026-04646-6">https://doi.org/10.1038/s41591-026-04646-6</a>  </li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+真实世界回顾显示儿童弥漫中线胶质瘤（DMG）服用左乙拉西坦者总生存更长，而半球高级别胶质瘤未见类似信号。临床前模型中，左乙拉西坦降低 DMG 增殖与荷瘤、延长原位移植鼠生存，对半球 HGG PDX 无效。机制上选择性地减弱 <strong>胶质瘤特异的低频 GABA 突触传递</strong>，且独立于传统抗癫痫靶点 SV2A——与“GABA 神经元→胶质瘤突触促进 DMG 生长”的近期认识一致。</p>
+<p><strong>(b) 研究方法</strong><br>
+儿童胶质瘤真实世界生存关联 + DMG/半球 HGG 原位异种移植药效学；电生理评估胶质瘤 vs 正常神经元的 GABA 突触电流；与 SV2A 依赖抗癫痫机制对照。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+把常用抗癫痫药重新定位为 <strong>针对 DMG 神经—胶质突触微环境的潜在疾病修饰手段</strong>，并强调亚型特异性；为后续前瞻性临床研究提供清晰假说，而非笼统“抗癫痫药改善胶质瘤预后”。</p>
+<hr>
+<h2>4. Simultaneous speech and gesture decoding for multimodal communication in paralysis</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Nature Neuroscience</em>，online 2026-09-14  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1038/s41593-026-02446-2">https://doi.org/10.1038/s41593-026-02446-2</a>  </li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+3 名瘫痪参与者植入单枚高密度皮层脑电（ECoG）后，先可靠解码孤立上肢与口面部运动；再以并行言语解码器与手势解码器，在尝试同时或单独发声/做手势时驱动个性化虚拟化身。模型同时用孤立与同时任务数据训练后，跨行为情境表现提升——证明 <strong>一块皮层植入可支撑多效应器控制</strong>，朝更自然的交流型 BCI 迈进一步。</p>
+<p><strong>(b) 研究方法</strong><br>
+人类高密度 ECoG BCI；孤立运动解码验证；并行多解码器控制虚拟化身；比较孤立 vs 联合训练策略对跨情境泛化的影响。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+突破既往“只解言语或只解手势”的单通道范式，展示 <strong>同一植入体上的多模态交流</strong>；对卒中/神经变性致交流障碍的神经外科—神经工程交叉极具前瞻意义。</p>
+<hr>
+<h2>5. Vascular Imaging Features and Time-Specific Recurrence Risk After Craniocervical Artery Dissection</h2>
+<ul>
+<li><strong>Journal / Date：</strong> <em>Neurology</em>，online 2026-09-18（刊期标注 2026-10-13）  </li>
+<li><strong>DOI：</strong> <a href="https://doi.org/10.1212/WNL.0000000000218546">https://doi.org/10.1212/WNL.0000000000218546</a>  </li>
+</ul>
+<h3>解说</h3>
+<p><strong>(a) 研究内容</strong><br>
+韩国全国 CRCS-K-NIH 登记（2011–2021）：75,903 例急性缺血卒中/TIA 中 711 例（0.94%）在症状 7 天内确诊颅颈动脉夹层（CCAD；中位发病至就诊 7.7 h）。1 年 MRI 证实的再发缺血卒中约 19.9%，但 <strong>高度集中于超急性期</strong>（第 1 天 8.7%，1 周内 17.4%）；颅内 vs 颅外位置与复发无关，而 <strong>无扩张的狭窄</strong> 与 <strong>双腔征</strong> 独立升高 1 年风险，双腔征尤其关联第 2–3 天复发。</p>
+<p><strong>(b) 研究方法</strong><br>
+多中心登记队列；发病 7 天内入组以减少既往研究的延迟入组偏倚；主要终点为 1 年再发缺血卒中（需 MRI 确认新发/扩大梗死）；按 ≤1、2–3、4–7、&gt;7 天分层评估部位与血管形态。</p>
+<p><strong>(c) 创新点 / 行业意义</strong><br>
+用“时间特异 + 形态特异”替代笼统的颅内/颅外二分，强调 <strong>超急性监测窗口与双腔/狭窄形态的风险分层</strong>——对二级预防强度与复查节奏更有操作含义（东亚人群、回顾设计需外推谨慎）。</p>
+<hr>
+<h2>Machine checklist</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>DOI</th>
+<th>Journal filter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>10.1136/jnis-2026-025857</code></td>
+<td>JNIS — field top neurointervention journal</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>10.3171/2026.3.JNS252031</code></td>
+<td>J Neurosurg — named field top neurosurgery journal</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>10.1038/s41591-026-04646-6</code></td>
+<td>Nature Medicine — Nature family / top-tier clinical translational</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>10.1038/s41593-026-02446-2</code></td>
+<td>Nature Neuroscience — Nature family / top basic neuroscience</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>10.1212/WNL.0000000000218546</code></td>
+<td>Neurology — named clinical neurology top journal</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Actual date range searched：</strong> 2026-09-14 → 2026-09-21（PubMed <code>edat</code>；publisher online dates / Europe PMC <code>firstPublicationDate</code> 交叉核实；online-first OK）  </li>
+<li><strong>Count delivered：</strong> <strong>5 / 5</strong>（门槛内满额；未用低影响力期刊凑数）  </li>
+<li><strong>Excluded of note：</strong> Medical Xpress 2026-09-14 报道的 JNIS AI-LVO 文（DOI <code>10.1136/jnis-2026-025339</code>）publisher electronic pub 为 <strong>2026-06-02</strong>，不在本周窗。</li>
+</ul>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

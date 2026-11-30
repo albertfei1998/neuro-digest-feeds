@@ -1,0 +1,900 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>神经介入AI与MedTech产业日报</title>
+    <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
+    <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 30 Nov 2026 21:41:00 +0800</lastBuildDate>
+    <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
+    <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-30）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-30</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 21:01:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的上市许可或交割，而是FDA官方可下载摘录在今早更新：现行510(k)/De Novo摘录已补到决定日 2026-11-29，PMA文件已补到决定日 2026-11-27。在这轮补档里，没有发现符合本刊范围的新的原PMA、Panel Track适应证扩大，或神经介入 / 卒中影像AI相关510(k)/De Novo。窗口内行业媒体出现的，是NeuroNews对一篇已在2026年6月Online First发表的JNIS脑膜瘤单纯栓塞多中心研究的访谈综述，不能当成今天才首次公开的关键结果。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的波士顿科学优先票据（此前已核验文件仍写预计2026-12-01或前后交付）及其随后的Penumbra收购、美敦力—Contego，以及12-02的Brainomix RSNA海报。
+
+建议先读：下面的空窗结论，以及“官方摘录今天更新，不等于今天才做出新的神经介入批准”这一句。不必为了凑条数去重读旧事件。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-30<br>
+执行时间：2026-11-30 08:01（America/New_York，EST，UTC-5）；对应 2026-11-30 21:01（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-29 08:03 至 2026-11-30 08:01（America/New_York，EST，UTC-5）；对应 2026-11-29 21:03 至 2026-11-30 21:01（Asia/Shanghai）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的上市许可或交割，而是FDA官方可下载摘录在今早更新：现行510(k)/De Novo摘录已补到决定日 <strong>2026-11-29</strong>，PMA文件已补到决定日 <strong>2026-11-27</strong>。在这轮补档里，没有发现符合本刊范围的新的原PMA、Panel Track适应证扩大，或神经介入 / 卒中影像AI相关510(k)/De Novo。窗口内行业媒体出现的，是NeuroNews对一篇已在2026年6月Online First发表的JNIS脑膜瘤单纯栓塞多中心研究的访谈综述，不能当成今天才首次公开的关键结果。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的波士顿科学优先票据（此前已核验文件仍写预计2026-12-01或前后交付）及其随后的Penumbra收购、美敦力—Contego，以及12-02的Brainomix RSNA海报。</p>
+<p>建议先读：下面的空窗结论，以及“官方摘录今天更新，不等于今天才做出新的神经介入批准”这一句。不必为了凑条数去重读旧事件。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>FDA官方文件今天更新，不等于今天才作出新的批准；行业媒体今天访谈一篇论文，也不等于这篇论文今天才首次发表。</strong> 要把三层日期分开写：决定日（FDA作出SE或APPR的日期）、官方摘录/数据库更新日期，以及公司或媒体的首次公开日。本期看到的，是现行510(k)摘录和PMA文件在2026-11-30清晨更新，把此前未写入摘录的11-23至11-29（510(k)）和11-23至11-27（PMA）决定补了进来；这些决定日本身大多早于本期窗口。同样，一篇会议或媒体综述引用的数字，要先核对其同行评审论文的Online First日期，才能判断是不是“今日新的临床首次披露”。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：FDA官方510(k)摘录与PMA文件今早更新，补档区间内未见符合本刊范围的重大新决定</h3>
+<p>事件时间：现行510(k)/De Novo摘录 <code>pmnlstmn.zip</code> 的HTTP Last-Modified为2026-11-30 10:13:12 GMT（05:13:12 EST），内部文本时间戳为2026-11-30 00:27；PMA文件 <code>pma.zip</code> 的HTTP Last-Modified为2026-11-30 10:13:06 GMT（05:13:06 EST），内部文本时间戳为2026-11-30 00:39。上述更新落在本期窗口内，但文件中新出现的决定日本身为2026-11-23至2026-11-29（510(k)）和2026-11-23至2026-11-27（PMA），多数早于本期窗口起始。全量510(k)文件 <code>pmn96cur.zip</code> 本期未更新（HTTP Last-Modified仍为2026-11-23 10:08:27 GMT，内部时间戳仍为2026-11-23 00:26，最大决定日仍为2026-11-22）。</p>
+<p>事件类型：官方摘录更新 / 监管补查；不是窗口内新的原PMA或神经介入510(k)首次公开。</p>
+<p>核心事件：现行510(k)摘录最大决定日由上期的2026-11-22更新到 <strong>2026-11-29</strong>，2026-11-23及之后共72条；PMA最大决定日由上期的2026-11-20更新到 <strong>2026-11-27</strong>，2026-11-21及之后共32条PMA/补充决定。逐条核对后，未发现符合本刊范围的新的原PMA、Panel Track适应证扩大，或神经介入器械、卒中影像AI相关510(k)/De Novo。摘录中2026-11-16及之后亦无新的De Novo记录；该摘录可见的最近De Novo仍为2026-11-10的DEN250069、DEN250070（均非本刊范围）。需要单独记下、但不构成本刊主事件的相邻条目包括：iSchemaView（RapidAI的法人名称）的 <strong>K262882</strong>（Rapid Aortic Dissection A / Rapid Aortic Dissection B），决定日 <strong>2026-11-23</strong>，产品代码QAS，决定为SESE，分类名为Radiological Computer-Assisted Triage And Notification Software，适应证为主动脉夹层分诊软件，<strong>不属于卒中或神经介入影像AI</strong>；以及Mobia Medical的Paired VNS植入导线PMA补充 <strong>P210007/S009</strong>，决定日 <strong>2026-11-27</strong>，类型为Real-Time Process，理由为“Change Design/Components/Specifications/Material”，属于卒中康复神经调控而非血管内器械。本期官方摘录中未见2026-11-30当日的510(k)或PMA决定；不能把“摘录在执行时尚未出现11-30决定”写成“当天全天确认没有、且日后也不会补登”。证据置信度：官方可下载文件本身高；在线510(k)/PMA日期区间检索本期未返回可用结果页，故对尚未写入摘录的决定不能作完整阴性结论。</p>
+<p>原始来源：
+- 510(k)记录页（K262882，决定日2026-11-23）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262882">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262882</a>
+- PMA记录页（P210007/S009，决定日2026-11-27）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210007S009">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P210007S009</a></p>
+<h3>背景（不计入本期新事件）：NeuroNews今日访谈综述讨论JNIS脑膜瘤单纯栓塞研究，论文Online First早于本期窗口</h3>
+<p>事件时间：NeuroNews文章时间为2026-11-30 09:26:35 UTC（04:26:35 EST），落在本期窗口内。所讨论的同行评审论文《Progressive intracranial meningioma regression after standalone endovascular embolization: a multicenter study》在JNIS网站的Online First路径为 <code>/content/early/2026/06/25/jnis-2026-025537</code>，DOI为10.1136/jnis-2026-025537，表明其Online First日期为2026-06-25；本期打开的页面未另外给出精确到时分的发表时钟。因此，今日稿件是对已发表研究的访谈综述，不是该研究结果的首次公开。</p>
+<p>事件类型：行业媒体访谈 / 已发表研究综述；不是新的FDA决定，也不是关键性试验或首次人体结果的一级首次披露。</p>
+<p>公司及产品：这是一项由Simone Peschillo等作者报告的学术多中心回顾性研究，不是某一家监测范围内公司的产品上市或融资事件。研究评估的是颅内脑膜瘤的单纯血管内栓塞（而非传统术前辅助栓塞）。NeuroNews转述称，作者计划开展一项前瞻性、多中心试验，拟纳入约20个中心，并以EVOH类液体栓塞剂为唯一栓塞材料；该计划试验的登记号、启动状态和样本量在本期NeuroNews稿与已打开的论文摘要中未作为已完成注册的一级事实核验，不能写成已经开始入组或已有新终点。</p>
+<p>核心事件：论文摘要报告41个脑膜瘤、40例患者、4个中心；总肿瘤体积中位下降在1个月、6个月和12个月分别为28.6%、57.1%和81.7%；mRS在40例中的39例保持稳定或改善；41个病灶中4例出现并发症（9.8%），其中仅1例导致mRS从0降至1；随访期内无患者需要后续手术或放疗。这些数字来自已发表论文摘要和今日访谈转述，不是本期新产生的终点。作者在访谈中强调这是经选择病例的回顾性结果，不能过度外推，且栓塞并非无风险。证据置信度：论文Online First路径、DOI与摘要数字可核对，高；今日NeuroNews时分可核对；计划中前瞻性试验的登记状态本期未独立核验。</p>
+<p>为何不作为本期主事件：筛选标准要求的是新的监管决定、关键结果首次披露或重大上市。该研究的首次公开不在本期窗口，今日稿件也不是产业公司的一级公告。</p>
+<p>原始来源：
+- NeuroNews访谈（2026-11-30 09:26:35 UTC）：<a href="https://neuronewsinternational.com/beyond-the-blood-vessels-endovascular-therapy-opens-door-to-new-frontier-in-neuro-oncology/">https://neuronewsinternational.com/beyond-the-blood-vessels-endovascular-therapy-opens-door-to-new-frontier-in-neuro-oncology/</a>
+- JNIS Online First（路径日期2026-06-25）：<a href="https://jnis.bmj.com/content/early/2026/06/25/jnis-2026-025537">https://jnis.bmj.com/content/early/2026/06/25/jnis-2026-025537</a>
+- DOI：<a href="https://doi.org/10.1136/jnis-2026-025537">https://doi.org/10.1136/jnis-2026-025537</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载文件在本期窗口内更新，细节见上。openFDA的510(k)/PMA <code>last_updated</code> 仍为2026-11-16，按决定日降序可见的最新记录仍停在2026-11-15，不能作为本期否定证据。本期尝试的在线510(k)/PMA日期区间检索只返回了检索表单页，未能形成可用的结果列表；在线De Novo检索未能按设定的决定日区间正确过滤（返回了未限定区间的结果页），因此不以这两类在线检索作为阴性结论。就已更新的官方摘录而言：窗口内及补档区间中，未核实到符合本刊范围的新的原PMA、Panel Track适应证扩大或神经介入/卒中影像AI相关510(k)/De Novo。</li>
+<li>突破性器械认定：本期未完成FDA Breakthrough Device公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开Viz.ai新闻页、RapidAI新闻/博客页、Aidoc新闻页和Brainomix新闻页。未见窗口内新的公司一级公告。Aidoc页面可见的最近条目仍为2026-11-24关于CARE Abdomen &amp; Chest在欧洲部署的消息，已在此前日报按腹部/胸部、范围外记录。Bracco在RSNA的新闻稿时间为 <strong>2026-11-29 06:00 ET</strong>，早于本期窗口起始（08:03 EST）约2小时，内容是展示此前已公告的UPTUNITY | Aneurysm（K262062 / K262147，决定日2026-10-19/20，公司公告2026-11-13），不是新的FDA决定。iSchemaView的K262882（决定日2026-11-23）为主动脉夹层分诊软件，不属于本刊卒中影像AI范围；本期未核验到该公司就该批件发布的新闻稿时分。窗口内未核实到新的卒中影像AI监管决定、融资或关键临床结果首次披露。</li>
+<li>机械取栓 / 导管 / 血流导向装置：已打开Penumbra新闻与新闻稿页、Medtronic新闻页、Stryker新闻页、Boston Scientific新闻页、Route 92、Imperative Care、Spryte、Perfuze、Contego页面，以及Endovascular Today新闻列表。Medtronic新闻页可见的最近稿仍为2026-11-24财年第二季度业绩（已在11-24日报记录）。Endovascular Today列表可见的最近条目仍为2026-11-25的静脉领域消息及更早报道，窗口内无新的神经介入稿。InspireMD新闻/IR页与Balt、Terumo Neuro新闻页本期未能打开。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或重大上市事件。</li>
+<li>神经介入机器人：已打开Remedy Robotics首页、XCath首页和Robocath新闻页，未见窗口内可核验的新公告。Stereotaxis的SEC最近申报自2026-11-28起无新的8-K或其他重大申报。Microbot同期同样无新的8-K。窗口内未核实到XCath、Robocath、Remedy Robotics或Stereotaxis的新的重大监管、融资或临床结果公告。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API可用。LastUpdatePostDate / StudyFirstPostDate / ResultsFirstPostDate：2026-11-30分别为1395、156、17；2026-11-28与2026-11-29仍为0（与上期执行时相同，周末日精度字段至本期仍未回补）；2026-11-26仍为0（感恩节当日字段至本期仍未回补）；2026-11-27计数与近期各期一致。关键词叠加后，已翻完LastUpdatePostDate在11-28至11-30范围内的全部105条。其中与本刊更接近、但均不能作为本期主事件的登记更新包括：ESCAPE-MeVO（NCT05151172）在2026-11-30补登更新（提交日2026-11-23），状态为COMPLETED，实际完成日写为2026-03-31，实际入组530，<strong>无结果模块</strong>；该试验90天主要结果已于2025-02-05在NEJM发表，今日更新不是结果首次披露。EMMA-Can（NCT04750200）同样在2026-11-30补登更新（提交日2026-11-27），状态仍为ACTIVE_NOT_RECRUITING，主要完成日仍为估计的2027-08-31，<strong>无结果模块</strong>；该试验的复发率结果至少已在2026-06-24的Shared Health医院通报中公开，今日更新也不是结果首次披露。另有UMC Utrecht的ANEURYSM@RISK（NCT07111975）于2026-11-30更新，仍为观察性、尚未完成、估计入组3800、无结果。ResultsFirstPostDate在11-26至11-30范围内，神经相关条目仍为上期已说明的SESAME（NCT03417349）结果模块补登，其余为范围外的房颤与疼痛研究。因此：本期窗口内未核实到关键性试验或首次人体结果的新的一级首次披露。但不能把11-28、11-29或11-26在执行时仍为0写成“当日全天确认没有、且日后也不会回补”，也不能把登记状态更新写成新的终点披露。</li>
+<li>融资并购：已用SEC submissions API核验InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis、Microbot的最近申报。这些公司自2026-11-28起没有新的Form 8-K、6-K或交割文件。EFTS对2026-11-28和2026-11-29的8-K检索均为0条；对2026-11-30的8-K检索在执行过程中由112条增至125条，已核验到的发行人名单中无上述监测公司，且该索引主要提供申报日而非接受时分，部分申报可能晚于08:01 EST截止。未把这125条写成已逐份打开全文。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，此前已核验文件仍写预计2026-12-01或前后交付；Penumbra收购尚未交割；美敦力—Contego仍为已宣布意向、待交割。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO或并购交割。</li>
+<li>召回：openFDA device/recall的 <code>last_updated</code> 仍为2026-11-26。按 <code>event_date_posted</code> 降序可见的最近公布日仍为2026-11-05。本期对召回日期区间的openFDA查询因请求格式失败，不能作为区间阴性证据。官方召回可下载文件 <code>res.zip</code> 本期仍为HTTP 404。FDA Medical Device Recalls and Early Alerts列表页本期请求失败（404）。因这些页面与区间查询未能完成，不能写成“已完整确认无新的神经介入召回”；就已查询的openFDA降序列表而言，未见晚于2026-11-05公布的、可核对的神经介入重大召回。</li>
+<li>行业媒体：已打开NeuroNews首页、最新列表、RSS及其WordPress接口。窗口内新条目即上述2026-11-30 04:26:35 EST的脑膜瘤访谈综述。Vascular News WordPress接口显示，窗口内无新稿；最近一条为2026-11-27T17:03:58+00:00（12:03:58 EST）关于间歇性跛行与GLP-1的稿件，早于本期窗口且不属于神经介入范围。Endovascular Today新闻列表已打开，见上。LINNC Asia“The best of LINNC Asia 2026”索引页本期仍可见第一天、第二天综述，索引页标注“Last update on November 27, 2026”，未见第三天综述。MedTech Dive、MassDevice、Fierce Medtech、GlobeNewswire与BusinessWire门户本期返回403，未能形成完整可检索目录，不把未完整打开写成“已确认无稿”。PR Newswire最新列表页已打开，但可见日期解析不完整，不能把它当作已穷尽的电线检索。RSNA 2026（11-29至12-03）已开会，本期未核验到监测范围内公司在窗口内发布的新的关键结果新闻稿。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）今天最有信息量的变化，是监管可见度而不是新的定价事实：FDA把感恩节前后的510(k)和PMA补进了官方摘录，降低了“周末或节后藏着一份尚未被发现的神经介入批件”的不确定性，但补进来的记录本身并没有改写取栓、血流导向、颈动脉或卒中AI的投资假设。真正还挂在日程上的，仍是波士顿科学优先票据是否在12-01或前后交付、Penumbra收购和美敦力—Contego是否仍只是意向，以及Brainomix若在12-02的RSNA海报上拿出可核对的效应量。NeuroNews今天把脑膜瘤单纯栓塞重新放进讨论视野，只适合作为技术观察名单，不能提前定价为新的适应证或新产品拐点——论文在6月已经Online First，前瞻性试验也还没有可核对的登记与入组事实。文件更新适合用来排除误读，而不是用来交易“今天批准了新产品”。</p>
+<h2>阅读后自问</h2>
+<p>今天FDA官方摘录更新、并把K262882写进了数据库，为什么这份日报仍写“过去24小时未核实到符合筛选标准的重大新增产业事件”？如果你的回答里同时包含“K262882的决定日是2026-11-23，而且适应证是主动脉夹层、不是卒中或神经介入”以及“NeuroNews今天的脑膜瘤稿件所依据的JNIS论文Online First是2026-06-25，不是今天才首次公开”，就说明今天的日期边界和适应证边界已经读清楚了。若还想再看一层，可对照波士顿科学优先票据此前披露的预计交付日2026-12-01，为什么在尚未出现交割8-K之前，仍不能写成“交易已经完成”。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为2026-11-17至2026-11-29。近7日交叉去重覆盖2026-11-23至2026-11-29。本系列于2026-11-17首次执行，无法对首期之前声称已完成日报交叉去重。本期已排除此前已收录的SESAME结果模块补登、Brainomix RSNA预告、Avicenna/Bracco UPTUNITY、Aidoc腹部/胸部部署、LINNC Asia第一天与第二天综述、波士顿科学票据定价、美敦力—Contego宣布、InspireMD相关融资与上市事件、Terumo RESTORE转载等。K262882、P210007/S009、NeuroNews脑膜瘤访谈以及ESCAPE-MeVO / EMMA-Can的登记更新此前各期未作为主事件写入，本期按补档或非首次披露处理，不计入新事件。</li>
+<li>术语已核对：未把官方摘录更新日期写成决定日，也未把K262882写成卒中AI或神经介入批件；未把P210007/S009的设计变更写成新适应证批准或血管内器械批准；未把JNIS Online First论文的今日访谈写成结果首次披露；未把CT.gov状态更新写成终点首发；未把已宣布/已定价但未交割的并购或票据写成已完成；未把De Novo在线检索失败外推为Breakthrough认定的完整阴性；未把全量510(k)文件未更新写成“确认11-30无决定”。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。未使用openFDA因请求格式失败的日期区间查询作为阴性证据。</li>
+<li>检索限制：全量510(k)文件 <code>pmn96cur</code> 仍停在决定日2026-11-22；未完成可用的在线510(k)/PMA/召回/突破性器械数据库日期区间检索；openFDA 510(k)/PMA滞后；部分公司新闻页（InspireMD、Balt、Terumo Neuro、Avicenna、CereVasc）及MassDevice / MedTech Dive / Fierce / GlobeNewswire / BusinessWire的完整目录未能核验。未声称已完成全部公司IR穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-29）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-29</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 21:03:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。本期窗口是感恩节后的星期六早晨到星期日早晨，一级来源与已打开的行业媒体都符合周末空窗：没有可核对的新的 FDA 决定、融资或并购交割，也没有关键临床结果的首次披露。窗口内唯一需要分清的，是 LINNC Seminar Asia 在其网站标注“Last update on November 28, 2026”的第二天综述——内容是会议教学回顾（CereVasc eShunt、EP01 血管内电极和一台 PICA 血流导向演示病例），不是关键性试验主要终点或监管决定的首次公开；且该页只有日期、没有时分，无法判断它是落在本期窗口内，还是落在 11-28 08:00 EST 之前。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 12-02 的 Brainomix RSNA 海报。
+
+建议先读：下面的空窗结论，以及“会议每日综述不等于关键结果首次公开”这一句。不必为了凑条数去重读旧事件。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-29<br>
+执行时间：2026-11-29 08:03（America/New_York，EST，UTC-5）；对应 2026-11-29 21:03（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-28 08:00 至 2026-11-29 08:03（America/New_York，EST，UTC-5）；对应 2026-11-28 21:00 至 2026-11-29 21:03（Asia/Shanghai）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。本期窗口是感恩节后的星期六早晨到星期日早晨，一级来源与已打开的行业媒体都符合周末空窗：没有可核对的新的 FDA 决定、融资或并购交割，也没有关键临床结果的首次披露。窗口内唯一需要分清的，是 LINNC Seminar Asia 在其网站标注“Last update on November 28, 2026”的第二天综述——内容是会议教学回顾（CereVasc eShunt、EP01 血管内电极和一台 PICA 血流导向演示病例），不是关键性试验主要终点或监管决定的首次公开；且该页只有日期、没有时分，无法判断它是落在本期窗口内，还是落在 11-28 08:00 EST 之前。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 12-02 的 Brainomix RSNA 海报。</p>
+<p>建议先读：下面的空窗结论，以及“会议每日综述不等于关键结果首次公开”这一句。不必为了凑条数去重读旧事件。</p>
+<h2>今日需要分清的一个概念</h2>
+<p>一份会议网站今天更新的每日综述，不等于今天才第一次出现可定价的临床或监管事实。要先核三件事：第一，综述里提到的入组完成、试点数据或病例随访，是否早已有公司公告或论文；第二，装置是否仍被明确写为研究性产品；第三，有没有新的主要终点数字、FDA 决定或融资交割。LINNC Asia 第二天综述中的 eShunt，其关键性试验 STRIDE 完成入组的公司一级公告日期是 2026-06-23，结果仍待公布；eShunt 与 EP01 在综述中也被标明为 investigational。因此，即使这篇综述的公开时分落在本期窗口，也不应升格为本期新的产业主事件。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：LINNC Asia 第二天综述标注日期为 2026-11-28，内容为会议教学回顾，不是关键结果或监管决定的首次公开</h3>
+<p>事件时间：LINNC 页面标注 “Last update on November 28, 2026”，具体时分未披露。新加坡为 SGT（UTC+8）。本期窗口起始 2026-11-28 08:00 EST 相当于 2026-11-28 21:00 SGT，因此若综述在新加坡当日日间发布，可能早于本期窗口；因缺乏时分，不能把该页断定为窗口内首次公开，也不能排除它落在窗口内。上期已记录同一栏目的第一天综述（标注 Last update on November 27, 2026）。本期在“The best of LINNC Asia 2026”索引页未发现第三天综述。</p>
+<p>事件类型：学术会议每日综述 / 教学回顾；不是新的 FDA 决定，也不是关键性试验或首次人体结果的一级首次披露。</p>
+<p>公司及产品：综述“Innovation of the day”提及两件研究性装置。其一是 CereVasc 的 eShunt，为经静脉、穿过硬膜的血管内脑脊液分流装置，用于正常压力脑积水（NPH），由 Vitor Mendes Pereira 教授介绍；综述称早期试点数据“striking”，并称对照脑室腹腔分流的 STRIDE 随机试验“has completed enrollment”。其二是 Yuji Matsumaru 医生介绍的 EP01 血管内电极，用于定位癫痫灶：0.010 英寸电极经颈静脉置入，最多可同时放置 6 根于上矢状窦、海绵窦和横窦，综述称可留置最长两周且无需抗凝。页面脚注写明“eShunt and EP01 electrodes are investigational”。另有一台教学病例：在约 2–3 mm、迁曲的 PICA 分支置入 Balt Silk Vista Baby（2.25 × 10 mm），并展示 6 个月、1 年和 4 年随访。上述临床评价均为会议综述和现场评论，不是本期新的可核对终点数据。</p>
+<p>核心事件：这是会议第二天的在线回顾，不是新的上市许可、融资或结果首发。CereVasc 已在 2026-06-23 发布 STRIDE 完成入组的一级公告（公司稿落款 BOSTON, June 23, 2026；页面 <code>datePublished</code> 为 2026-06-23T10:00:31+00:00），当时写明在 32 个中心完成入组，正在推进剩余治疗与随访，并预期在主要终点完成后公布 topline，装置“has not been approved by the FDA or any other regulatory agency for commercial sale”。本期未核验到 STRIDE 结果或 PMA 提交/批准的新的一级披露。证据置信度：综述日期和“investigational”脚注有 LINNC 页面支持；STRIDE 完成入组的日期和待公布结果有公司 6 月公告支持；综述的具体时分未披露。</p>
+<p>为何不作为本期主事件：筛选标准要求的是新的监管决定、关键结果首次披露或重大上市，而不是把会议上的装置介绍和已公开的入组进展再写一遍。教学病例的长期随访也不是关键性试验的首次公开。</p>
+<p>原始来源：
+- LINNC Asia 第二天综述（标注 Last update on November 28, 2026，时分未披露）：<a href="https://www.linnc.com/Course-information/LINNC-Seminar-2026-Asia-Edition/The-best-of-LINNC-Asia-2026/From-hydrocephalus-to-epilepsy-exploring-new-endovascular-horizons-on-Day-2-in-Singapore">https://www.linnc.com/Course-information/LINNC-Seminar-2026-Asia-Edition/The-best-of-LINNC-Asia-2026/From-hydrocephalus-to-epilepsy-exploring-new-endovascular-horizons-on-Day-2-in-Singapore</a>
+- CereVasc STRIDE 完成入组公告（2026-06-23，<code>datePublished</code> 2026-06-23T10:00:31+00:00）：<a href="https://cerevasc.com/cerevasc-inc-completes-enrollment-in-stride-pivotal-trial-of-the-eshunt-system/">https://cerevasc.com/cerevasc-inc-completes-enrollment-in-stride-pivotal-trial-of-the-eshunt-system/</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载摘录较上期未再更新。<code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 HTTP Last-Modified 仍为 2026-11-23 10:08:27 GMT，上期已核验的最大决定日仍为 2026-11-22；<code>pma.zip</code> 的 Last-Modified 仍为 2026-11-23 10:08:22 GMT，最大决定日仍为 2026-11-20。因压缩包时间戳未变，本期未重新解包。<code>pmadec.zip</code>、<code>res.zip</code>、<code>denovo.zip</code> 本期仍为 HTTP 404。openFDA 的 510(k)/PMA <code>last_updated</code> 仍为 2026-11-16；按 <code>decision_date</code> 降序可见的最近决定日仍为 2026-11-15。对 510(k) 决定日 2026-11-23 至 2026-11-29、PMA 决定日 2026-11-21 至 2026-11-29 的区间查询返回无匹配（HTTP 404 / No matches found）。在线 510(k)/PMA 数据库的日期区间检索本期仍未完成（检索参数被重定向到表单首页，没有返回结果表）。因此不能声称“窗口内确认没有新的 510(k) 或 PMA 决定”，尤其不能覆盖摘录尚未纳入的 11-23 及之后决定。</li>
+<li>突破性器械认定：本期完成了在线 De Novo 数据库的日期区间检索：Decision Date From 11/23/2026 至 To 11/29/2026，页面明确返回 “No records were found”。按决定日降序可见的最近 De Novo 仍为 2026-11-10 的 Roche cobas pro i 601（DEN250070）和 Siemens Atellica IM Neurofilament Light Chain（DEN250069），以及已在 11-26 日报作为范围外记录的 Theraclion Sonovein（DEN250063，2026-11-04）。这只说明该 De Novo 公开库在上述日期内无新记录，不能外推为“已完整确认无新的 Breakthrough Device Designation”——本期未完成突破性器械认定专项库的日期区间检索。</li>
+<li>卒中影像 AI：已打开 Viz.ai、RapidAI（新闻与博客）、Aidoc、Brainomix 新闻页，以及 Avicenna.AI 首页。上述页面未见标注为 2026-11-28 或 11-29 的新公告；Avicenna 首页可见的最近相关条目仍为 2026-11-13 的 UPTUNITY | Aneurysm 510(k) 公告（K262062 / K262147），此前各期已排除，RSNA 展台预告也不构成新的 clearance。RSNA 公众新闻页与媒体页已打开，未见窗口内新的卒中影像 AI 新闻稿；该会期为 2026-11-29 至 12-03，禁售稿需登录，不能把未登录的媒体库写成“会期首日已确认无稿”。Brainomix 计划于 12-02 展示的 NCCT 生物标志物海报仍待核验，不是本期新事件。</li>
+<li>机械取栓/导管/FD：已打开 Medtronic、Stryker、Penumbra（新闻与新闻稿页）、Route 92 Medical、Contego、Perfuze、Imperative Care、Spryte 页面，以及 Endovascular Today 新闻列表。EVT 列表可见的最近条目停在 2026-11-25 的外周/静脉项目（enVVeno VenoValve、Theraclion Sonovein，已在 11-26 日报作为范围外记录）；最近的神经介入条目仍为 2026-11-22 对 Spryte INSYTE 的报道，已在 11-20 日报作为主事件收录。窗口内未见监测范围内公司的新的取栓、导管或血流导向监管决定、上市或关键结果首发。InspireMD 投资者新闻页与 Balt、Terumo Neuro 新闻页本期请求失败，不能写成这些公司“已确认无稿”。</li>
+<li>神经介入机器人：已打开 XCath 首页、Robocath 新闻页和 Remedy Robotics 首页，未见窗口内新的日期标注。Stereotaxis IR 新闻页本期返回 403，未能核验。未核实到窗口内新的神经介入机器人融资、监管决定或关键性试验结果首发。</li>
+<li>关键临床试验：ClinicalTrials.gov 在本期执行时，LastUpdatePostDate / StudyFirstPostDate / ResultsFirstPostDate：2026-11-29 均为 0；2026-11-28 仍为 0（与 2026-11-28 08:00 EST 上期执行时相同，当日日精度字段至本期仍未回补）；2026-11-26 仍为 0（感恩节当日字段至本期仍未回补）；2026-11-27 分别为 1222、236、22，与上两期执行时的计数相同。关键词叠加后，ResultsFirstPostDate 在 11-26 至 11-29 的范围内神经相关条目仍为上期已说明的 SESAME（NCT03417349）结果模块补登，另两条为范围外的糖尿病周围神经痛平台试验和房颤冷冻消融研究。因此：本期窗口内未核实到关键性试验或首次人体结果的新的一级首次披露。但不能把 11-28、11-29 或 11-26 在执行时仍为 0 写成“当日全天确认没有、且日后也不会回补”。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis、Microbot 的最近申报。这些公司自 2026-11-27 起没有新的 Form 8-K、6-K 或交割文件。EFTS 对 2026-11-28 和 2026-11-29 的 8-K 检索均为 0 条，符合周末申报节奏。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，此前已核验文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布意向、待交割。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 仍为 2026-11-26。按 <code>event_date_posted</code> 降序可见的最近公布日仍为 2026-11-05。对 <code>event_date_posted</code> 或 <code>recall_initiation_date</code> 在 2026-11-10 至 2026-11-29 的日期范围查询返回无匹配（HTTP 404 / No matches found）。官方召回可下载文件 <code>res.zip</code> 本期仍为 HTTP 404。FDA Medical Device Recalls and Early Alerts 列表页及 CDRH 新批件综合页本期请求失败（404）。因这些页面未能打开，不能写成“已完整确认无新的神经介入召回”；就已查询的 openFDA 降序列表与区间检索而言，未见窗口内新公布的、可核对的神经介入重大召回。</li>
+<li>行业媒体：已打开 NeuroNews 首页、最新列表、RSS 及其 WordPress 接口。窗口内无新条目；最新产业稿仍为 2026-11-26T16:24:03+00:00（11:24:03 EST）的 Terumo Neuro RESTORE 转载，已在 11-27 日报记录。Vascular News WordPress 接口显示，窗口内无新稿；最近一条为 2026-11-27T17:03:58+00:00（12:03:58 EST）关于间歇性跛行与 GLP-1 的稿件，早于本期窗口且不属于神经介入范围。Endovascular Today 新闻列表已打开，见上。MedTech Dive、MassDevice、Fierce Medtech 门户本期返回 403，未能形成完整可检索目录，不把未完整打开写成“已确认无稿”。GlobeNewswire 与 BusinessWire 门户本期亦为 403。PR Newswire 最新列表页已打开，但可见日期解析不完整，不能把它当作已穷尽的电线检索。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）本期是感恩节后的星期日早晨，信息空窗符合假期与周末节奏，但不能把检索限制和尚未更新的 FDA 摘录写成“市场无事”。LINNC Asia 第二天综述把 eShunt 和血管内脑电重新放进神经介入的讨论视野，值得记入观察名单，却不能提前定价为 NPH 或癫痫诊断的准入拐点——STRIDE 的 topline 和 PMA 路径仍待一级披露，EP01 也仍是研究性装置。真正还挂在日程上的，仍是波士顿科学优先票据是否在 12-01 或前后交付、Penumbra 收购和美敦力—Contego 是否仍只是意向，以及 Brainomix 若在 12-02 的 RSNA 海报上拿出可核对的效应量。会议综述适合作为技术讨论背景，而不是新的定价事实。</p>
+<h2>阅读后自问</h2>
+<p>LINNC 今天这篇关于 eShunt 的会议综述，为什么不能写成“关键性试验已经成功”或“今天获得了上市许可”？如果你的回答里同时包含“STRIDE 完成入组的公司公告是 2026-06-23，结果仍待公布”和“页面把 eShunt 明确写为 investigational”，就说明今天的证据层级已经读清楚了。若还想再对照一层，可看这篇综述为什么只有“Last update on November 28, 2026”、没有时分，以及它和本期 08:00 EST 窗口起始之间还隔着怎样的时区不确定。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17 至 2026-11-28。近 7 日交叉去重覆盖 2026-11-22 至 2026-11-28。本系列于 2026-11-17 首次执行，无法对首期之前声称已完成日报交叉去重。本期已排除此前已收录的 SESAME 结果模块补登、IMPACT 与 Citadel 登记更新、TWIN2WIN-2 首次公开、Terumo RESTORE 的 NeuroNews 转载、Brainomix RSNA 预告、G-BA 关于 THUNDERBOLT 的 §137h 公告、LINNC Asia 第一天综述、波士顿科学票据定价、美敦力—Contego 宣布、InspireMD 相关融资与上市事件、Avicenna/Bracco UPTUNITY 等。LINNC 第二天综述此前各期未写入，本期按会议教学回顾处理，不计入新事件。</li>
+<li>术语已核对：未把会议综述写成关键结果首次披露或上市许可；未把 eShunt 完成入组写成 topline 或 PMA approval；未把 investigational 装置写成已获准上市；未把已宣布/已定价但未交割的并购或票据写成已完成；未把 De Novo 区间无记录外推为 Breakthrough 认定的完整阴性；未把官方摘录未更新写成“确认窗口内无 510(k)/PMA 决定”。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。</li>
+<li>检索限制：全量 510(k)/PMA 摘录仍停在决定日 2026-11-22 / 2026-11-20；未完成在线 510(k)/PMA/召回/突破性器械数据库的日期区间检索（De Novo 日期区间检索已完成并返回无记录）；openFDA 510(k)/PMA 滞后；部分公司新闻页（InspireMD、Balt、Terumo Neuro、Stereotaxis IR）及 MassDevice / MedTech Dive / Fierce / GlobeNewswire / BusinessWire 的完整目录未能核验。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-28）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-28</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 21:00:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或试验结果，而是把一件容易被误读的行政文件放回原位：德国联邦联合委员会（G-BA）发布了一份标注为 2026-11-27 的公告（具体时分未披露），就 Penumbra 的 THUNDERBOLT 计算机辅助真空取栓（CAVT）用于急性缺血性卒中，按《社会法典》第五部第 137h 条启动“信息补充”，并请其他相关高风险器械制造商在 2026-12-28 前报名。这不是新的 CE 标志，也不是德国已完成的效益评估或报销决定——THUNDERBOLT 的欧洲 CE 标志公司已在 2026-06-15 公告，该评估程序的起始日是 2026-11-09。对华山神外和投资跟踪而言，注意力仍应留在尚未完成的节点：波士顿科学优先票据此前文件仍写预计 2026-12-01 或前后交付，Penumbra 收购尚未交割，美敦力—Contego 仍为已宣布意向。
+
+建议先读：下面的空窗结论，以及“G-BA 今日公告 ≠ 新的欧洲上市许可或报销决定”这一句。若只想知道会议侧有没有“新的关键试验首发”，再看其他领域里对 LINNC Asia 第一天综述的说明。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-28<br>
+执行时间：2026-11-28 08:00（America/New_York，EST，UTC-5）；对应 2026-11-28 21:00（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-27 08:00 至 2026-11-28 08:00（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或试验结果，而是把一件容易被误读的行政文件放回原位：德国联邦联合委员会（G-BA）发布了一份标注为 2026-11-27 的公告（具体时分未披露），就 Penumbra 的 THUNDERBOLT 计算机辅助真空取栓（CAVT）用于急性缺血性卒中，按《社会法典》第五部第 137h 条启动“信息补充”，并请其他相关高风险器械制造商在 2026-12-28 前报名。这不是新的 CE 标志，也不是德国已完成的效益评估或报销决定——THUNDERBOLT 的欧洲 CE 标志公司已在 2026-06-15 公告，该评估程序的起始日是 2026-11-09。对华山神外和投资跟踪而言，注意力仍应留在尚未完成的节点：波士顿科学优先票据此前文件仍写预计 2026-12-01 或前后交付，Penumbra 收购尚未交割，美敦力—Contego 仍为已宣布意向。</p>
+<p>建议先读：下面的空窗结论，以及“G-BA 今日公告 ≠ 新的欧洲上市许可或报销决定”这一句。若只想知道会议侧有没有“新的关键试验首发”，再看其他领域里对 LINNC Asia 第一天综述的说明。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>德国 G-BA 按 §137h 发出“请其他厂家报名、并开放信息补充”的公告，不等于今天才获得 CE 标志，更不等于已经完成效益评估或获得住院支付路径。</strong> 需要分开写的是：CE 标志/符合性日期、医院向 InEK 提出首次 NUB 询问的日期、G-BA 评估程序起始日、官方公告/信息补充起止日，以及日后才可能出现的“具备评估前提 / 有效益、有潜力或无效益”决定。同样，会议次日综述里的病例讨论或注册研究再介绍，也不等于关键性试验或主要终点的首次公开。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：德国 G-BA 就 Penumbra THUNDERBOLT 的急性缺血性卒中计算机辅助真空取栓方法，于标注日期 2026-11-27 发出制造商报名及信息补充公告；CE 标志与程序起始日均早于本期</h3>
+<p>事件时间：G-BA 公告全文标注“Vom 27. November 2026”（2026-11-27），具体时分未披露。德国当时为中欧时间（CET，UTC+1）。本期窗口始于 2026-11-27 08:00 EST（即 14:00 CET）；若该公告在当天 14:00 CET 之前上网，则落在上期窗口之后段，不能把它自动写成“今日窗口内首次公开”。更早、也更关键的节点是：评估程序起始日 <strong>2026-11-09</strong>（医院已在与制造商 Penumbra, Inc. 协商一致的情况下向 G-BA 提交信息）；公司宣布欧洲 CE 标志的新闻稿日期为 <strong>2026-06-15</strong>，稿中并称此前一周已获得美国 FDA clearance。上述日期均早于本期窗口。本期未见 Penumbra 就此次 G-BA 公告发布的公司新闻稿，也未见相关 Form 8-K。</p>
+<p>事件类型：德国法定方法评估程序中的行政公告（§137h SGB V 信息补充启动，并按程序规则请其他相关高风险器械制造商报名）；不是新的 CE 标志，不是 FDA 510(k) clearance 或 PMA approval，不是效益评估结论，也不是报销或 NUB 已经获准。</p>
+<p>公司及产品：Penumbra, Inc.（美国）。产品名 Thunderbolt（公告与程序页均如此书写）。G-BA 程序页将产品列为 III 类，干预为“微处理器辅助取栓”，适应证为急性缺血性卒中；案号 <strong>BVh-26-006</strong>。公司 2026-06-15 稿将 THUNDERBOLT 称为计算机辅助真空取栓（CAVT）技术，由 Penumbra ENGINE 驱动，并称将与 RED 62、RED 68、RED 72 SILVER LABEL 或带 SENDit 技术的 RED 72 SILVER LABEL 导管预包装。这些是公司已公开的产品描述，不是本期新的监管决定内容。</p>
+<p>核心事件：程序页当前状态为“Informationsergänzung eingeleitet”（信息补充已启动）。信息补充起始日写为 2026-11-27，截止日期 2026-12-28。公告说明：2026-11-09，一家医院已向 G-BA 提交用于 §137h 评估的信息；G-BA 现请其他在德国市场上提供、且对该方法具有关键作用的高风险器械制造商，在 2026-12-28 前报名并提交符合性证明、EU 符合性声明和使用说明等材料。G-BA 将据此决定是否具备开展 §137h 评估的前提；即便进入评估，也还没有“有效益/有潜力/无效益”的结论。证据置信度：G-BA 程序页与 2026-11-27 公告 PDF 为一级来源，对“已发出报名及信息补充公告”“程序始于 11-09”“产品与案号”较高；公告具体上线时分未能核实；“将改变德国取栓支付或立即放量”没有一级证据，不能从这份公告推出。</p>
+<p>临床与投资要点（背景，非今日新的获批或支付结论）：对关注取栓器械欧洲放量的读者，这只说明德国已有医院为该方法提出首次 NUB 相关信息报送，正式评估程序在路上，下一步应看 12-28 前是否有其他制造商报名，以及 G-BA 是否认定具备评估前提。它不能改写“欧洲 CE 标志已在 6 月公告、美国 clearance 也已在当时稿件中提及”这一既有事实，也不能当成德国广泛入院使用或支付已经打开。主要风险包括：§137h 评估结果未定、可能得出无效益或仅有潜力而附条件、信息补充不等于销售放量、波士顿科学对 Penumbra 的收购仍未交割，公司自身亦在 6 月稿的前瞻性声明中提示交易可能无法按预期完成。</p>
+<p>原始来源：
+- G-BA 公告 PDF（标注日期 2026-11-27，具体时间未披露）：<a href="https://www.g-ba.de/downloads/39-261-8153/2026-11-27_Bekanntmachung-Meldung-MPH_BVh-26-006.pdf">https://www.g-ba.de/downloads/39-261-8153/2026-11-27_Bekanntmachung-Meldung-MPH_BVh-26-006.pdf</a>
+- G-BA 程序页（BVh-26-006，程序起始日 2026-11-09）：<a href="https://www.g-ba.de/bewertungsverfahren/verfahren-137h/81">https://www.g-ba.de/bewertungsverfahren/verfahren-137h/81</a>
+- 公司新闻稿（PR Newswire 转载页，2026-06-15，具体时分在该页仅到日期）：<a href="https://www.penumbrainc.com/press-releases/penumbra-expands-cavt-for-stroke-to-europe-with-ce-mark-for-thunderbolt/">https://www.penumbrainc.com/press-releases/penumbra-expands-cavt-for-stroke-to-europe-with-ce-mark-for-thunderbolt/</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载文件本期未更新。<code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 HTTP Last-Modified 仍为 2026-11-23 10:08:27 GMT，上期已核验的最大决定日为 2026-11-22；<code>pma.zip</code> 的 Last-Modified 仍为 2026-11-23 10:08:22 GMT，上期已核验的最大决定日为 2026-11-20。因压缩包未变化，本期未重新解包。<code>pmadec.zip</code>、<code>res.zip</code>、<code>denovo.zip</code> 仍为 HTTP 404。未完成在线 510(k)/PMA/De Novo/突破性器械数据库的日期区间检索。openFDA 的 510(k) 与 PMA <code>last_updated</code> 仍为 2026-11-16，按决定日降序可见的最新决定日仍为 2026-11-15，对 2026-11-20 至 2026-11-28（510(k)）及 2026-11-16 至 2026-11-28（PMA）的日期范围查询返回无匹配。因此：在已打开的官方摘录范围内，未见需要改写本期结论的新批件；但不能声称 2026-11-23 至 2026-11-28 已确认没有尚未入库的决定，也不能把 openFDA 的滞后写成“窗口内确认无批件”。</li>
+<li>突破性器械认定：未完成 Breakthrough Device 数据库的日期区间检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像 AI：已打开 Viz.ai 新闻页（可见的最近相关稿仍为 2026-11-16 已报道的 UpToDate 合作）、Aidoc 新闻页（最近一条为 2026-11-24 的 reif &amp; möller 在欧洲部署 CARE 腹部/胸部 CT 分诊，不属于卒中/神经介入主事件，且日期早于本期窗口）、Brainomix 内容中心（未见 11-27 或 11-28 的新公司稿；11-25 的 RSNA 海报预告已在上期记录）。RapidAI 与 Avicenna.AI 新闻目录本期请求失败（404），未能作为页面目录核验。NeuroNews 最新条目仍为 2026-11-26 的 RESTORE 转载与 Brainomix 转载，窗口内无新的卒中影像 AI 产业稿。窗口内未核实到卒中影像 AI 的新的已完成监管决定、首发关键临床结果或重大合作公告。</li>
+<li>机械取栓/导管/FD：已打开 Penumbra 新闻与新闻稿页、Medtronic 新闻页、Stryker 新闻页、Route 92 Medical 新闻页、Perfuze 首页、Contego 首页、Imperative Care 新闻页、Spryte 首页、Terumo Neuro 新闻页，均未见窗口内新的神经介入监管决定、首发关键临床结果或重大上市稿。Boston Scientific 新闻首页可见的最近条目仍为 11-25 的健康老龄化特写及更早的优先票据定价，未见交割公告。InspireMD 投资者新闻页本期请求失败（403），未能作为页面目录核验；但 SEC submissions API 显示其最近申报仍为 2026-11-20 的 8-K，窗口内无新的 8-K、6-K 或交割文件。Balt 首页本期未能稳定打开（SSL 失败）。NeuroNews 窗口内无新的取栓/FD 产业稿；Endovascular Today 新闻列表可见的最近日期仍为 11-25（静脉瓣膜与浅静脉反流等，超出范围）。Vascular News 首页有一篇 2026-11-27 11:30:36 GMT（06:30:36 EST，早于本期窗口起点约 1.5 小时）的外周动脉紫杉醇证据与适应性试验设计访谈，不属于神经介入产业事件。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或新的重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页、XCath 首页、Robocath 新闻页（可见的最近稿仍为更早日期）。Stereotaxis 投资者新闻页本期 SSL 证书不匹配，未能作为目录打开；SEC 显示其最近相关申报仍为已记录的 2026-11-19 Form D 等，早于本期窗口，窗口内无新的 8-K。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或神经介入临床结果公告。因 Stereotaxis 页面本身未能打开，不能把检索摘要写成“已完整核验无新稿”。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用（日期字段须使用 <code>AREA[…]RANGE[…]</code> 语法；用字段名加冒号的写法会把有记录的日期错报为 0，不能采用）。LastUpdatePostDate / StudyFirstPostDate / ResultsFirstPostDate：2026-11-28 均为 0；2026-11-26 仍为 0（感恩节当日日精度字段至本期执行时仍未回补）；2026-11-27 分别为 1222、236、22，与 2026-11-27 08:03 EST 上期执行时的计数相同，提示 11-27 的日精度记录在上期结束时已全部可见，本期未见新增条数。关键词叠加后，窗口相关的神经介入条目仍为上期已说明的 SESAME（NCT03417349）结果模块补登、Stryker IMPACT（NCT04572230）无结果更新，以及 TWIN2WIN-2（NCT07962370）的首次公开登记；另有已记录的外周范围更新（如 Penumbra STRIDE II，NCT06747117）。因此：本期窗口内未核实到关键性试验或首次人体结果的新的一级首次披露。但不能把 11-28 在执行时仍为 0 写成“当日全天确认没有、且日后也不会回补”，也不能把 11-26 仍为 0 写成已经永久空缺。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis 的最近申报。窗口内这些公司没有新的 Form 8-K、6-K 或交割文件。对 2026-11-27 的 EFTS 8-K 检索返回 162 条，发行人以公司名关键词筛查后，未见上述监测公司；该索引以申报日而非接受时分为主，不把这 162 条写成已逐份打开全文。2026-11-28（周六）的 8-K 检索为 0 条。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，此前已核验文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布意向、待交割。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 仍为 2026-11-26。按 <code>event_date_posted</code> 降序可见的最近公布日仍为 2026-11-05。对 <code>event_date_posted</code> 或 <code>recall_initiation_date</code> 在 2026-11-10 至 2026-11-28 的日期范围查询返回无匹配（HTTP 404 / No matches found）。官方召回可下载文件 <code>res.zip</code> 本期仍为 HTTP 404。FDA Medical Device Recalls and Early Alerts 列表页本期直接请求失败（404）；CDRH 新批件综合页请求失败（401）。未见明确属于神经介入器械、且在本期窗口内新公布的一级召回通告。因页面未能打开，不能写成“已完整确认无新的神经介入召回”。</li>
+<li>会议与行业媒体：LINNC Seminar Asia Edition（新加坡，2026-11-27 至 2026-11-29）已开始。LINNC 网站有一篇标注“Last update on November 27, 2026”的第一天综述（具体时分未披露），内容为病例演示、血流导向与瘤内装置讨论，以及 Contour / Artisse（INSPIRE 注册再介绍）/ WEB 等产业研讨会，不是关键性试验或主要终点的首次公开，不作为本期主事件。已打开 NeuroNews 首页、最新列表与 RSS（窗口内无新条目，最新产业稿仍为 11-26 11:24 EST 的 RESTORE 转载，已在上期记录）、Endovascular Today 新闻列表、Vascular News 首页与最新列表。MedTech Dive、MassDevice、Fierce Medtech 门户本期未能形成完整可检索目录（403），不把未完整打开写成“已确认无稿”。对 GlobeNewswire、PR Newswire、BusinessWire 的公开检索未见监测范围内公司标注为 2026-11-27 或 11-28 的新的一级产业公告；检索中可见 11-27 一篇“AI in Medical Devices”市场报告推销稿，不是监测公司的监管、融资或临床事件，也未采用其市场规模数字。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）本期是感恩节后的星期六早晨，信息空窗符合假期与周末节奏，但不能把检索限制和尚未更新的 FDA 摘录写成“市场无事”。G-BA 的公告只说明 THUNDERBOLT 在德国进入了 §137h 信息收集阶段，值得记入观察名单，却不能提前定价为欧洲支付或放量拐点；真正还挂在日程上的，仍是波士顿科学优先票据是否在 12-01 或前后交付、Penumbra 收购和美敦力—Contego 是否仍只是意向。Brainomix 的 NCCT 生物标志物若在 12-02 的 RSNA 海报上拿出可核对的效应量，值得作为影像 AI 产品叙事的观察点，但今天依然不能当作临床或商业拐点。LINNC Asia 的第一天综述适合作为技术讨论背景，而不是新的定价事实。</p>
+<h2>阅读后自问</h2>
+<p>德国 G-BA 今天这份关于 THUNDERBOLT 的公告，为什么不能写成“今日新获得欧洲上市许可”？如果你的回答里同时包含“公司 CE 标志公告是 2026-06-15”和“评估程序起始日是 2026-11-09，今天只是信息补充与制造商报名”，就说明今天的监管层级已经读清楚了。若还想再对照一层，可看这份公告的截止日期为什么是 2026-12-28，以及它和“已经获得德国报销”之间还隔着哪些未完成的决定。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17 至 2026-11-27。近 7 日交叉去重覆盖 2026-11-21 至 2026-11-27。本系列于 2026-11-17 首次执行，无法对首期之前声称已完成日报交叉去重。本期已排除此前已收录的 SESAME 结果模块补登、IMPACT 登记更新、TWIN2WIN-2 首次公开、Terumo RESTORE 的 NeuroNews 转载、Brainomix RSNA 预告、波士顿科学票据定价、美敦力—Contego 宣布、InspireMD 相关融资与上市事件等。G-BA 公告此前各期未写入，本期按行政程序背景处理，不计入新事件。</li>
+<li>术语已核对：未把 §137h 信息补充或制造商报名写成 CE 标志、FDA 批准或德国报销决定；未把会议综述写成关键结果首次披露；未把已宣布/已定价但未交割的并购或票据写成已完成；未把市场报告中的规模数字当作已核验事实。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。</li>
+<li>检索限制：全量 510(k)/PMA 摘录仍停在决定日 2026-11-22 / 2026-11-20；未完成在线 510(k)/PMA/召回/突破性器械数据库的日期区间检索；openFDA 510(k)/PMA 滞后；部分公司新闻页（InspireMD、Balt、RapidAI、Avicenna.AI、Stereotaxis IR）及 MassDevice / MedTech Dive / Fierce 的完整目录未能核验。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-27）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-27</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-27</guid>
+      <pubDate>Fri, 27 Nov 2026 21:03:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天是美国感恩节之后的星期五早晨，窗口内没有出现可核对的新的FDA决定、融资或并购交割，也没有关键临床结果的首次披露。最容易被误读成“今日新闻”的，是 NeuroNews 于 2026-11-26 11:24:03 EST 转载的 Terumo Neuro RESTORE 注册研究报道——公司一级公告时间是 2026-11-17 11:00 ET，JNIS 全文 Online First 更早在 2026-09-24，且已写入 2026-11-18 日报，本期只是二次报道。ClinicalTrials.gov 上，SOFIA/SOFIA PLUS 的 SESAME 研究（NCT03417349）结果模块的首次公布日为 2026-11-27（时分未披露），但结果早在 2024-05-13 即已提交，并已于 2024-09-25 在 Frontiers in Neurology 发表，因此不是新的结果首发。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 12-02 的 Brainomix RSNA 海报。
+
+建议先读：下面的空窗结论，以及“学会媒体转载不等于首次公开、登记结果模块上线不等于新的结果首发”这一句。不必为了凑条数去重读旧事件。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-27<br>
+执行时间：2026-11-27 08:03（America/New_York，EST，UTC-5）；对应 2026-11-27 21:03（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-26 08:03 至 2026-11-27 08:03（America/New_York，EST，UTC-5）；对应 2026-11-26 21:03 至 2026-11-27 21:03（Asia/Shanghai）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天是美国感恩节之后的星期五早晨，窗口内没有出现可核对的新的FDA决定、融资或并购交割，也没有关键临床结果的首次披露。最容易被误读成“今日新闻”的，是 NeuroNews 于 2026-11-26 11:24:03 EST 转载的 Terumo Neuro RESTORE 注册研究报道——公司一级公告时间是 2026-11-17 11:00 ET，JNIS 全文 Online First 更早在 2026-09-24，且已写入 2026-11-18 日报，本期只是二次报道。ClinicalTrials.gov 上，SOFIA/SOFIA PLUS 的 SESAME 研究（NCT03417349）结果模块的首次公布日为 2026-11-27（时分未披露），但结果早在 2024-05-13 即已提交，并已于 2024-09-25 在 <em>Frontiers in Neurology</em> 发表，因此不是新的结果首发。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 12-02 的 Brainomix RSNA 海报。</p>
+<p>建议先读：下面的空窗结论，以及“学会媒体转载不等于首次公开、登记结果模块上线不等于新的结果首发”这一句。不必为了凑条数去重读旧事件。</p>
+<h2>今日需要分清的一个概念</h2>
+<p>一篇行业媒体今天发出的稿件，不等于这件事今天才第一次进入公共领域。要先核对两件事：第一，公司公告、同行评审发表或 FDA 决定的原始日期是否更早；第二，若 ClinicalTrials.gov 某日出现 ResultsFirstPostDate，还要看结果提交日、质控完成日，以及是否早已有正式论文。SESAME 的结果模块虽然在本期窗口内上线，但提交日是 2024-05-13，论文发表日是 2024-09-25，本期看到的是延迟补登，不是 2026 年新的有效性或安全性证据。同样，已完成但尚未交割的并购和债券，也不会因为节日空窗而自动变成“已完成”。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景或窗口内非主条目说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：NeuroNews 于 2026-11-26 转载 Terumo Neuro 的 RESTORE 注册研究发表稿；一级公告和论文均早于本期</h3>
+<p>事件时间：NeuroNews 页面时间为 2026-11-26T16:24:03+00:00（2026-11-26 11:24:03 America/New_York，EST，UTC-5），落在本期窗口内。但这是二次报道。一级来源为 Terumo Neuro 经 GlobeNewswire 发布的新闻稿，时间为 2026-11-17 11:00 ET；该时分落在 2026-11-18 日报窗口内，并已写入该期“机械取栓/导管/FD”监测说明及去重记录（id: terumo-neuro-restore-jnis-pr-2026-11-17）。更早的同行评审节点是 JNIS Online First，日期为 2026-09-24（DOI: 10.1136/jnis-2026-025721）。</p>
+<p>事件类型：对既有注册研究论文和公司公告的行业媒体转载；不是新的 FDA 决定，不是试验结果的首次公开，也不是新的产品上市。</p>
+<p>为何不作为本期主事件：首次公开和论文发表均早于本期，且本系列已在 2026-11-18 记录。媒体转载不构成新的监管、临床或商业里程碑。</p>
+<p>原始来源：
+- NeuroNews 转载（2026-11-26T16:24:03+00:00）：<a href="https://neuronewsinternational.com/terumo-neuro-restore-registry-publication-jnis/">https://neuronewsinternational.com/terumo-neuro-restore-registry-publication-jnis/</a>
+- 公司公告（GlobeNewswire，2026-11-17 11:00 ET）：<a href="https://www.globenewswire.com/news-release/2026/11/17/3405005/0/en/terumo-neuro-announces-publication-of-restore-registry-results-in-the-journal-of-neurointerventional-surgery.html">https://www.globenewswire.com/news-release/2026/11/17/3405005/0/en/terumo-neuro-announces-publication-of-restore-registry-results-in-the-journal-of-neurointerventional-surgery.html</a>
+- JNIS Online First（2026-09-24）：<a href="https://jnis.bmj.com/content/early/2026/09/24/jnis-2026-025721">https://jnis.bmj.com/content/early/2026/09/24/jnis-2026-025721</a></p>
+<h3>窗口内登记结果模块上线（不计入本期新事件）：SOFIA/SOFIA PLUS 的 SESAME 研究（NCT03417349）在 ClinicalTrials.gov 出现 ResultsFirstPostDate，但结果已于 2024 年发表</h3>
+<p>事件时间：ResultsFirstPostDate 为 2026-11-27（类型 ACTUAL，时分未披露）；ResultsFirstSubmitDate 为 2024-05-13；ResultsFirstSubmitQcDate 为 2026-11-24；LastUpdateSubmitDate 为 2026-11-24；LastUpdatePostDate 为 2026-11-27。研究首次登记为 2018-01-31。因登记日期字段没有时分，不能判断 11-27 的公布时刻是在 00:00 之后、本期 08:03 EST 终点之前的哪一分钟，但该日期在本期执行时已可检索到。</p>
+<p>事件类型：既有已完成观察性研究的登记结果模块延迟上线；不是新的关键性试验，也不是结果的首次公共披露。</p>
+<p>公司及产品：申办方为海德堡大学医院 Markus Alfred Möhlenbruch 医生；合作方包括 Microvention-Terumo, Inc. 和 Eppdata Hamburg。产品为 SOFIA / SOFIA PLUS 抽吸导管，用于前循环急性缺血性卒中的一线直接抽吸。研究为前瞻性、多中心、单臂观察性登记，实际入组 250 例；主要完成日 2021-12-31（ACTUAL），研究完成日 2022-03-15（ACTUAL），状态 COMPLETED。</p>
+<p>核心事件：登记结果模块现已显示主要终点：在 246 例基线分析集中，90 天 mRS≤2 为 157 例，mRS&gt;2 为 89 例。该数字与 2024-09-25 发表的 SESAME 论文标题和设计相符。需要同时标明的限制是：登记中列出的 22 项结局里，除这一项主要终点外，再通、sICH、新发梗死区域等次要终点目前没有数值；不良事件模块写有死亡 6/246、严重不良事件 42/246，但在次要终点大面积空缺的情况下，本期不以该不完整模块去和论文全文对账，也不把它写成新的安全性结论。证据置信度：结果模块于 11-27 上线、提交日和论文发表日均有一级来源支持；“今天才第一次知道 SESAME 结果”这一判断不成立。</p>
+<p>为何不作为本期主事件：筛选标准要求的是关键结果首次披露。SESAME 全文已于 2024-09-25 在 <em>Frontiers in Neurology</em> 发表（DOI: 10.3389/fneur.2024.1441810），登记提交更早在 2024-05-13。本期变化是质控完成后的公共登记补登。</p>
+<p>原始来源：
+- ClinicalTrials.gov 当前记录（ResultsFirstPostDate 2026-11-27）：<a href="https://clinicaltrials.gov/study/NCT03417349">https://clinicaltrials.gov/study/NCT03417349</a>
+- SESAME 论文（Front. Neurol.，2024-09-25）：<a href="https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1441810/full">https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1441810/full</a></p>
+<h3>窗口内登记更新或新登记（不计入本期新事件）</h3>
+<p><strong>Stryker Neurovascular IMPACT 研究（NCT04572230）记录更新，结果仍未公布。</strong> LastUpdatePostDate 为 2026-11-27（ACTUAL，时分未披露），LastUpdateSubmitDate 为 2026-11-23。首次登记为 2020-10-01。当前记录：状态 COMPLETED；实际入组 405 例；主要完成日 2024-10-24（ACTUAL）；总完成日 2025-08-31（ACTUAL）；结果模块未上线。干预描述为使用血流导向支架（记录中的臂名包括 Evolve EU、Evolve FR）进行颅内动脉瘤血管内治疗。本期未能打开历史版本，不能确定本次更新改了哪些字段。没有结果，不作为主事件。来源：<a href="https://clinicaltrials.gov/study/NCT04572230">https://clinicaltrials.gov/study/NCT04572230</a></p>
+<p><strong>TWIN2WIN-2（NCT07962370）于 2026-11-27 首次公开登记，并非产业界关键结果或新的器械批准。</strong> StudyFirstPostDate 为 2026-11-27（ACTUAL，时分未披露），但 StudyFirstSubmitDate 为 2025-06-04。申办方为 Hospital Universitari Vall d'Hebron Research Institute，合作方为西班牙多家医院，未见器械公司作为申办方。这是一项比较一线双支架取回器与单支架取回器的随机、多中心、评估者盲态（术者开放）试验，主要终点为 90 天 mRS 0–1 或恢复至基线神经功能；计划入组 402 例（ESTIMATED），状态 RECRUITING。登记中的开始日为 2024-12-26（ACTUAL），主要完成日为 2025-09-30（ACTUAL），总完成日为 2027-12-31（ESTIMATED）。开始日、主要完成日（ACTUAL）与仍为 RECRUITING、入组仍为估计值并存，本期无法仅凭当前记录解释这一表面不一致，也不把这些字段写成已核实的入组完成或结果里程碑。无结果模块。学术技术对照试验的延迟公开登记，不升格为本期产业主事件。来源：<a href="https://clinicaltrials.gov/study/NCT07962370">https://clinicaltrials.gov/study/NCT07962370</a></p>
+<p>另有窗口内可见、但不属于本刊产业主事件的登记更新：Penumbra Indigo 用于下肢急性肢体缺血的 STRIDE II（NCT06747117，LastUpdatePostDate 2026-11-27，属外周血管，超出范围）；首都医科大学氢溴酸山莨菪碱联合血管内治疗的药物 II 期研究（NCT07800572，LastUpdatePostDate 2026-11-27），不是器械、影像 AI 或机器人事件。</p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：已核验官方可下载文件的 HTTP Last-Modified。pmn96cur.zip 与 pmnlstmn.zip 仍为 2026-11-23 10:08:27 GMT，上一期从这些文件中读到的最晚决定日为 2026-11-22；pma.zip 仍为 2026-11-23 10:08:22 GMT，上一期最晚决定日为 2026-11-20。文件未更新，本期未重新解压。openFDA 的 510(k) 与 PMA 接口 last_updated 仍为 2026-11-16，按决定日降序可见的最晚记录仍为 2026-11-15，明显滞后于官方文件。未完成在线按日检索。因此：窗口内未在已更新的官方摘录中核实到新的神经介入相关 510(k)、De Novo 或 PMA/补充批准；但不能把 2026-11-23 至 2026-11-27 尚未进入摘录的决定写成“已确认没有”。</li>
+<li>突破性器械认定：本期未完成 Breakthrough Device Designation 的专门检索，不能写“无新增认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai 新闻页、RapidAI 新闻与博客、Aidoc 新闻中心，可见条目中未发现标注为 2026-11-26 或 2026-11-27、且属于新的监管/融资/关键结果的公司目录更新。Aidoc 最新可见稿仍为已在上期记录的 2026-11-24 欧洲腹盆/胸部 CT 分诊部署，超出本刊神经/卒中范围。Brainomix 内容中心本期 URL 返回 404，未能作为目录核验；NeuroNews 对 Brainomix RSNA 预告的转载时间为 2026-11-26T10:08:34+00:00（05:08:34 EST），早于本期窗口起点 08:03 EST，且公司 PR Newswire 稿为 2026-11-25 08:00 ET，已在上期作为窗口边缘背景记录。Avicenna.AI 新闻页本期仍为 404。Cercare 新闻目录页本期 404；其上期已记录的 RSNA 展示不是新的 510(k)。窗口内未核实到新的卒中或动脉瘤影像 AI 监管决定、融资或关键临床结果的正式发表。</li>
+<li>机械取栓/导管/FD：已打开 Endovascular Today 新闻列表（webFetch 可用；直接请求曾 403）：可见的最新条目日期仍为 2026-11-25，为已在上期作为范围外处理的 Theraclion Sonovein De Novo 与 enVVeno VenoValve 3 年结果，未见 11-26 或 11-27 的新稿。已打开 Medtronic 新闻页、Boston Scientific 新闻页、Stryker 新闻页、Penumbra 新闻页、Route 92 Medical 新闻页、Perfuze 新闻页、Contego 新闻页、Imperative Care 新闻页、Spryte 首页，均未见窗口内新的神经介入监管决定、首发关键临床结果或重大上市稿。Boston Scientific 新闻页可见 2026-11-25 一篇关于医疗技术与健康老龄化的特写，属上期窗口且不是神经介入产业事件。InspireMD 投资者新闻列表与新闻页本期请求失败（超时、500 或 404），未能作为页面目录核验；但 SEC submissions API 显示其最近申报仍为 2026-11-20 的 8-K，窗口内无新的 8-K、6-K 或交割文件。Balt 与 Terumo Neuro 新闻页本期未能稳定打开（SSL 失败或 404）。NeuroNews 窗口内新卡片为上述 RESTORE 转载，以及窗口前的 Brainomix 转载。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或新的重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页、XCath 首页、Robocath 新闻页（最新仍为更早的 Stereotaxis 收购完成）。Stereotaxis 投资者新闻页本期 SSL 证书不匹配，未能作为目录打开；SEC 显示其最近相关申报仍为已记录的 2026-11-19 Form D 等，早于本期窗口，窗口内无新的 8-K。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或神经介入临床结果公告。因 Stereotaxis 页面本身未能打开，不能把检索摘要写成“已完整核验无新稿”。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用。LastUpdatePostDate 在 2026-11-26 仍为 0（与上期执行时一致，感恩节当日日精度字段在本期仍未回补），2026-11-27 为 1222 条。StudyFirstPostDate：11-26 为 0，11-27 为 236 条。ResultsFirstPostDate：11-26 为 0，11-27 为 22 条。用神经介入相关关键词叠加后，LastUpdatePostDate 在 11-26 至 11-27 命中 73 条，其中与本刊较直接相关的是上述 SESAME 结果模块上线、IMPACT 更新，以及 TWIN2WIN-2 的首次公开；其余多为心脏、外周、康复、药物或基础研究。关键词叠加的 StudyFirstPostDate 命中 12 条，除 TWIN2WIN-2 外均为心脏、营养、癫痫或康复等，无卒中影像 AI 或神经介入机器人的新登记。关键词叠加的 ResultsFirstPostDate 命中 3 条，其中仅 SESAME（NCT03417349）属于本刊器械范围，另外两条为糖尿病周围神经痛药物平台和心房颤动外科冷冻消融，超出范围。对 11-27 全部 22 条结果首次公布清单的标题与适应证浏览，未发现其他神经介入器械、卒中影像 AI 或神经介入机器人的结果模块上线。因此：窗口内未核实到关键性试验或首次人体结果的新的一级首次披露；SESAME 为已发表结果的登记补登。但不能把 1222 条更新全部逐份打开，也不能把 11-26 在执行时仍为 0 写成“当日全天确认没有、且日后也不会回补”。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis 的最近申报。窗口内这些公司没有新的 Form 8-K、6-K 或交割文件。Stryker 最近的 Form 4 / Form 144 仍为 2026-11-25，已在上期记录。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，上期已核验文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布意向、待交割。注：用以检索 Microbot 的 CIK 0001610853 本期返回实体名为 Solana Co（交易代码 HSDT），与先前按 Microbot Medical 使用的同一 CIK 不一致，本期未将该公司作为神经介入监测对象展开，也不据此推断其企业更名细节。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 last_updated 本期变为 2026-11-26（上期为 2026-11-21）。按 event_date_posted 降序可见的最近公布日仍为 2026-11-05。对 event_date_posted 或 recall_initiation_date 在 2026-11-10 至 2026-11-27 的日期范围查询返回无匹配（HTTP 404 / No matches found）。官方召回可下载文件 res.zip 本期仍为 HTTP 404。FDA Medical Device Recalls and Early Alerts 列表页本期直接请求失败（404），未能作为页面目录核验。未见明确属于神经介入器械、且在本期窗口内新公布的一级召回通告。因页面未能打开，不能写成“已完整确认无新的神经介入召回”。</li>
+<li>行业媒体：已打开 NeuroNews 首页与最新新闻列表、Endovascular Today 新闻列表（经 webFetch）、Vascular News 首页（可见的最新日期卡片仍为 11-25，无 11-26/11-27 新的神经介入产业稿）。MedTech Dive、MassDevice、Fierce Medtech 门户本期未能形成完整可检索目录（403），不把未完整打开写成“已确认无稿”。对 GlobeNewswire、PR Newswire、BusinessWire 的公开检索未见监测范围内公司标注为 2026-11-26 或 11-27 的新的一级产业公告。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）本期是感恩节后的星期五早晨，信息空窗符合假期节奏，但不能把检索限制和尚未更新的 FDA 摘录写成“市场无事”。更值得盯住的仍是已经在路上、但尚未完成的节点：波士顿科学优先票据是否在 12-01 或前后交付、Penumbra 收购和美敦力—Contego 是否仍只是意向。Brainomix 的 NCCT 生物标志物若在 12-02 海报上拿出可核对的效应量，值得作为影像 AI 产品叙事的观察点，但今天依然不能当作临床或商业拐点。SESAME 结果模块上线并不改变 SOFIA 已经公开多年的证据位置；对宽颈动脉瘤器械，仍应等待 Stryker Citadel 的 12 个月终点真正公布，而不是把 IMPACT 的无结果登记更新提前定价。</p>
+<h2>阅读后自问</h2>
+<p>NeuroNews 今天关于 RESTORE 的报道，为什么不能算作“今日新的临床结果”？如果你的回答里同时包含“公司公告是 2026-11-17 11:00 ET”和“JNIS 全文 Online First 是 2026-09-24”，就说明今天的时间窗和来源层级已经读清楚了。若还想再对照一层，可看 SESAME 的 ResultsFirstPostDate 为什么必须和 2024-09-25 的论文发表日放在一起读。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-26）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-26</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-26</guid>
+      <pubDate>Thu, 26 Nov 2026 21:03:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是新的批准、交割或试验结果，而是把两件“看起来像新闻”的事情放回正确的时间窗和证据层级：Brainomix 于 2026-11-25 08:00 ET 预告将在 RSNA 2026（12月2日）展示一项 146 例成功再通患者的多中心回顾性研究，称非增强 CT（NCCT）自动生物标志物与最终梗死体积的关联强于传统 CT 灌注（CTP）核心估计；该稿比本期窗口起点 08:01 EST 早约 1 分钟，属于上期窗口边缘且未写入上期日报，其内容也只是会议预告加方向性转述，不是关键性试验或全文结果首发。Cercare Medical 宣布将在同一会议展示已于 2026-05-18 获得 510(k) clearance（K253831）的 CBCT Perfusion 及 Neurosuite 19.0，公司稿日期为 2026-11-24（时分未披露），展示已批准产品不等于新的监管决定。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购；Stryker 的 Citadel 栓塞装置研究在 ClinicalTrials.gov 于 11-25 出现更新，但结果模块仍未上线。
+
+建议先读：下面的空窗结论，以及“窗口边界上的会议预告不等于本期新的重大产业事件、展示已获 clearance 的产品不等于新的 510(k)”这一句。若关心卒中影像 AI 的方法学争论，可把 Brainomix 这条背景当作后续 12-02 海报的提前提示，而不是今天的结论。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-26<br>
+执行时间：2026-11-26 08:03（America/New_York，EST，UTC-5）；对应 2026-11-26 21:03（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-25 08:01 至 2026-11-26 08:03（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是新的批准、交割或试验结果，而是把两件“看起来像新闻”的事情放回正确的时间窗和证据层级：Brainomix 于 2026-11-25 08:00 ET 预告将在 RSNA 2026（12月2日）展示一项 146 例成功再通患者的多中心回顾性研究，称非增强 CT（NCCT）自动生物标志物与最终梗死体积的关联强于传统 CT 灌注（CTP）核心估计；该稿比本期窗口起点 08:01 EST 早约 1 分钟，属于上期窗口边缘且未写入上期日报，其内容也只是会议预告加方向性转述，不是关键性试验或全文结果首发。Cercare Medical 宣布将在同一会议展示已于 2026-05-18 获得 510(k) clearance（K253831）的 CBCT Perfusion 及 Neurosuite 19.0，公司稿日期为 2026-11-24（时分未披露），展示已批准产品不等于新的监管决定。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（最近已核验文件仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购；Stryker 的 Citadel 栓塞装置研究在 ClinicalTrials.gov 于 11-25 出现更新，但结果模块仍未上线。</p>
+<p>建议先读：下面的空窗结论，以及“窗口边界上的会议预告不等于本期新的重大产业事件、展示已获 clearance 的产品不等于新的 510(k)”这一句。若关心卒中影像 AI 的方法学争论，可把 Brainomix 这条背景当作后续 12-02 海报的提前提示，而不是今天的结论。</p>
+<h2>今日需要分清的一个概念</h2>
+<p>公司宣布“将在学会展示新研究”或“在展台演示已批准产品”，不等于今天产生了新的监管许可，也不等于关键临床结果已经正式发表。还要再核对两件事：第一，稿件时分是否落在本期 24 小时窗口内——本期窗口从 08:01 EST 起算，08:00 ET 的稿件即使只差 1 分钟，原则上仍属上期；第二，稿件里有没有给出可核对的效应量、终点定义和统计检验，还是只有“关联更强”这类方向性表述。同样，ClinicalTrials.gov 在某日出现更新，只说明登记记录被改过，不等于结果首次披露；在无法打开历史版本的情况下，也不能把“今天看到的字段”自动写成“今天才第一次变成这样”。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景或窗口内外非主条目说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：Brainomix 于 2026-11-25 08:00 ET 预告将在 RSNA 2026 展示 NCCT 生物标志物回顾性研究结果；时分早于本期窗口约 1 分钟</h3>
+<p>事件时间：PR Newswire 稿标注为 2026-11-25 08:00 ET。11 月为 EST（UTC-5），该时分比本期监测起点 2026-11-25 08:01 EST 早约 1 分钟，落在上期窗口（2026-11-24 07:57 至 2026-11-25 08:01 EST）的最末端。上期日报写明已打开 Brainomix 内容中心，当时未见标注为 11-24 或 11-25 的重大公告，故本期是本系列首次写入该稿。NeuroNews 转载日期为 2026-11-26，具体时分未披露，属于对上述公司稿的二次报道，不能把 11-26 写成首次公开日。正式海报告将于 2026-12-02 12:45 p.m. CT 在 RSNA 海报单元 W5B-SPNR 进行。</p>
+<p>事件类型：学会海报预告，及公司对一项尚未在会上宣讲的回顾性研究的方向性结果转述；不是新的 FDA 决定，不是关键性试验或 RCT 首发，也不是同行评审全文的首次发表。</p>
+<p>公司及产品：Brainomix（牛津）。平台为 Brainomix 360 Stroke。公司称该平台可从常规 NCCT 自动计算净水含量（net water uptake, NWU）等定量指标。这是公司对其已有功能的说明，本期未把“已整合 NWU 计算”再核对到具体 510(k) 编号或适应证表述。</p>
+<p>核心事件：公司转述一项多中心回顾性研究：146 例成功再通的急性缺血性卒中患者；由 Brainomix 360 Stroke 输出的自动 NCCT 生物标志物（包括低密度核心体积，以及由 NWU 导出的水肿校正核心体积）与最终梗死体积的关联，强于传统 CTP 核心估计。通讯作者为加州大学旧金山分校（UCSF）的 Kambiz Nael。稿中未披露相关系数、回归系数、置信区间、p 值、CTP 核心的具体定义，也未给出外部验证队列。证据置信度：PR Newswire 时分有一级发布渠道支持，较高；“关联更强”目前只是公司对即将展出海报的转述，在海报或全文可核对前，不能当成已证实优于 CTP 的临床结论。</p>
+<p>临床意义：若后续数据成立，其理论价值在于：许多基层医院没有 CTP，而 NCCT 几乎人人可做；用常规平扫提取与最终梗死更相关的核心/水肿信息，可能帮助扩大可评估人群。但回顾性、仅纳入成功再通患者，不能直接回答“是否改变溶栓或取栓决策、是否改善功能结局”。今日尚无已证实的临床获益。</p>
+<p>商业及VC/PE投资意义：这是卒中影像 AI 把差异化从“会不会报 LVO”延伸到“能从 NCCT 拿出可定量的组织损伤指标”的叙事，对已装机客户和没有 CTP 的网络可能有一定产品故事价值。但在缺少可核对统计量和前瞻性决策影响数据之前，不宜据此推断市场份额或收费能力。RSNA 同期还会有展台展示（Booth 5257），这是会议营销，不是新的美国上市事件。</p>
+<p>主要风险：海报数据可能弱于新闻稿表述；成功再通队列会高估影像指标的可推广性；与 RapidAI、Viz.ai 等已有核心/灌注产品的头对头比较并未在本稿给出；把会议预告误读成监管或临床里程碑，会产生错误的投资时点。</p>
+<p>原始来源：
+- PR Newswire（2026-11-25 08:00 ET）：<a href="https://www.prnewswire.com/news-releases/brainomix-to-present-new-research-on-advanced-stroke-imaging-biomarkers-at-rsna-2026-302949380.html">https://www.prnewswire.com/news-releases/brainomix-to-present-new-research-on-advanced-stroke-imaging-biomarkers-at-rsna-2026-302949380.html</a>
+- NeuroNews 转载（2026-11-26，时分未披露）：<a href="https://neuronewsinternational.com/brainomix-to-present-new-research-on-advanced-stroke-imaging-biomarkers-at-rsna-2026/">https://neuronewsinternational.com/brainomix-to-present-new-research-on-advanced-stroke-imaging-biomarkers-at-rsna-2026/</a></p>
+<h3>背景（不计入本期新事件）：Cercare Medical 宣布将在 RSNA 2026 展示已于 2026-05-18 获 510(k) 的 CBCT Perfusion 及 Neurosuite 19.0</h3>
+<p>事件时间：公司新闻稿落款为 “AARHUS, DENMARK, 24 November 2026”，具体时分未披露。NeuroNews 转载日期为 2026-11-25，具体时分亦未披露。因公司稿只有日期，不能判断其首次公开时分是落在上期窗口还是更早；NeuroNews 的 11-25 日期可能部分落在本期窗口，但这是二次报道。更关键的监管节点远早于本期：FDA 510(k) K253831 决定日为 2026-05-18，决定代码 SESE（substantial equivalence），产品代码 LLZ。公开数据库中的设备名是 “CMN Capillary Function with Virtual Expert for MRI, CT and CBCT”，申请人 Cercare Medical A/S。</p>
+<p>事件类型：学术会议产品展示，以及公司对已有 clearance 产品与软件版本 19.0 的宣传；不是新的 510(k) clearance，也不是新的临床试验结果首发。</p>
+<p>公司及产品：Cercare Medical（丹麦奥尔胡斯）。公司将展示对象称为 FDA-cleared Cone-Beam CT Perfusion，并称与 Siemens Healthineers ARTIS icono 的 syngo DynaCT Multiphase 集成，用于神经介入术中/术后在血管造影套件内做灌注评估，而不必把患者转到另一台 CT 或 MR。公司并列的参数包括 rCBF、rCBV、MTT、Tmax，以及其 Vascular Model 的 OEF、CTH、rCMRO2。Neurosuite 19.0 是公司所说的平台大版本，列举了多用户 LDAP、卒中检查优先处理、造影剂团注质量检测和 PACS 超时通知等软件功能。上述适应证、集成方式和临床用途均为公司主张；本期未打开 510(k) summary 逐句核对标签适应证是否覆盖“取栓术中灌注决策”。</p>
+<p>核心事件：这是 RSNA 展台预告（Cercare booth 5438，Siemens Healthineers booth 2529），用来演示 5 月已经获准的功能和 19.0 软件更新。公司称 clearance 曾得到伯尔尼大学医院 13 名神经放射科医师的多阅片者研究支持，这是对既有申报资料的回顾，不是本期新的试验结果。证据置信度：K253831 决定日和申请人有 FDA 数据库一级支持；展会演示和 19.0 功能清单目前主要来自公司稿。</p>
+<p>为何不作为本期主事件：筛选标准要求的是新的监管决定、关键结果首次披露或重大上市，而不是把已批准产品拿到年会上再展示一次。软件版本更新若无新的 FDA 决定或可核对的关键临床终点，也不升格为主条目。</p>
+<p>原始来源：
+- 公司稿（2026-11-24，时分未披露）：<a href="https://cercare-medical.com/cercare-medical-showcases-cone-beam-ct-perfusion-and-neurosuite-19-0-at-rsna-2026/">https://cercare-medical.com/cercare-medical-showcases-cone-beam-ct-perfusion-and-neurosuite-19-0-at-rsna-2026/</a>
+- NeuroNews（2026-11-25，时分未披露）：<a href="https://neuronewsinternational.com/cercare-to-showcase-cbct-perfusion-and-neurosuite-19-0-solutions-at-rsna-2026/">https://neuronewsinternational.com/cercare-to-showcase-cbct-perfusion-and-neurosuite-19-0-solutions-at-rsna-2026/</a>
+- FDA 510(k) 数据库（K253831，决定日 2026-05-18）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253831">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253831</a></p>
+<h3>窗口内登记更新（不计入本期新事件）：Stryker Neurovascular 的 Citadel 栓塞装置研究（NCT04057352）于 2026-11-25 出现 ClinicalTrials.gov 更新，结果仍未公布</h3>
+<p>事件时间：LastUpdatePostDate 为 2026-11-25（类型 ACTUAL，时分未披露），LastUpdateSubmitDate 为 2026-11-20。上期在 2026-11-25 08:01 EST 执行时，当日 LastUpdatePostDate 计数仍为 0，因此该日精度字段是在上期窗口结束后才出现，公共登记更新日期落在本期窗口内。研究首次登记为 2019-08-15。</p>
+<p>事件类型：既有临床研究的登记记录更新；不是结果首次披露，也不是新的 FDA 决定。</p>
+<p>公司及产品：Stryker Neurovascular。产品在登记中称为 Citadel Embolization Device（文中亦称 Next Generation Target Detachable Coil），与 Target 可解脱弹簧圈联合使用，用于宽颈颅内动脉瘤的血管内闭塞。登记为单臂干预性研究，实际入组 150 例。主要安全终点为术后 12 个月卒中相关神经功能死亡、或责任动脉供血区重大同侧/致残性卒中；主要有效性终点为 12 个月充分闭塞且未再治疗、责任动脉无明显狭窄（大于 50%）。</p>
+<p>核心事件：本期核验到的当前记录为：总体状态仍是 ACTIVE_NOT_RECRUITING；主要完成日（primary completion）为 2026-10-26，类型 ACTUAL；总完成日仍为 2027-03-30，类型 ESTIMATED；结果模块未上线。本期未能打开 ClinicalTrials.gov 历史版本接口（返回 403），因此不能确定本次更新究竟改了哪些字段，也不能写成“今天才第一次把主要完成日标为实际完成”。在结果模块上线或公司正式公布 12 个月终点之前，这只说明登记还在更新，不是关键结果首发。</p>
+<p>原始来源：
+- ClinicalTrials.gov（当前记录，LastUpdatePostDate 2026-11-25）：<a href="https://clinicaltrials.gov/study/NCT04057352">https://clinicaltrials.gov/study/NCT04057352</a></p>
+<h3>窗口内登记更新（不计入本期新事件）：Nuvascular HARBOR 闭塞装置欧盟研究（NCT07900464）记录更新，研究仍为试验性、尚未见结果</h3>
+<p>事件时间：LastUpdatePostDate 2026-11-25（ACTUAL，时分未披露），提交日 2026-11-23。研究首次公开为 2026-10-28，早于本期。当前记录中的开始日为 2026-11-23，类型 ACTUAL；状态 RECRUITING；计划入组 30 例；主要完成日估计为 2027-12-18。登记写明 HARBOR Occlusion Device 仍为试验性装置，监管机构尚未批准其商业使用。本期同样未能核对该条历史版本差异，故只记录“11-25 出现更新、当前显示已于 11-23 实际开始”，不把它写成已核实的首次人体结果或重大状态里程碑。该研究规模小、尚无结果，不作为本期主事件。</p>
+<p>原始来源：<a href="https://clinicaltrials.gov/study/NCT07900464">https://clinicaltrials.gov/study/NCT07900464</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载文件的 HTTP Last-Modified 较上期没有再更新。pmn96cur.zip 与 pmnlstmn.zip 仍为 2026-11-23 10:08:27 GMT，上期已核验的最大决定日为 2026-11-22；pma.zip 仍为 2026-11-23 10:08:22 GMT，最大决定日为 2026-11-20。本期未在 Last-Modified 未变的前提下重新解压核对全文，因此继续沿用上述已核验最大决定日。这些文件仍然不能覆盖 2026-11-23 至 2026-11-26 的决定。openFDA 的 510(k) 与 PMA 接口 last_updated 本期仍为 2026-11-16，按 decision_date 降序可见的最新决定日为 2026-11-15，仍滞后于官方摘录。本期仍未完成 FDA 在线 510(k)/PMA/De Novo 数据库的日期区间检索。在已完成的一级来源中，未核实到决定日落在本期监测窗口内、且属于神经介入 / 卒中影像 AI / 血管内机器人范围的新的 510(k)、De Novo 或 PMA / Panel Track 批准。因此不能把“文件尚未出现 11-23 至 11-26 决定”写成“这四天确认没有任何 FDA 决定”。</li>
+<li>突破性器械认定：本期未完成 FDA Breakthrough Device 公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai 新闻页、RapidAI 新闻与博客、Brainomix 内容中心，可见条目中未发现标注为 2026-11-25 或 2026-11-26、且属于新的监管/融资/关键结果的公司目录更新；Brainomix 的 RSNA 预告见上，是通过 PR Newswire 发出，内容中心列表本期仍未显示对应日期。Avicenna.AI 新闻页本期返回 404，未能作为目录核验。Aidoc 新闻中心本期可以打开（上期为 404）：可见 2026-11-24 关于德国 teleradiology 网络 reif &amp; möller 将在欧洲率先商业部署 CARE Abdomen &amp; Chest CT Triage 的稿件；检索到的发布时间约为 2026-11-24 14:30:31 UTC（09:30:31 EST），落在上期窗口内，且适应证为腹盆/胸部 CT 分诊，不属于本刊神经/卒中影像范围，故只作检索说明，不作为本期或补录主事件。Cercare、Brainomix 见上背景。窗口内未核实到新的卒中或动脉瘤影像 AI 监管决定、融资或关键临床结果的正式发表。</li>
+<li>机械取栓/导管/FD：已打开 Medtronic 新闻室（最近相关稿仍为 11-24 财报及 11-16 拟收购 Contego，拟收购仍为已宣布意向、待交割）、Boston Scientific 新闻室（未见窗口内新的神经介入交割或产品稿）、Stryker 新闻页、Penumbra 新闻页、Route 92 Medical 新闻页、Perfuze 新闻页、Contego 新闻页、Imperative Care 新闻页，均未见窗口内新的神经介入监管决定、首发关键临床结果或重大上市稿。InspireMD 投资者新闻列表最新一条仍为 2026-11-24 参加 Piper Sandler 年会的行程公告，已在上期处理。Balt、Terumo Neuro / MicroVention、Spryte 新闻页本期未能稳定打开（SSL 失败或 404）。Endovascular Today 11-25 可见的新稿为 Theraclion Sonovein 用于浅表静脉反流的 FDA De Novo，以及 enVVeno Medical VenoValve 的 3 年结果，二者均为外周/静脉领域，不属于本刊范围。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或新的重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页、XCath 首页、Robocath 新闻页（最新仍为更早的 Stereotaxis 收购完成）。Stereotaxis 投资者新闻页本期直接请求失败（403）；用公开检索核对其新闻列表，未见标注为 2026-11-25 或 11-26 的公司稿，最近可见稿仍为更早的 11-10 三季度业绩等。因页面本身未能作为完整目录打开，不能把检索摘要写成“已完整核验无新稿”。SEC 方面，本期最初用错 CIK 一度指向其他公司，随后以检索确认 Stereotaxis 的 CIK 为 0001289340，已核验到的近期相关申报仍为上期已记录的 2026-11-19 Form D 等，早于本期窗口；本期未再用 submissions API 成功拉取该 CIK 的完整最近清单（公司代码表接口返回 403）。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或神经介入临床结果公告。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用。LastUpdatePostDate 在 2026-11-25 返回 1252 条，2026-11-26 为 0（执行时尚早，日精度字段仍可能随后补登）。2026-11-25 的 StudyFirstPostDate 为 195 条，ResultsFirstPostDate 为 31 条；2026-11-26 上述字段均为 0。用神经介入相关关键词叠加后，LastUpdatePostDate 在 11-25 至 11-26 命中 76 条，其中与本刊器械范围较直接相关的既有研究更新为上述 Citadel（NCT04057352）和 Nuvascular HARBOR（NCT07900464）；另有 ALLY II（NCT06949228，取栓后动脉内替奈普酶，药物研究）、唐都医院破裂动脉瘤支架辅助弹簧圈登记（NCT07683377）等，均不是本刊产业事件意义上的关键结果首次披露。关键词叠加的 StudyFirstPostDate 命中 7 条，均为学术康复、护理、冠心病或腹股沟疝遥操作等，无神经介入器械或卒中影像 AI 的新登记。关键词叠加的 ResultsFirstPostDate 仅命中 NCT06587659（机器人辅助经颅磁刺激治疗 PTSD），超出范围。对 11-25 全部 31 条结果首次公布清单的标题与适应证浏览，未发现神经介入器械、卒中影像 AI 或神经介入机器人的结果模块上线（其中 NCT04261686 为 BARD COVERA 动静脉支架移植物批准后研究，属外周透析通路，不是本刊范围）。因此：窗口内未核实到关键性试验、重要 RCT 或首次人体结果的新的一级披露；但不能把 1252 条更新全部逐份打开，也不能把 11-26 在执行时仍为 0 写成“当日全天确认没有更新”。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Microbot 的最近申报。窗口内这些公司没有新的 Form 8-K、6-K 或交割文件。Stryker 于 2026-11-25 有 Form 4（接受时间 23:14:27 Z，即 18:14:27 EST）和 Form 144（接受时间 21:15:05 Z，即 16:15:05 EST），属于内部人持股表格，本期未将其作为产业主事件，也未打开表格详情逐笔核对交易规模。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，上期已核验文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布意向、待交割。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 last_updated 本期仍为 2026-11-21；按 event_date_posted 降序可见的最近公布日仍为 2026-11-05。官方召回可下载文件 res.zip 本期仍为 HTTP 404。FDA Medical Device Recalls and Early Alerts 列表页本期直接请求失败（403/404），未能作为页面目录核验；公开检索仍指向已在上期作为范围外背景处理的 Heraeus / Arrow 外周血管导丝 Early Alert，未见明确属于神经介入器械、且在本期窗口内新公布的一级召回通告。因页面未能打开，不能写成“已完整确认无新的神经介入召回”。</li>
+<li>行业媒体：已打开 NeuroNews 首页、Endovascular Today 新闻列表、Vascular News 首页。NeuroNews 在 11-25、11-26 可见的新卡片主要为上述 Cercare、Brainomix，以及 11-25 的 Neuro Genesis 专栏文章（职业感悟，非产业事件）。MedTech Dive、MassDevice、Fierce Medtech 门户本期未能形成完整可检索目录（403 或 500），不把未完整打开写成“已确认无稿”。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）本期是美国感恩节早晨，窗口内没有出现可核对的新批准、交割或关键结果，符合假期前信息空窗，但不能把检索限制写成“市场无事”。更值得盯住的仍是已经在路上、但尚未完成的节点：波士顿科学优先票据是否在 12-01 或前后交付、Penumbra 收购和美敦力—Contego 是否仍只是意向。Brainomix 的 NCCT 生物标志物如果在 12-02 海报上拿出可核对的效应量，值得作为影像 AI 产品叙事的观察点，但今天还不能当作临床或商业拐点。Stryker Citadel 的 12 个月终点一旦公布，对宽颈动脉瘤器械格局会比任何会议预告更重要；在结果模块上线前，不宜提前定价。</p>
+<h2>阅读后自问</h2>
+<p>本期 Brainomix 稿件为什么不计入“今日新事件”？如果你的回答里同时包含“08:00 ET 比窗口起点 08:01 EST 早约 1 分钟”和“这是 RSNA 海报预告，不是已发表的关键试验结果”，就说明今天的时间窗和证据层级已经读清楚了。若还想对照，可再看一眼 K253831 的决定日为什么不能被 Cercare 的 RSNA 展示改写成“新的 FDA 批准”。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-25）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-25</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-25</guid>
+      <pubDate>Wed, 25 Nov 2026 21:01:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或试验结果，而是把两件“看起来像新闻”的事情放回正确位置：Balt 的 SQUID 液体栓塞剂用于慢性硬膜下血肿（cSDH）脑膜中动脉（MMA）栓塞的批准后研究 COSMIC，于 2026-11-24 首次出现在 ClinicalTrials.gov（NCT07957014），但这份方案早在 2026-10-16 就已通过 PMA 补充申请 P250009/S001 获 FDA 认可，登记不等于出结果，研究目前仍为尚未招募；Microbot Medical 在 08:30 ET 宣布一篇 LIBERTY 机器人辅助外周介入的单中心回顾性病例系列已发表，适应证和病例都是外周介入，不是神经介入机器人主事件。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 InspireMD 美国 TCAR 的实际铺开。
+
+建议先读：下面的空窗结论，以及“批准后研究登记 ≠ 新的 PMA 批准或试验结果、外周机器人病例系列 ≠ 神经介入机器人事件”这一句。若关心 cSDH / MMA 证据链，再看 COSMIC 这条背景。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-25<br>
+执行时间：2026-11-25 08:01（America/New_York，EST，UTC-5）；对应 2026-11-25 21:01（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-24 07:57 至 2026-11-25 08:01（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或试验结果，而是把两件“看起来像新闻”的事情放回正确位置：Balt 的 SQUID 液体栓塞剂用于慢性硬膜下血肿（cSDH）脑膜中动脉（MMA）栓塞的批准后研究 COSMIC，于 2026-11-24 首次出现在 ClinicalTrials.gov（NCT07957014），但这份方案早在 2026-10-16 就已通过 PMA 补充申请 P250009/S001 获 FDA 认可，登记不等于出结果，研究目前仍为尚未招募；Microbot Medical 在 08:30 ET 宣布一篇 LIBERTY 机器人辅助外周介入的单中心回顾性病例系列已发表，适应证和病例都是外周介入，不是神经介入机器人主事件。对华山神外和投资跟踪而言，注意力仍应留在尚未交割的美敦力—Contego、波士顿科学优先票据（仍写预计 2026-12-01 或前后交付）及随后的 Penumbra 收购，以及 InspireMD 美国 TCAR 的实际铺开。</p>
+<p>建议先读：下面的空窗结论，以及“批准后研究登记 ≠ 新的 PMA 批准或试验结果、外周机器人病例系列 ≠ 神经介入机器人事件”这一句。若关心 cSDH / MMA 证据链，再看 COSMIC 这条背景。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>ClinicalTrials.gov 今天首次挂出一项研究，不等于今天才获得监管许可，更不等于已经有结果。</strong> 对已上市的 PMA 产品，还要再分清：原 PMA 批准日、批准后研究（PAS）方案补充批准日、登记首次公开日、实际入组开始日，以及主要终点结果首次披露日。同样，一篇“血管内机器人”论文或公司稿，也要先看清适应证是外周还是神经血管，不能因为同属“腔内机器人”就计入神经介入产业主事件。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景或窗口内非主条目说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：Balt USA 的 SQUID cSDH MMA 批准后研究 COSMIC 于 2026-11-24 首次出现在 ClinicalTrials.gov；FDA 对方案的批准早于本期窗口</h3>
+<p>事件时间：ClinicalTrials.gov 的 StudyFirstPostDate 与 LastUpdatePostDate 均为 2026-11-24，类型标注为 ACTUAL，具体时分未披露。提交日为 2026-11-18。上期日报在 2026-11-24 07:57 EST 执行时，对 11-24 的 LastUpdatePostDate 查询仍为 0，因此该日精度字段是在上期窗口结束后才出现，首次公开落在本期监测区间内。更早、也更关键的监管节点是：PMA 补充申请 <strong>P250009/S001</strong> 决定日 <strong>2026-10-16</strong>，FDA 在批准函说明中写明“Approval of the protocol for the COSMIC post-approval study (PAS)”，用以履行原 PMA <strong>P250009</strong> 的批准条件。原 PMA 决定日为 <strong>2026-01-30</strong>，公告日（Notice Date）2026-02-10，均远早于本期。本期未检索到 Balt 就此次 ClinicalTrials.gov 登记发布的公司新闻稿。</p>
+<p>事件类型：临床试验登记 / FDA 批准后研究（PAS）的公共登记上线；不是新的 PMA approval，不是适应证扩大，也不是研究结果首次披露。</p>
+<p>公司及产品：Balt USA, LLC（Irvine, CA）。产品为 SQUID Liquid Embolic Agent（LEA），产品代码 <strong>SGU</strong>，属神经血管液体栓塞剂。原 PMA <strong>P250009</strong> 批准的适应证是：对经神经外科医生判断需要干预、症状性、厚度 ≥10 mm 的慢性硬膜下血肿患者，作为常规治疗的辅助，行脑膜中动脉栓塞。这是 PMA approval，不是 510(k) clearance。后续补充 <strong>S002</strong>（决定日 2026-09-09）只是变更混合时间的标签，与本期无关。</p>
+<p>核心事件：COSMIC（NCT07957014）在登记中写明为多中心、前瞻性、单臂、上市后研究，目的是刻画 SQUID 在真实世界中用于症状性 cSDH 患者 MMA 栓塞的安全性和有效性。状态为 <strong>NOT_YET_RECRUITING</strong>（尚未招募）；估计开始时间为 2026-12，主要完成和完成时间均估计为 2029-08；计划入组 <strong>500</strong> 例（估计值）。干预模型为单组、开放标签；登记中同时列出 SQUID 栓塞、手术清除和内科治疗，但同属一个试验组，是按是否符合非手术内科治疗（NSMM）标准分到 NSMM 或手术管理队列，而不是一项随机对照试验。主要有效性终点为：按队列分层，180 天内因血肿复发/进展而需要手术引流的比例。FDA 批准后研究数据库将本研究列为 P250009 / PAS001，状态为 Study Pending；方案接受日 2026-10-16；设计为前瞻性队列，对照为客观性能标准（Objective Performance Criterion）；目标为至少 500 例（手术管理队列 250 + NSMM 队列 250），约 40 个美国中心，单中心上限 75 例（不超过总数的 15%）。需要单独标明的不一致是：该 PAS 页目前填写的 Clinical Trial Number 仍是原关键性试验 <strong>NCT04410146</strong>，而本期新出现的公共登记号是 <strong>NCT07957014</strong>，不能把两个编号混写成同一个研究。本期登记页尚未列出具体试验中心。证据置信度：FDA PMA / S001 / PAS 数据库与 ClinicalTrials.gov 记录为一级来源，较高；“将于 2026 年 12 月开始入组”只是估计时间，不是已经开始；本期未见公司对登记上线的正式公告。</p>
+<p>临床与投资要点（背景，非今日新的获批或结果结论）：SQUID 在美国已经拥有针对这一适应证的 PMA，COSMIC 是批准条件之下的真实世界证据收集，不是今天才获得上市许可，也不能用来改写“是否已经能在适应证内使用”这一事实。对关注 MAGIC-MT 及 cSDH MMA 栓塞证据链的读者，更有意义的是：这是一项计划 500 例、按手术/非手术分层、以 180 天再引流为主要有效性终点的强制 PAS，下一步应看实际入组是否按估计在 2026-12 前后开始，以及后续定期报告（PAS 页显示下一份 1-year report 到期日为 2027-01-30）。主要风险包括：尚未开始招募、单臂设计不能替代新的随机对照证据、真实世界入组与终点定义可能与关键性试验不同、PAS 页与 CT.gov 编号暂不一致可能造成跟踪混淆。</p>
+<p>原始来源：
+- ClinicalTrials.gov 记录页（首次公布日期 2026-11-24，具体时间未披露）：<a href="https://clinicaltrials.gov/study/NCT07957014">https://clinicaltrials.gov/study/NCT07957014</a>
+- FDA PMA 原件 P250009（决定日 2026-01-30）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250009">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250009</a>
+- FDA PMA 补充 P250009/S001（决定日 2026-10-16，批准 COSMIC PAS 方案）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250009S001">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P250009S001</a>
+- FDA 批准后研究数据库 COSMIC / PAS001：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma_pas.cfm?c_id=8735&amp;t_id=848791">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma_pas.cfm?c_id=8735&amp;t_id=848791</a></p>
+<h3>窗口内非主条目（超出神经介入范围，不计入本期新事件）：Microbot Medical 宣布 LIBERTY 外周介入机器人单中心回顾性病例系列发表</h3>
+<p>事件时间：公司 GlobeNewswire 稿标注为 2026-11-24 08:30 ET；Form 8-K（Item 7.01 Regulation FD Disclosure）SEC 接收时间为 2026-11-24 08:30:41（与新闻稿时间一致，按 ET 记录）。上述时分落在本期窗口内。Vascular News 于 2026-11-25 11:18:01 GMT（2026-11-25 06:18:01 EST，亦在本期窗口内）作转载。同行评审文章发表在 <em>CVIR Endovascular</em>，期刊网页上的精确上线时分本期未独立核验。</p>
+<p>事件类型：已发表的单中心回顾性技术可行性/安全性病例系列，及公司对论文发表的公告；不是新的 FDA 决定，不是关键性试验或 RCT 首发结果，也不是神经介入适应证或神经介入机器人的上市事件。</p>
+<p>公司及产品：Microbot Medical Inc.（Nasdaq: MBOT）。产品名 LIBERTY Endovascular Robotic System，文中亦称便携式一次性血管内机器人助手（PEDRA）。公司称其为目前唯一已获 FDA 510(k) clearance、用于<strong>外周</strong>血管内操作的一次性、远程操控机器人系统。本期未把该公司表述中的 clearance 再核对到具体 510(k) 编号，也不把它写成神经介入获准。</p>
+<p>核心事件：这是对 20 例连续门诊外周介入的单中心回顾：5 名术者，公司及转载报道称操作技术成功率 20/20，无器械相关严重不良事件或并发症。作者列举的“首次记录”场景包括前列腺动脉栓塞、子宫肌瘤栓塞、肾/性腺静脉造影、膝降动脉栓塞、钇-90 操作，以及经桡动脉路径的机器人辅助腔内操作。这些都是外周/介入放射学场景，不是取栓、动脉瘤或 MMA 栓塞。公司主张其结果与此前 ACCESS-PVI 研究的安全性和性能数据相一致，这是公司评论，不是本期重新核验的试验终点。证据置信度：新闻稿时分与 8-K 接收时间有一级文件支持，较高；20/20 和技术成功、无器械相关严重不良事件来自公司对已发表回顾性系列的转述，本期未打开全文逐项核对原始表格；不能外推为神经介入场景的已证实获益。</p>
+<p>为何不作为本期神经介入主事件：监测范围中的血管内手术机器人，指机器人辅助神经介入、远程血管内操作在神经血管场景中的进展、取栓自动化及相关平台商业化。LIBERTY 的公开适应证和本期病例均为外周介入，单中心、回顾性、N=20 也不能升格为关键性临床结果。故仅在此说明，以免把窗口内真实存在的机器人新闻误读成神经介入事件。</p>
+<p>原始来源：
+- 公司稿（GlobeNewswire，2026-11-24 08:30 ET）：<a href="https://www.globenewswire.com/news-release/2026/11/24/3409256/0/en/microbot-medical-announces-publication-of-independent-study-data-on-liberty-endovascular-robotic-system.html">https://www.globenewswire.com/news-release/2026/11/24/3409256/0/en/microbot-medical-announces-publication-of-independent-study-data-on-liberty-endovascular-robotic-system.html</a>
+- SEC Form 8-K（接收 2026-11-24 08:30:41）：<a href="https://www.sec.gov/Archives/edgar/data/883975/0001493152-26-053917/form8-k.htm">https://www.sec.gov/Archives/edgar/data/883975/0001493152-26-053917/form8-k.htm</a>
+- Vascular News（2026-11-25 11:18:01 GMT）：<a href="https://vascularnews.com/liberty-endovascular-robotic-system-demonstrates-technical-success-in-new-case-report/">https://vascularnews.com/liberty-endovascular-robotic-system-demonstrates-technical-success-in-new-case-report/</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载文件的 HTTP Last-Modified 较上期没有再更新。<code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 仍为 2026-11-23 10:08:27 GMT，上期已核验的最大决定日为 <strong>2026-11-22</strong>；<code>pma.zip</code> 仍为 2026-11-23 10:08:22 GMT，最大决定日为 <strong>2026-11-20</strong>。因此，这些文件仍然不能覆盖 2026-11-23、11-24 或 11-25 的决定，本期也未在文件中看到这三日的新记录。openFDA 的 510(k) 与 PMA 接口 <code>last_updated</code> 本期为 2026-11-16（上期 510(k) 曾为 2026-11-09），按 <code>decision_date</code> 降序可见的最新决定日为 2026-11-15，仍滞后于官方摘录；对决定日区间的检索返回 HTTP 404，不能作为否定证据。本期仍未完成 FDA 在线 510(k)/PMA/De Novo 数据库的日期区间检索。在已完成的一级来源中，未核实到决定日落在本期监测窗口内、且属于神经介入 / 卒中影像 AI / 血管内机器人范围的新的 510(k)、De Novo 或 PMA / Panel Track 批准。P250009/S001（COSMIC 方案）决定日为 2026-10-16，见上背景，不是本期新的监管决定。因此不能把“文件尚未出现 11-23 至 11-25 决定”写成“这三天确认没有任何 FDA 决定”。</li>
+<li>突破性器械认定：本期未完成 FDA Breakthrough Device 公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai 新闻页、RapidAI 新闻与博客、Brainomix 内容中心、Avicenna.AI 新闻页，可见条目中未发现标注为 2026-11-24 或 2026-11-25 的公司重大监管、融资或关键结果公告。Aidoc 新闻中心本期打开为 404，未能作为目录核验。窗口内见到的 Axis Imaging News 等对 Bracco / Avicenna UPTUNITY | Aneurysm 510(k) 的报道，属于对 2026-11-13 公司公告（FDA 决定日 2026-10-19/20，K262062 / K262147）的迟到转载，该事件已在本系列更早日报中排除，不作为本期新事件。窗口内未核实到新的影像 AI 监管决定、融资或关键临床结果首次披露。</li>
+<li>机械取栓/导管/FD：已打开 Medtronic 新闻室（可见 11-24 06:30 ET 的财报，已在上期窗口内作为非主条目处理，拟收购 Contego 仍为 11-16 宣布的意向）、Boston Scientific 新闻室（最近相关稿仍为 11-19 优先票据定价）、Stryker 新闻页、Penumbra 新闻页、Route 92 Medical 新闻页、Perfuze 新闻页、Contego 新闻页，均未见窗口内新的神经介入监管决定、首发关键临床结果或重大上市稿。InspireMD 投资者新闻最新一条为参加 2026-12-01 15:30 ET Piper Sandler 年会 fireside chat 的行程公告，页面 <code>datePublished</code> 为 2026-11-24T08:00:52-05:00（08:00:52 EST），较上期未能核验时分更清楚，且落在本期窗口起始（07:57 EST）之后约 4 分钟；即便如此，这只是会议行程，不是筛选标准中的重大事件。Terumo Neuro、MicroVention、Balt 新闻目录及 Spryte 新闻页本期未能作为完整目录核验（Balt 产品页可打开，但未见 COSMIC 公司稿）。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或新的重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页（仍展示已报道的 6,200 万美元 B 轮，N1 仍为研究用器械）、XCath 首页、Robocath 新闻页（最新仍为更早的 Stereotaxis 收购完成）。Stereotaxis 投资者新闻页本期请求失败，未能作为网页目录核验；其最近已核验的 SEC 申报仍为上期已记录的 2026-11-19 Form D 及 11-18/11-19 Form 4，均早于本期窗口。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或神经介入临床结果公告。Microbot LIBERTY 见上，属外周介入，不计入本项。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用。<code>AREA[LastUpdatePostDate]RANGE</code> 在 2026-11-24 返回 1625 条，2026-11-25 为 0（执行时尚早，日精度字段仍可能随后补登）。2026-11-24 的 StudyFirstPostDate 为 255 条，ResultsFirstPostDate 为 20 条；2026-11-25 上述字段均为 0。用神经介入相关关键词叠加后，LastUpdatePostDate 在 11-24 至 11-25 命中 27 条，其中与本刊器械范围直接相关、且属于首次登记的是上述 COSMIC（NCT07957014）；Balt 既有上市后随访平台 NCT04927156（EVIDENCE）为既有研究在 11-24 的更新日期（提交日 11-23），不是结果首次披露。其余命中多为药物溶栓/桥接、肿瘤立体定向放疗或“神经血管”字面匹配的非器械研究。ResultsFirstPostDate 的关键词检索为 0；对该 20 条结果首次公布清单的标题与适应证浏览，未发现神经介入器械、卒中影像 AI 或神经介入机器人的结果模块上线（其中 NCT03023449 为吸入一氧化氮联合扩散光学监测的学术研究，虽条件含卒中，不属于本刊器械/AI/机器人产业事件）。因此：窗口内未核实到关键性试验、重要 RCT 或首次人体结果的新的一级披露；但不能把 1625 条更新全部逐份打开，也不能把未完成的穷尽审阅写成“监测范围内绝对没有状态变化”。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis 的最近申报。窗口内这些公司没有新的 Form 8-K、6-K 或交割文件。美敦力 11-24 的 8-K 接收时间为 06:32:02 EST，早于本期窗口起始 07:57 EST，已在上期处理。波士顿科学两份 424B2 接收于 2026-11-23 16:07:15 EST 与 16:09:34 EST，亦已在上期记录；优先票据仍为已定价、文件已提交、尚未交付，上期文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布意向、待交割。Microbot 的 8-K 见上，不属于神经介入并购或融资。未核实到监测范围内公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 本期为 2026-11-21（上期为 2026-11-19）；按 <code>event_date_posted</code> 降序可见的最近公布日仍为 2026-11-05，对日期区间的检索返回 HTTP 404。官方召回可下载文件 <code>res.zip</code> 本期仍为 HTTP 404。FDA “Medical Device Recalls and Early Alerts” 列表页可见 Heraeus Medical Components 撤回部分血管导丝的 Early Alert，页面记录的内容修改日为 2026-11-20；公司此前已在 11-04 和 11-05 致函客户。MedTech Dive 于 2026-11-24 对同一事件作报道。该导丝按 FDA/报道说明用于进入<strong>外周</strong>血管（Arrow / Navilyst / Spectrum 等型号），不属于神经介入器械范围；且 FDA 警示的首次公开早于本期窗口。未完成 FDA 在线召回数据库的日期区间检索，因此不能声称“窗口内确认无新召回”，但就已打开的 Early Alert 与行业报道而言，未见在范围内、且首次公开落在本期窗口的神经介入重大召回。</li>
+<li>行业媒体：NeuroNews WordPress 接口显示，窗口内除上期已作为迟到转载处理的 Foqus 稿（2026-11-24 08:00:12 GMT，03:00:12 EST）外，无更新的产业要闻；Obtura 稿有一次 2026-11-25 10:49:07 GMT 的页面修改，不是新的首次公开。Endovascular Today 首页可打开，但新闻列表页本期返回 403，未能按条目核验是否有 11-24/11-25 新稿；其上期可见的最近神经介入条目仍停在 11-22。Vascular News 窗口内新稿为上述 LIBERTY 转载，以及 2026-11-25 08:34:50 GMT（03:34:50 EST）的 VSASM 2026 会议直播博客，后者为血管外科会议记录，本期未将其作为神经介入产业事件展开。MedTech Dive 可见对美敦力财报心血管业务的后续报道，以及 11-24 对 Heraeus 导丝警示的报道，均不构成范围内新的主事件。MassDevice 首页可见条目以透析、糖尿病等为主，未见窗口内神经介入要闻（该站 curl 曾返回 403，本期仅部分核验）。Fierce Medtech 本期被拦截，未能形成完整可检索目录，不把未完整打开写成“已确认无稿”。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】今天仍然没有需要立刻改写神经介入器械、卒中影像 AI 或神经介入机器人投资假设的新定价事实。COSMIC 出现在 ClinicalTrials.gov，只说明 Balt 在履行 SQUID 原 PMA 的批准后研究条件，并把公共登记号钉在 NCT07957014；它不能被读成新的适应证批准，也不能提前当成 180 天再引流终点已经得到验证。更值得盯的，仍是美敦力—Contego 是否按已披露的财年第三季度预期推进，波士顿科学优先票据是否在 12 月 1 日前后交付、以及其后 Penumbra 收购是否按“票据交割之后”的表述继续推进，再加上 InspireMD 美国 TCAR 的实际铺开，而不是把登记上线或外周机器人病例系列误读成神经介入的新准入或新结果。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17 至 2026-11-24 共八期。本系列于 2026-11-17 首次执行，无法对 2026-11-15 至 2026-11-16 声称已完成日报交叉去重。COSMIC PAS 方案的 FDA 批准（2026-10-16）和原 PMA（2026-01-30）均早于本期，此前各期也未以该 NCT 号收录，本期按首次公共登记补记为背景，不计入新事件。本期已排除此前已收录的美敦力财报复述与 Contego 意向、波士顿科学 424B2 及票据定价、InspireMD 绿鞋与首批商业 TCAR、Spryte INSYTE、Piraeus 35 Helix 与 Foqus 迟到转载、IHT Obtura CE 标志、Remedy B 轮、Perfuze / Radical 延迟公告等。</li>
+<li>术语已核对：未把 COSMIC 的 CT.gov 登记写成新的 PMA approval 或研究结果；未把 P250009 写成 510(k)；未把单臂批准后研究写成 RCT；未把 LIBERTY 的外周病例系列写成神经介入机器人获准或关键性试验；未把 InspireMD 会议行程写成融资或上市进展；未把已宣布但未交割的并购或已定价但未交付的票据写成已完成；未把 Heraeus 外周导丝警示写成神经介入召回。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。LIBERTY 论文全文本期未打开，20/20 等数字仅按公司稿与行业转载记录，并已标明。</li>
+<li>检索限制：官方 PMA 与 510(k) 摘录较上期未再更新，不能覆盖 11-23 及之后的决定；未完成在线 510(k)/PMA/召回/突破性器械数据库的日期区间检索；openFDA 的 510(k)/PMA 仍滞后，区间检索 404；部分公司新闻页（Terumo Neuro、MicroVention、Balt 新闻目录、Spryte、Aidoc、Stereotaxis IR）及 Fierce 的完整目录未能核验；Endovascular Today 新闻列表页本期 403；MassDevice 仅部分核验。ClinicalTrials 未能对 11-24 全部 1625 条更新做逐条审阅，仅做了关键词叠加检索和结果首发清单浏览。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>Balt 的 COSMIC 今天出现在 ClinicalTrials.gov，Microbot 又宣布了 LIBERTY 机器人 20 例技术成功。为什么这篇日报既不把前者写成“SQUID 今天刚在美国获批”，也不把后者写成“神经介入机器人关键性试验成功”？正确的状态分别应该怎么表述？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-24）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-24</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-24</guid>
+      <pubDate>Tue, 24 Nov 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准或交割，而是把几件“看起来像新闻、其实不是新事实”的事情分开：美敦力在 06:30 ET 发布了2027财年第二季度财报，并再次写到“11月宣布拟收购 Contego Medical”，这是对已披露意向的复述，不是交割；波士顿科学在昨天下午提交了欧元及美元优先票据的 424B2 最终招股说明书补充文件，承销商仍预计于 2026-12-01 左右向投资者交付票据，Penumbra 收购仍写明如完成将发生在本次票据交割之后。对华山神外和投资跟踪而言，注意力仍应留在这几笔尚未完成的交易，以及 InspireMD 美国 TCAR 的实际铺开，而不是把季报复述或募资文件当成新的并购或融资完成。
+
+建议先读：下面的空窗结论，以及“季报复述已宣布交易 ≠ 交割、最终招股说明书 ≠ 票据已发行”这一句。若要补两条此前未写入本系列的背景，再看 Piraeus 的 35 Helix 导丝美国上市（首次公开 2026-11-18）和 Burl Concepts 的 Foqus 510(k)（决定日 2026-11-12，公司公告 2026-11-19；NeuroNews 今日为转载）。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-24<br>
+执行时间：2026-11-24 07:57（America/New_York，EST，UTC-5）；对应 2026-11-24 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-23 08:02 至 2026-11-24 07:57（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准或交割，而是把几件“看起来像新闻、其实不是新事实”的事情分开：美敦力在 06:30 ET 发布了2027财年第二季度财报，并再次写到“11月宣布拟收购 Contego Medical”，这是对已披露意向的复述，不是交割；波士顿科学在昨天下午提交了欧元及美元优先票据的 424B2 最终招股说明书补充文件，承销商仍预计于 2026-12-01 左右向投资者交付票据，Penumbra 收购仍写明如完成将发生在本次票据交割之后。对华山神外和投资跟踪而言，注意力仍应留在这几笔尚未完成的交易，以及 InspireMD 美国 TCAR 的实际铺开，而不是把季报复述或募资文件当成新的并购或融资完成。</p>
+<p>建议先读：下面的空窗结论，以及“季报复述已宣布交易 ≠ 交割、最终招股说明书 ≠ 票据已发行”这一句。若要补两条此前未写入本系列的背景，再看 Piraeus 的 35 Helix 导丝美国上市（首次公开 2026-11-18）和 Burl Concepts 的 Foqus 510(k)（决定日 2026-11-12，公司公告 2026-11-19；NeuroNews 今日为转载）。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>公司在季报或募资文件里再次提及一笔交易，不等于这笔交易今天发生了新的实质进展，更不等于已经交割。</strong> 同样，行业媒体今天报道一条 510(k) 或产品上市，也不等于今天才首次公开，更不等于 FDA 决定就发生在今天。需要分开写的是：监管决定日、公司首次公开日、SEC 接受时分、媒体转载日，以及“已宣布 / 已定价 / 文件已提交 / 已交割”这几档状态。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且首次公开落在监测区间内的主条目。以下仅作背景或窗口内非主条目说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：Piraeus Medical 宣布 35 Helix 神经血管导丝在美国上市，首次公开早于本期窗口</h3>
+<p>事件时间：公司通过 EIN Presswire 发布的稿件标注为 2026-11-18 22:28 GMT（2026-11-18 17:28 EST），这是目前能独立核实的首次公开时分，落在 11-19 期监测窗口，当时未写入本系列。Endovascular Today 于 2026-11-22 作转载，文中只给日期、具体时间未披露。底层 FDA 决定日为 2026-08-27，早于首次公开。
+事件类型：商业化 / 美国上市（已获 510(k) clearance 之后的上市宣布）；不是新的 FDA 决定，也不是关键性试验首发结果。
+公司及产品：Piraeus Medical, Inc.（Maple Grove, Minnesota）。产品名 35 Helix Guidewire，为 0.035 英寸导丝，FDA 记录商品名同此，510(k) 编号 <strong>K260751</strong>，产品代码 MOF（神经血管导管导丝），审评面板为 Neurology，决定为 SESE（Substantial Equivalence）。适应证按公司说明：供医师在神经及外周血管中引入和定位导管或其他介入器械，明确不得用于冠状动脉。公司称其加入已有的 6F 70 NeuGlide、7F 87 NeuGlide+ 和 8F 93 NeuFlex 导管组合。
+核心事件：这是一条约 6 日前已经公开、本系列此前各期未收录、EVT 于 11-22 转载的美国上市宣布，不是今天新发生的批准。FDA 决定日是 2026-08-27，接收日 2026-03-06，上市宣布不等于当天获得 clearance。公司主张其专利待批的 Helix 结构较竞争性 0.035 英寸导丝减少 58% 接触面积；这是公司主张，不是独立试验终点。稿件还引述 LSU 的 Luciano L. Ponce Mejia 医生关于一例基底动脉尖闭塞的个案：称该导丝将 NeuGlide+ 和 6F 抽吸导管经 7F 鞘送至闭塞处，单根导丝、无交换，穿刺后 9 分钟达到 TICI 3、透视 4 分钟。这是单中心、单病例的医生评论，不是对照试验或注册研究的主要终点，不能外推为已证实的常规获益。证据置信度：510(k) 决定、产品名、适应证排除冠状动脉，有 FDA 记录页一级证据，较高；“美国上市/首批病例已完成”以公司稿为一级公开，中等偏高；58% 接触面积和该例时间数据仅来自公司及被引述医生，不能当作已发表群体结果。
+临床与投资要点（背景，非今日新结论）：若按适应证使用，导管室里多了一根已 clearance、以神经血管为主打的 0.035 英寸导丝，理论上可能减少交换，但目前缺乏可核验的多中心样本量或对照数据，不能写成已经改变取栓标准路径。主要风险包括：上市宣布不等于广泛铺货或报销变化、竞争导丝已多、关键性能主张尚未被独立临床研究验证、公司为非上市企业、财务与放量数据未披露。
+原始来源：
+- 公司稿（EIN Presswire，2026-11-18 22:28 GMT）：<a href="https://www.einpresswire.com/article/957562734/piraeus-medical-announces-the-us-launch-of-the-35-helix-neurovascular-guidewire-with-patent-pending-helix-construction">https://www.einpresswire.com/article/957562734/piraeus-medical-announces-the-us-launch-of-the-35-helix-neurovascular-guidewire-with-patent-pending-helix-construction</a>
+- FDA 510(k) 记录页（决定日 2026-08-27）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260751">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260751</a>
+- Endovascular Today（2026-11-22，二级转载，具体时间未披露）：<a href="https://evtoday.com/news/piraeus-launches-35-helix-neurovascular-guidewire-in-united-states">https://evtoday.com/news/piraeus-launches-35-helix-neurovascular-guidewire-in-united-states</a></p>
+<h3>背景（不计入本期新事件）：Burl Concepts 的 Foqus 经颅超声系统 510(k) clearance，公司首次公开早于本期窗口；NeuroNews 今日为转载</h3>
+<p>事件时间：FDA 决定日 2026-11-12；公司 PR Newswire 稿为 2026-11-19 09:03 ET，这是目前能独立核实的首次公开时分，落在 11-20 期监测窗口，当时未写入本系列。Cardiac Interventions Today 同日作转载。NeuroNews 于 2026-11-24 08:00:12 GMT（2026-11-24 03:00:12 EST，落在本期窗口内但属于迟到转载）报道此事。
+事件类型：FDA 监管（Traditional 510(k) clearance，SESE）；不是 PMA approval，不是 De Novo，也不是美国已经完成的全面商业上市。公司称计划 2027 年初启动美国商业上市，当前还不是“已在美国全面上市”。
+公司及产品：BURL Concepts, Inc.（圣迭戈）。产品名 FOQUS（SONAS®-EMB），510(k) 编号 <strong>K260813</strong>，产品代码 IYN（脉冲多普勒超声成像系统），后续代码 ITX，审评面板为 Radiology，接收日 2026-03-13。FDA 记录的适应证类别是测量脑血流中一过性栓子信号（transient embolic signals）的发生。公司将标准 PFO“气泡试验”作为首个临床应用，用于帮助识别右向左分流（常见原因为 PFO）。这是便携、自动化的经颅超声，不是 CTA/CTP/MRI/DSA 卒中影像 AI，也不是血管内植入或治疗器械；公司称初期美国上市将侧重心脏病学诊所和门诊诊断中心。FDA 页还列出相关试验 NCT07414446，本期未打开该登记的结果模块，不能把它写成已发表的关键性终点。
+核心事件：这是一条决定日在 12 日前、公司公告在 5 日前、本期才被 NeuroNews 转载的 510(k) 报道，不是今天新发生的批准。公司主张：可在约 40 秒扫描全脑寻找栓子、可由一名护士在诊室或医院完成、无需传统 TCD 那样寻找颞窗和特定血管节段；并称荷兰和英国已有早期使用经验。约 40–50% 隐源性卒中患者合并 PFO 的表述，是稿件中的背景主张，不是本产品的新试验数据。证据置信度：510(k) 编号、决定日、产品代码和“测量一过性栓子信号”这一监管表述有 FDA 记录页一级证据，较高；“可替代或颠覆现有 PFO 诊断路径”是被引述医生及公司主张，不是已证实的结局获益；美国商业上市仍为 2027 年初计划。
+临床与投资要点（背景，且属于监测范围边缘）：对隐源性卒中工作流，若该系统在真实世界中能降低对操作者依赖，理论上可让更多中心完成分流筛查，从而影响到 PFO 封堵的转诊，但这不是神经介入导管或卒中 CT/MRI AI 的新准入，也不能从 clearance 本身推出已证实的卒中复发下降。主要风险包括：适应证是检测栓子信号而非单独“诊断 PFO”、美国放量要到 2027 年、与经食管超声等既有路径的比较数据本期未核验、财务未披露。
+原始来源：
+- 公司稿（PR Newswire，2026-11-19 09:03 ET）：<a href="https://www.prnewswire.com/news-releases/burl-concepts-announces-fda-510k-clearance-for-foqus-ultrasound-system-for-rapid-automated-patent-foramen-ovale-pfo-screening-302944716.html">https://www.prnewswire.com/news-releases/burl-concepts-announces-fda-510k-clearance-for-foqus-ultrasound-system-for-rapid-automated-patent-foramen-ovale-pfo-screening-302944716.html</a>
+- FDA 510(k) 记录页（决定日 2026-11-12）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260813">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260813</a>
+- NeuroNews（2026-11-24 08:00:12 GMT，二级转载）：<a href="https://neuronewsinternational.com/burl-concepts-announces-us-fda-510k-clearance-of-foqus-ultrasound-system-for-automated-pfo-screening/">https://neuronewsinternational.com/burl-concepts-announces-us-fda-510k-clearance-of-foqus-ultrasound-system-for-automated-pfo-screening/</a>
+- Cardiac Interventions Today（2026-11-19，二级转载，具体时间未披露）：<a href="https://citoday.com/news/burl-concepts-foqus-ultrasound-system-cleared-for-pfo-screening">https://citoday.com/news/burl-concepts-foqus-ultrasound-system-cleared-for-pfo-screening</a></p>
+<h3>窗口内但非主条目：美敦力发布 2027 财年第二季度财报，拟收购 Contego 仍为已宣布意向、尚未交割</h3>
+<p>事件时间：PR Newswire 稿为 2026-11-24 06:30 ET；对应 Form 8-K（Item 2.02 经营结果，Item 9.01 财务报表及附件）由 EDGAR 接受于 2026-11-24 06:32:02 EST，均落在本期窗口内。公司还预告同日 07:30 EST 举行视频 webcast；本期在执行时未能取得该 webcast 的回放或准备好的逐字稿，不能把未听到的电话会内容写成已核实事实。
+事件类型：定期财报披露；其中对 Contego 的表述是对 2026-11-16 已宣布意向的复述，不是新的并购宣布，也不是交割。
+核心事实：财年第二季度截止 2026-10-30。全球收入 93.64 亿美元，报告口径增长 4.5%，有机增长 6.5%；GAAP 稀释每股收益 2.20 美元，非 GAAP 稀释每股收益 1.34 美元。神经科学组合收入 27.05 亿美元，报告口径增长 5.1%、有机增长 3.2%，其中 Cranial &amp; Spinal Technologies 为中个位数有机增长，Specialty Therapies 为低个位数有机增长，Neuromodulation 为低个位数有机下降。稿件未单独给出神经血管介入（neurovascular）分项数字，不能把上述组合收入等同于取栓或动脉瘤器械收入。关键要点中写明“11月宣布拟收购 Contego Medical”（carotid artery disease 和 peripheral thrombectomy），与 11-16 已报道的“intent to acquire、尚未交割”一致，没有出现“completed the acquisition / closed the transaction”一类表述。同期提到的 Hugo RAS 普通外科 510(k)、Diabetes（MiniMed）分拆、Sphere-360 入组完成、Altaviva / Symplicity 的 Category I CPT（2028 年 1 月生效）等，不属于本刊神经介入监测范围。
+为何不作为今日主条目：这是既定日程的季度财报，没有新的、可独立成立的神经介入监管决定、交易交割或关键临床首发结果。
+原始来源：
+- PR Newswire（2026-11-24 06:30 ET）：<a href="https://www.prnewswire.com/news-releases/medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio-302948866.html">https://www.prnewswire.com/news-releases/medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio-302948866.html</a>
+- 公司新闻室：<a href="https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio">https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio</a>
+- 投资者关系稿 PDF：<a href="https://investorrelations.medtronic.com/image/FY27Q2-Press-Release-Final.pdf">https://investorrelations.medtronic.com/image/FY27Q2-Press-Release-Final.pdf</a>
+- Form 8-K 索引（接受时间 2026-11-24 06:32:02 EST）：<a href="https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/0001628280-26-075604-index.html">https://www.sec.gov/Archives/edgar/data/1613103/000162828026075604/0001628280-26-075604-index.html</a></p>
+<h3>窗口内但非主条目：波士顿科学提交已定价优先票据的 424B2，仍预计约 2026-12-01 交付，Penumbra 收购尚未交割</h3>
+<p>事件时间：美元票据 424B2 由 EDGAR 接受于 2026-11-23 16:07:15 EST；由 American Medical Systems Europe B.V. 发行、波士顿科学担保的欧元票据 424B2 接受于 2026-11-23 16:09:34 EST。均落在本期窗口内。
+事件类型：已定价债券发行的最终招股说明书补充文件；不是新的融资定价，也不是票据交割，更不是 Penumbra 并购交割。
+核心事实：文件确认此前已披露的规模：美元票据本金合计 30 亿美元（2029/2031/2033/2036 四档），欧元票据本金合计 42.5 亿欧元（含浮动利率及 2028–2046 多档固定利率）。两份文件均写明承销商预期于 <strong>2026-12-01 或前后</strong>（on or about December 1, 2026）通过簿记系统向投资者交付票据；利息如有，自 2026-12-01 起算。关于 Penumbra：本次发行不以该收购完成为前提，且若收购完成，将发生在本次发行交割之后；文件再次写明不能保证收购按目前预期时间完成或一定完成，并保留若在 2027-01-14（可按合并协议延长至不晚于 2028-01-14）等条件未完成时的特别赎回安排。这与 11-19 / 11-20 已经报道的“已定价、尚未交割，收购仍待完成”一致，没有把交割日提前或宣布并购已完成。
+为何不作为今日主条目：属于已报道票据发行的常规后续文件，没有改变完成状态。
+原始来源：
+- 欧元 424B2（接受时间 2026-11-23 16:09:34 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926131068/tm2630016-4_424b2.htm</a>
+- 美元 424B2（接受时间 2026-11-23 16:07:15 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926131066/tm2630016-5_424b2.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926131066/tm2630016-5_424b2.htm</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：本期官方可下载文件的 HTTP Last-Modified 与内部时间戳显示，PMA 文件 <code>pma.zip</code> 较上期没有再更新（内部时间戳仍为 2026-11-23 00:39，HTTP Last-Modified 仍为 2026-11-23 10:08:22 GMT），最大决定日仍为 <strong>2026-11-20</strong>。现行 510(k)/De Novo 摘录 <code>pmnlstmn.zip</code> 同样未再更新（内部 2026-11-23 00:27，Last-Modified 2026-11-23 10:08:27 GMT），最大决定日仍为 <strong>2026-11-22</strong>，2026-11-16 及之后仍为 83 条。值得记下的变化是：上期仍滞后的全量 510(k) 文件 <code>pmn96cur.zip</code>，本期下载时 Last-Modified 已为 2026-11-23 10:08:27 GMT，内部时间戳 2026-11-23 00:26，最大决定日补到 <strong>2026-11-22</strong>，与 <code>pmnlstmn</code> 在 2026-11-16 及之后的记录集合一致，没有 2026-11-23 或 2026-11-24 的决定。由于该 Last-Modified 与上期已使用的 <code>pmnlstmn</code> 相同，不能确定文件是在上期窗口内因缓存未取到，还是在上期执行之后才完成分发；无论哪种情况，实质都是补全确认，而不是新的决定日。补查结果：在已更新的全量 510(k) 与现行 PMA 文件中，仍未发现符合本刊范围的新的原 PMA、Panel Track 适应证扩大或神经介入 / 卒中影像 AI 相关 510(k)/De Novo。openFDA 的 510(k) <code>last_updated</code> 仍为 2026-11-09，不能作为本期否定证据；PMA 接口本期一次查询超时，未能核对其 <code>last_updated</code>。本期仍未完成 FDA 在线数据库的日期区间检索。因此不能把“文件尚未出现 11-23 或 11-24 决定”写成“这两天确认没有任何 FDA 决定”。</li>
+<li>突破性器械认定：本期未完成 FDA Breakthrough Device 公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai 新闻页（最新仍为 2026-11-16 与 Wolters Kluwer 的合作，已在 11-17 日报收录）。RapidAI 新闻列表可见条目仍为更早的采用或技术介绍，未见 11-23 或 11-24 的公司新闻稿。窗口内未核实到新的影像 AI 监管决定、融资或关键临床结果首次披露。Aidoc、Brainomix、Avicenna.AI 的新闻页本期未能作为完整目录核验。</li>
+<li>机械取栓/导管/FD：已打开 Medtronic 新闻室（窗口内新稿为上述财报；拟收购 Contego 仍为 11-16 宣布）、Boston Scientific 新闻室（最近相关稿仍为 11-19 优先票据定价）、Stryker 新闻页（近期可见为骨科/超声吸引等，未见窗口内神经介入要闻）、Route 92 Medical 新闻页（最近可见仍为更早的 FreeClimb 46/Tenzing 4）、Imperative Care 新闻页（最近为 2026-11-10 董事会任命）、InspireMD 投资者新闻（最新一条为 11-24 宣布将参加 12 月 1 日 Piper Sandler 年会的 fireside chat，投资者页只给日期、具体时分未披露；即使落在窗口内，也只是会议行程，不是筛选标准中的重大事件）、Penumbra 新闻页（未见 11 月新的公司稿）。Piraeus 35 Helix 见上背景。Terumo Neuro、MicroVention、Balt、Perfuze、Spryte 的新闻页本期未能稳定作为完整目录核验。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或新的重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页（仍展示 2026-11-16 已报道的 6,200 万美元 B 轮，N1 仍为研究用器械）。XCath 首页未见标注 11-23 或 11-24 的新公告。Robocath 新闻页最新仍为 2026-07-09 Stereotaxis 完成收购（已是历史事件）。Stereotaxis 的 SEC 最近申报仍为上期已记录的 2026-11-19 Form D 和 11-18/11-19 Form 4，均早于本期窗口；其投资者新闻页本期未能作为网页目录核验。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或临床结果公告。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用。用 <code>AREA[LastUpdatePostDate]RANGE</code> 查询时，2026-11-16 约 996 条、2026-11-20 约 904 条（与上期用另一参数看到的 1012 / 1052 不完全相同，接口计数存在方法差异，不能把单一参数的 0 值当成“当日无更新”）。2026-11-23 的 LastUpdatePostDate 查询返回 1316 条，2026-11-24 为 0（执行时尚早，日精度字段仍可能随后补登）。同一接口对 2026-11-23 至 2026-11-24 的 ResultsFirstPostDate 返回 7 条，均不属于本刊器械 / 影像 AI / 机器人范围。用神经介入相关关键词叠加日期后，2026-11-23 命中 3 条更新：NCT07952828 为急性椎基底动脉闭塞患者使用氢溴酸山莨菪碱的药物研究（首次登记亦在 11-23，状态 NOT_YET_RECRUITING），不属于器械或 AI 监测范围；NCT05133037、NCT01934725 为既有研究的更新日期，不是关键性器械试验结果首次披露。2026-11-24 的关键词检索为 0。因此：窗口内未核实到关键性试验、重要 RCT 或首次人体结果的新的一级披露；但不能把 1316 条更新全部逐份打开，也不能把未完成的穷尽审阅写成“监测范围内绝对没有状态变化”。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis 的最近申报。窗口内与监测相关的新文件即上述美敦力 8-K 与波士顿科学两份 424B2，均不构成新的交割或新的融资轮。波士顿科学优先票据仍为已定价、文件已提交、尚未交付，文件仍写预计 2026-12-01 或前后交付；Penumbra 收购尚未交割；美敦力—Contego 在财报中仍为已宣布意向、待交割。均不是本期新的主事件。InspireMD、Penumbra、Stryker、J&amp;J、Stereotaxis 在窗口内无新的 Form 8-K、6-K 或交割文件。本期对 EFTS 按表格类型和日期的检索未返回可靠命中（包括已知存在申报的 11-23），故不以 EFTS 作为否定证据。未核实到其他监测公司在窗口内完成的重大股权融资、IPO 或并购交割。另：检索中见到迈普医学（Medprin）收购易介医疗（EasyCess）的公开披露，资产过户完成公告日期为 2026-10-15，新增股份上市相关公告为 2026-11-17、上市日 2026-11-19，均早于本期窗口，不是今日新事件；本期未将其补列为新的主条目。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 仍为 2026-11-19；对 event_date_posted / event_date_initiated 在 2026-11-10 至 2026-11-24 的查询返回无匹配。官方召回可下载文件 res.zip 本期仍为 HTTP 404。未完成 FDA 在线召回数据库的日期区间检索。因此不能声称“窗口内确认无新召回”。</li>
+<li>行业媒体：已查阅 NeuroNews 最新列表与 WordPress 接口（窗口内除上述 2026-11-24 03:00:12 EST 的 Foqus 转载外，无其他新的产业要闻；WallabyPhenox 赞助病例视频及 Obtura 转载已在上期处理）。Endovascular Today 新闻列表可见 11-22 的 Piraeus / Gore Guidra / Spryte INSYTE / Obtura，以及 11-23 的 Recor 肾动脉去神经（超出本刊范围）；未见标注 11-23 08:02 EST 之后或 11-24 的神经介入新主稿。Vascular News 窗口内可见 2026-11-23 14:52:51 GMT（09:52 EST）关于 200 cm monorail Ranger 药物涂层球囊用于下肢 PAD 的报道，不属于神经介入范围；ViTAA 与 SVS 的合作稿时间为 2026-11-23 10:23:58 GMT（05:23 EST），落在上期窗口且为血管外科影像 AI 合作，不计入本期。PR Newswire 已核验美敦力财报与此前的 Burl 稿。MedTech Dive 首页可见 Smith+Nephew 财务人事等，不属于本刊范围。MassDevice 首页可见条目未显示窗口内神经介入要闻；Fierce Medtech 未能形成完整可检索的神经介入目录，不把未完整打开写成“已确认无稿”。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】今天仍然没有需要立刻改写神经介入器械或卒中影像 AI 投资假设的新定价事实。美敦力把 Contego 写进季报要点，只说明这项意向还在公司叙事里，并不等于交割条件已经满足；波士顿科学的 424B2 则把票据交付日更清楚地钉在 12 月 1 日前后，同时再次确认 Penumbra 仍是“如果完成，将在票据交割之后”。全量 510(k) 文件补到决定日 11-22 后，仍没有需要改写假设的神经介入或卒中 AI 批件。更值得盯的，仍是这几笔交易是否按已披露时间完成，以及不要把迟到转载或财报复述误读成新的准入或交割。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17 至 2026-11-23 共七期。本系列于 2026-11-17 首次执行，无法对 2026-11-15 至 2026-11-16 声称已完成日报交叉去重。Piraeus 35 Helix 的首次公开（2026-11-18 17:28 EST）和 Foqus 的公司首次公开（2026-11-19 09:03 ET）均早于本期窗口，此前各期也未收录，本期按补记背景处理，不计入新事件。本期已排除此前已收录的 InspireMD 绿鞋交割与诱导性授予及首批商业 TCAR、波士顿科学票据定价及 8-K、Spryte INSYTE 首次结果、Remedy B 轮、Perfuze / Radical 的延迟公告、美敦力—Contego 宣布、IHT Obtura CE 标志转载、Contego P240009/S010 过程变更等。</li>
+<li>术语已核对：未把 510(k) clearance 写成 PMA approval；未把 NeuroNews 今日转载写成今日首次公开或今日 FDA 决定；未把美敦力季报中的“宣布拟收购”写成已交割；未把 424B2 写成票据或 Penumbra 收购已经完成；未把 Foqus 写成 CTA/CTP 卒中影像 AI 或已在美国全面上市；未把单病例 TICI 3 写成关键性试验结果；未把 Specialty Therapies 或神经科学组合收入等同于神经血管介入收入。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。美敦力 webcast 内容未取得，未作转述。</li>
+<li>检索限制：PMA 与现行 510(k) 摘录较上期未再更新；未完成在线 510(k)/PMA/召回/突破性器械数据库的日期区间检索；openFDA 510(k) 滞后；部分公司新闻页（Terumo Neuro、MicroVention、Balt、Spryte、Perfuze、Avicenna、Aidoc、Brainomix、Stereotaxis IR）及 Fierce 的完整目录未能核验。EFTS 按日检索本期不可靠。ClinicalTrials 未能对 11-23 全部 1316 条更新做逐条审阅，仅做了关键词叠加检索。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>美敦力今天的财报写到“11月宣布拟收购 Contego”，NeuroNews 今天又报道了 Foqus 获得 510(k)。为什么这篇日报不把这两件事算作“今日新的并购交割”和“今日新的 FDA 批准”？正确的状态分别应该怎么表述？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-23）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-23</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-23</guid>
+      <pubDate>Mon, 23 Nov 2026 21:02:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的不是一条新交易或新批件，而是两件“补课”：FDA官方可下载文件在周一早上终于更新，补上了此前停在决定日2026-11-15之后的记录；行业媒体NeuroNews在今天07:39 EST转发了IHT Medical液体栓塞剂Obtura的欧盟CE标志，但公司方面的首次公开是2026-11-10，不能算本期新事件。对华山神外和投资跟踪而言，仍应把注意力留在尚未交割的美敦力—Contego、波士顿科学—Penumbra，以及InspireMD美国TCAR的实际铺开，而不是把今天的空窗或迟到报道当成新的监管或融资事实。
+
+建议先读：下面的空窗结论和“FDA文件已更新、窗口内仍无符合标准的新事件”这一句；若只想补一条此前未写入本系列的背景，再看Obtura的日期边界。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-23<br>
+执行时间：2026-11-23 08:02（America/New_York，EST，UTC-5）；对应 2026-11-23 21:02（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-22 08:01 至 2026-11-23 08:02（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的不是一条新交易或新批件，而是两件“补课”：FDA官方可下载文件在周一早上终于更新，补上了此前停在决定日2026-11-15之后的记录；行业媒体NeuroNews在今天07:39 EST转发了IHT Medical液体栓塞剂Obtura的欧盟CE标志，但公司方面的首次公开是2026-11-10，不能算本期新事件。对华山神外和投资跟踪而言，仍应把注意力留在尚未交割的美敦力—Contego、波士顿科学—Penumbra，以及InspireMD美国TCAR的实际铺开，而不是把今天的空窗或迟到报道当成新的监管或融资事实。</p>
+<p>建议先读：下面的空窗结论和“FDA文件已更新、窗口内仍无符合标准的新事件”这一句；若只想补一条此前未写入本系列的背景，再看Obtura的日期边界。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>行业媒体今天报道，不等于事件发生在今天，也不等于今天才首次公开。</strong> 监管决定日、公司首次公开日、媒体转载日要分开写。Obtura的CE标志是欧盟上市许可路径上的认证，不等于FDA的510(k) clearance或PMA approval，也不等于已经在美国上市。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的FDA决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且首次公开落在监测区间内的主条目。以下仅作背景，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：IHT Medical的Obtura液体栓塞剂CE标志，首次公开早于本期窗口</h3>
+<p>事件时间：公司方面目前能独立核实的首次公开，为首席执行官Mario López de Moya的LinkedIn帖文，<code>datePublished</code> 为 2026-11-10 16:30:45 UTC（2026-11-10 11:30:45 EST）；Obtura产品页随后一条LinkedIn帖文时间为 2026-11-10 20:50:39 UTC（15:50:39 EST）。原始CE证书的签发日期和一份可独立打开的公司新闻稿时分，本期未能从公司新闻页或主流发稿平台取出，具体时间未披露。NeuroNews于 2026-11-23 12:39:15 UTC（07:39:15 EST，落在本期窗口内但属于迟到转载）报道此事，并写明转述公司新闻稿。
+事件类型：欧盟监管 / 商业化准备（CE标志，MDR Class III）；非FDA决定，非美国上市许可。
+公司及产品：IHT Medical（报道称总部位于西班牙巴塞罗那，由Iberhospitex SA制造）。Obtura为DMSO/EVOH类非粘附液体栓塞剂，公司称有四种黏度，适应证为神经血管病变栓塞，包括动静脉畸形（AVM）和富血供肿瘤。公司网站现写明其为Class III器械，CE 1434，符合Regulation (EU) 2017/745 (MDR)。美国监管状态本期未核实到获准上市的一级证据，不能写成已获FDA许可。
+核心事件：这是一条13日前已经公开、本期才被NeuroNews转载的欧洲认证报道，不是今天新发生的批准。NeuroNews引述公司说法：该认证使其可在欧洲经济区（EEA）商业化，公司正准备在欧洲市场分阶段导入，并继续在其他地区推进市场工作。公司主张其主要差异是栓塞后显影剂逐渐消失、铸型仍留存，以便随访时评估残余和新生血管、减少CT伪影；这是公司主张，并有已发表的CLARIDAD研究作文献背景，但不是本期新披露的关键性试验终点。NeuroNews还转述：第一项人体研究为CLARIDAD；第二项多中心欧洲研究CLARITÉ已完成入组，随访和分析进行中，最终结果预计2027年年中至年底。CLARITÉ的登记号、分析样本量和终点结果本期未从ClinicalTrials.gov或论文模块独立核验，不能当作已发表终期结果。证据置信度：CE标志这一事实有公司网站现用表述与2026-11-10 LinkedIn一级公开互相印证，中等偏高；精确证书日期、新闻稿时分和“已完成入组”的试验登记状态仍有缺口。
+临床与投资要点（背景，非今日新结论）：若认证和适应证按公司表述成立，欧洲将多一个可与现有DMSO/EVOH液体栓塞剂竞争的选择，显影消退如果在真实世界中成立，对AVM/dAVF随访影像有 theoretically 的工作流价值，但还不是美国准入，也不能从本条推出已证实的结局获益或可量化的市场份额。主要风险包括：证书日期和完整IFU未打开、美国路径不明、关键性随访数据要到2027年、商业导入仍是“准备中”。
+原始来源：
+- LinkedIn（CEO帖，2026-11-10 16:30:45 UTC）：<a href="https://www.linkedin.com/posts/mario-l%C3%B3pez-de-moya-05181361_obtura-neuroir-tve-activity-7525958137867145216-KYfp">https://www.linkedin.com/posts/mario-l%C3%B3pez-de-moya-05181361_obtura-neuroir-tve-activity-7525958137867145216-KYfp</a>
+- LinkedIn（Obtura产品页帖，2026-11-10 20:50:39 UTC）：<a href="https://www.linkedin.com/posts/obtura-liquid-embolic-system_obtura-neuroir-avm-activity-7526023544091246594-8FID">https://www.linkedin.com/posts/obtura-liquid-embolic-system_obtura-neuroir-avm-activity-7526023544091246594-8FID</a>
+- 公司产品页（检索当日可见CE 1434 / MDR表述，网页文本首次出现时间未能独立核实）：<a href="https://ihtmedical.com/obtura/">https://ihtmedical.com/obtura/</a>
+- NeuroNews（2026-11-23 12:39:15 UTC，二级转载）：<a href="https://neuronewsinternational.com/iht-medical-receives-ce-mark-for-obtura-liquid-embolic-system/">https://neuronewsinternational.com/iht-medical-receives-ce-mark-for-obtura-liquid-embolic-system/</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：官方可下载文件在本期窗口内更新。PMA文件 <code>pma.zip</code> 内部时间戳 2026-11-23 00:39，HTTP Last-Modified 2026-11-23 10:08:22 GMT（05:08 EST），最大决定日由上期的2026-11-15更新到 <strong>2026-11-20</strong>，2026-11-16及之后共44条PMA/补充决定。现行510(k)/De Novo摘录 <code>pmnlstmn.zip</code> 内部时间戳 2026-11-23 00:27，HTTP Last-Modified 2026-11-23 10:08:27 GMT，最大决定日 <strong>2026-11-22</strong>，2026-11-16及之后共83条；该摘录在2026-11-02至2026-11-15的逐日条数与此前全量 <code>pmn96cur.txt</code> 一致，因而对11-16至11-22的510(k)/De Novo可作较完整的补查。全量510(k)文件 <code>pmn96cur.zip</code> 仍未更新（内部时间戳仍为2026-11-16 00:27，第二次下载的HTTP Last-Modified仍为2026-11-16 10:56:30 GMT）。openFDA的510(k)/PMA <code>last_updated</code> 仍为2026-11-09，不能作为本期否定证据。本期仍未完成FDA在线数据库的日期区间检索。补查结果：未发现窗口内或补档区间中符合本刊范围的新的原PMA、Panel Track适应证扩大或神经介入/卒中影像AI相关510(k)/De Novo。需要单独记下但不构成重大新事件的是：Contego Medical的Neuroguard IEP PMA补充 <strong>P240009/S010</strong>，决定日 <strong>2026-11-20</strong>，类型为“135 Review Track For 30-Day Notice”，理由为“Process Change - Manufacturer/Sterilizer/Packager/Supplier”，决定代码APPR，接收日为2026-04-23。这是制造/灭菌/包装/供应商过程变更，不是新适应证或新的Panel Track批准；该条在今日更新的官方PMA文件中首次出现，决定日早于本期窗口，只作背景。记录页：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240009S010">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240009S010</a> 。同期相邻但不在范围的例子包括：Qure.ai的qCT-CAC（K262558，决定日2026-11-20，冠状动脉钙化评分，非卒中/神经介入影像AI）；Asahi Intecc的MINAMO blue/viola（K261746，决定日2026-11-19，既有510(k)说明为冠脉/外周导丝、不用于神经血管）；Mobia/Vivistim的30-day notice（P210007/S016，2026-11-19，植入导线色标变更，属卒中康复神经调控而非血管内器械）。</li>
+<li>突破性器械认定：本期未完成FDA Breakthrough Device公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开Viz.ai新闻页（最新仍为2026-11-16与Wolters Kluwer的合作，已在11-17日报收录）。RapidAI新闻列表置顶的OSF HealthCare扩展稿，公司新闻稿日期为 <strong>2026-08-10</strong>，不是本期新事件。窗口内未核实到新的影像AI监管决定、融资或关键临床结果首次披露。</li>
+<li>机械取栓/导管/FD：已打开Medtronic新闻室（最近相关条目仍为2026-11-16拟收购Contego，以及11-17的Hugo普通外科510(k)，后者不属于本刊范围）、Boston Scientific新闻室（最近相关稿仍为2026-11-19优先票据定价）、Stryker新闻页、Route 92 Medical新闻页（最近可见仍为FreeClimb 46/Tenzing 4，属更早窗口）、Imperative Care新闻页（最近为2026-11-10董事会任命）、InspireMD投资者新闻列表（最新一条仍为2026-11-20诱导性授予，无11-22或11-23稿件）。Endovascular Today 2026-11-22报道Gore推出Guidra 12-F可操控导引导鞘，并在VEITHsymposium亮相；公司适应证表述为心内、肾或其他外周血管，<strong>明确“不得用于神经位置”</strong>，因此不属于本刊监测范围。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或重大上市事件。</li>
+<li>神经介入机器人：已打开Remedy Robotics首页（仍展示2026-11-16已报道的6,200万美元B轮，N1仍为研究用器械）。Robocath、XCath新闻页本期未形成可核验的新稿目录。Stereotaxis的SEC最近申报仍为上期已记录的2026-11-19 Form D和11-18/11-19 Form 4，均早于本期窗口；其投资者新闻页本期未能作为网页目录核验。窗口内未核实到XCath、Robocath、Remedy Robotics或Stereotaxis的新的重大监管、融资或临床结果公告。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API可用（对LastUpdatePostDate为2026-11-16、2026-11-19、2026-11-20的查询分别返回1012、980、1052条）。同一接口对2026-11-21、2026-11-22、2026-11-23的LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate查询均为totalCount=0。周末及周一清晨“无发布日记录”相对可信，但不能延伸为监测范围内没有任何试验状态变化，且2026-11-23在执行时尚早，日精度字段仍可能随后补登。窗口内未核实到关键性试验、重要RCT或首次人体结果的新的一级披露。</li>
+<li>融资并购：已用SEC submissions API核验InspireMD、Penumbra、Boston Scientific、Medtronic、Stryker、Johnson &amp; Johnson、Stereotaxis（CIK 0001289340）的最近申报。上述公司在本期窗口内无新的Form 8-K、6-K、招股说明书或并购交割文件。EFTS对2026-11-22的8-K检索为0条（周日）；对2026-11-23的8-K检索返回55条，发行人名单中无上述监测公司，且该索引未提供接受时分，其中部分申报可能晚于08:02 EST截止，不把这55条写成已逐份打开全文。波士顿科学优先票据仍为已定价、尚未交割，公司此前披露预计2026-12-01交割；Penumbra收购尚未交割；美敦力—Contego仍为已宣布、待交割。均不是本期新事件。未核实到其他监测公司在窗口内完成的重大股权融资、IPO或并购交割。</li>
+<li>召回：openFDA device/recall的last_updated仍为2026-11-19；对event_date_posted / event_date_initiated在2026-11-10至2026-11-23的查询返回无匹配。官方召回可下载文件res.zip本期仍为HTTP 404。未完成FDA在线召回数据库的日期区间检索。因此不能声称“窗口内确认无新召回”。</li>
+<li>行业媒体：已查阅NeuroNews最新列表与RSS（窗口内除上述2026-11-23 07:39 EST的Obtura转载外，另有2026-11-23 08:56:38 UTC即03:56 EST的WallabyPhenox赞助病例视频，属教学/赞助内容，不是筛选标准中的产业事件）、Endovascular Today新闻列表（11-22的Gore Guidra已说明超出范围；其余最近相关条目仍为11-17及更早的Perfuze/Radical延迟公告）、Vascular News latest-news（最新相关仍为11-19的InspireMD首批商业TCAR转载）。PR Newswire健康频道在执行时可见的当日清晨稿件为生物制药、肝病、护肤等，与监测范围无关。GlobeNewswire医疗器械标签页可见的最近稿件不晚于11-19及更早，未见11-22或11-23的神经介入要闻。MedTech Dive首页可见J&amp;J Ottava普通外科机器人医院安装等，不属于本刊神经介入范围。MassDevice、Fierce Medtech未能形成完整可检索的神经介入目录，不把未完整打开写成“已确认无稿”。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】今天仍是“没有新的定价事实”，但信息环境比上个周末清楚一点：FDA官方PMA已补到决定日2026-11-20，近期510(k)/De Novo摘录补到2026-11-22，在这轮补档里没有发现需要立刻改写神经介入器械或卒中影像AI投资假设的新批件。真正还挂在日程上的，仍是美敦力收购Contego、波士顿科学预计2026-12-01交割的优先票据及其尚未完成的Penumbra收购，以及InspireMD美国TCAR的铺开和现金使用。Obtura的CE标志对欧洲液体栓塞竞争格局是一条应记入观察名单的背景，但它的首次公开是2026-11-10，今天只是行业媒体补报，不能当成新的准入或销售拐点。后续更值得盯的是交易是否按披露时间交割，而不是把迟到报道或过程变更补充批准误读成新产品获批。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为2026-11-17至2026-11-22共六期。本系列于2026-11-17首次执行，无法对2026-11-15至2026-11-16声称已完成日报交叉去重。Obtura CE标志的首次公开（2026-11-10）早于首期监测窗口，此前各期也未收录，本期按迟到转载处理为背景，不计入新事件。本期已排除此前已收录的InspireMD绿鞋交割与诱导性授予、波士顿科学票据定价及8-K、InspireMD首批商业TCAR、Spryte INSYTE首次结果、Remedy B轮、Perfuze / Radical的延迟公告、美敦力—Contego宣布等。</li>
+<li>术语已核对：未把CE标志写成FDA批准或美国上市；未把NeuroNews今日转载写成今日首次公开；未把P240009/S010的过程变更写成新的Panel Track或新适应证批准；未把已宣布/已定价但未交割的并购或票据写成已完成；未把Gore Guidra写成神经介入产品。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。未使用IHT产品页上未能正常渲染的“0%”占位数字。</li>
+<li>检索限制：全量510(k)文件pmn96cur仍停在决定日2026-11-15；未完成在线510(k)/PMA/召回/突破性器械数据库的日期区间检索；openFDA 510(k)/PMA滞后；部分公司新闻页（Terumo Neuro、MicroVention、Balt、Spryte、Perfuze、Avicenna、XCath、Robocath、Stereotaxis IR）及MassDevice / Fierce的完整目录未能核验。IHT公司新闻页无法稳定打开，公司新闻稿原件时分未独立取得。未声称已完成全部公司IR穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>NeuroNews今天报道IHT Medical的Obtura获得CE标志，为什么这篇日报不把它算作“今日新事件”？如果有人据此认为“该产品今天刚在美国获FDA批准并可以进导管室”，错在哪两处？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-22）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-22</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-22</guid>
+      <pubDate>Sun, 22 Nov 2026 21:01:00 +0800</pubDate>
+      <description>过去 24 小时未核实到符合筛选标准的重大新增产业事件。本期窗口从周六上午到周日上午（美国东部时间），没有找到可核验的、落在窗口内的新的 FDA 决定、已完成融资或并购交割、关键临床试验首次结果，或重大新产品/上市节点。对你更有关系的不是用上周旧闻把版面填满，而是分清两件事：第一，周末信息少，本身不等于行业停摆；第二，上周已经公布、但仍未落地的几件事——美敦力拟收购 Contego、波士顿科学为收购 Penumbra 已定价、预计 2026-12-01 交割的优先票据，以及 InspireMD 刚起步的美国 TCAR 商业化——今天都没有出现交割 8-K 或新的监管进展。建议先读下面的监测说明和限制，不必在今天回头重读旧条目。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-22<br>
+执行时间：2026-11-22 08:01（America/New_York，EST，UTC-5）<br>
+监测区间：2026-11-21 08:03 至 2026-11-22 08:01（America/New_York，EST，UTC-5）<br>
+对照：2026-11-22 21:01（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览</h2>
+<p>过去 24 小时未核实到符合筛选标准的重大新增产业事件。本期窗口从周六上午到周日上午（美国东部时间），没有找到可核验的、落在窗口内的新的 FDA 决定、已完成融资或并购交割、关键临床试验首次结果，或重大新产品/上市节点。对你更有关系的不是用上周旧闻把版面填满，而是分清两件事：第一，周末信息少，本身不等于行业停摆；第二，上周已经公布、但仍未落地的几件事——美敦力拟收购 Contego、波士顿科学为收购 Penumbra 已定价、预计 2026-12-01 交割的优先票据，以及 InspireMD 刚起步的美国 TCAR 商业化——今天都没有出现交割 8-K 或新的监管进展。建议先读下面的监测说明和限制，不必在今天回头重读旧条目。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期未把任何条目列为 1-5 条正式动态。窗口内见到、但不构成主条目的信息包括：InspireMD 新闻稿列表的最新一条仍是 2026-11-20 16:05 ET 的入职诱导性限制性股票授予（Nasdaq Rule 5635(c)(4)，向 1 名新非执行员工授予合计 18,000 股，授予日 2026-11-19），该稿落在上期窗口，且不属于重大融资、监管或临床事件；JSNET 2026（东京，11-19 至 11-21）已进入或结束最后一天，本期未核实到可独立引用的、窗口内首次公开的重大产业或关键试验结果。</p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：已重新下载并解析官方可下载 510(k)（pmn96cur.zip，内部时间戳 2026-11-16 00:27）、现行清单/De Novo 摘录（pmnlstmn.zip，00:27）和 PMA（pma.zip，00:40）。HTTP Last-Modified 均为 2026-11-16 10:56 GMT。三个文件内最大决定日仍为 2026-11-15，没有决定日落在 2026-11-16 及之后的记录。openFDA 的 510(k)/PMA 接口 last_updated 仍为 2026-11-09，对决定日 2026-11-16 至 2026-11-22 不能作为有效的“无决定”证据。本期未完成 FDA 在线 510(k)/PMA/De Novo 数据库的日期区间检索。因此，不能声称 2026-11-16 至本期窗口结束期间没有新的相关决定；只能说：在已成功检索、且覆盖到 2026-11-15 的官方文件中，没有更新的决定日记录。第三方汇总页 MedDevice Startups 的 2026 年 11 月列表可见条目亦未显示 11-16 及之后的决定，但该页只列出 58 条 510(k)、0 条原 PMA，显著少于官方文件中 11 月上半月的决定数，不能用来填补官方文件的时间缺口。</li>
+<li>突破性器械认定：已做新闻与公司公告检索，窗口内未核实到监测范围内新的 Breakthrough Device Designation。突破性认定不等于上市许可。不能排除未公开或未检索到的认定。</li>
+<li>卒中影像 AI：已打开 Viz.ai 新闻页（可见最近公司稿仍为 2026-11-16 与 Wolters Kluwer 的 UpToDate 合作，已在 11-17 日报收录）、RapidAI 与 Aidoc 新闻页（未见标注为 2026-11-21 或 11-22 的重大监管或融资公告；部分页面日期不完整，不能把“未抓到日期”写成已穷尽全部子页面）、Brainomix 内容中心（可见 2026-11-17 的病例故事，不属于筛选标准中的重大产业事件）。Avicenna.AI 新闻列表页本期返回 404，只打开了首页，首页未见 11-21 或 11-22 日期。窗口内未核实到新的影像 AI 监管决定、融资或关键临床结果首次披露。</li>
+<li>机械取栓/导管/FD：已打开 Medtronic 新闻稿列表（最近相关条目仍为 2026-11-16 拟收购 Contego，以及 11-17 的 Hugo 普通外科 510(k)，后者不属于本刊神经介入范围）、Boston Scientific 新闻室（最近相关条目仍为 2026-11-19 优先票据定价）、Stryker 新闻页、Route 92 Medical 新闻页、Imperative Care 新闻页（最近可见条目为 2026-11-10 董事会任命）、Penumbra 新闻页（已打开，但页面未见清晰的 2026 年 11 月日期，不能声称已穷尽其全部稿件）、Contego 新闻页。InspireMD 投资者新闻列表（<a href="https://investors.inspiremd.com/news-events/news-releases%EF%BC%89%E6%9C%80%E6%96%B0%E4%B8%80%E6%9D%A1%E4%B8%BA%E4%B8%8A%E8%BF%B0">https://investors.inspiremd.com/news-events/news-releases）最新一条为上述</a> 11-20 诱导性授予，无 11-21 或 11-22 稿件。Terumo Neuro、MicroVention、Balt、Perfuze、Spryte Medical 的新闻页本期未能稳定打开。窗口内未核实到取栓支架、抽吸导管、血流导向装置或颈动脉支架的新的已完成监管决定、首发临床结果或重大上市事件。</li>
+<li>神经介入机器人：已打开 Remedy Robotics 首页、Robocath 新闻页、XCath 首页（未见 11-21 或 11-22 日期或新公告），以及 Stereotaxis 的 SEC 最近申报（最近仍为上期已记录的 2026-11-19 Form D 和 11-18/11-19 Form 4，均早于本期窗口）。Stereotaxis 投资者新闻页本期 403，未能作为网页目录核验。窗口内未核实到 XCath、Robocath、Remedy Robotics 或 Stereotaxis 的新的重大监管、融资或临床结果公告。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 按 LastUpdatePostDate、StudyFirstPostDate 对 2026-11-21 至 2026-11-22 的查询均为 totalCount=0；对 ResultsFirstPostDate 同期查询亦为 0。同一接口对 2026-11-16、2026-11-20 的 LastUpdatePostDate 查询分别返回 1012 和 1052 条，说明接口可用，周末两日“无发布日记录”相对可信。但仍不能把它延伸成“监测范围内没有任何试验状态变化”，因为登记更新也可能延迟显示，且日期字段为日精度。窗口内未核实到关键性试验、重要 RCT 或首次人体结果的新的一级披露。</li>
+<li>融资并购：已用 SEC submissions API 核验 InspireMD、Penumbra、Boston Scientific、Medtronic、Stereotaxis、Stryker、Johnson &amp; Johnson 的最近申报。窗口内上述公司无新的 Form 8-K、6-K、招股说明书或并购交割文件。EFTS 对 2026-11-21 至 2026-11-22 的检索返回 0 条（周末 EDGAR 通常不接受新申报，此结果与之相符）。波士顿科学优先票据仍为已定价、尚未交割，公司此前披露预计 2026-12-01 交割；Penumbra 收购尚未交割；美敦力—Contego 仍为已宣布、待交割。均不是本期新事件。未核实到其他监测公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 last_updated 仍为 2026-11-19；对 event_date_posted / event_date_initiated 在 2026-11-10 至 2026-11-22 的查询返回无匹配。官方召回可下载文件 res.zip 本期 HTTP 404。未完成 FDA 在线召回数据库的日期区间检索。因此不能声称“窗口内确认无新召回”。</li>
+<li>行业媒体：已查阅 NeuroNews latest-news / 首页（最新卡片为 2026-11-20T18:02:28+00:00，即 2026-11-20 13:02 EST 的 Anaconda Biomed 任命 CTO 报道，已在上期作背景，且不属于筛选标准中的重大事件；列表中无 11-21 或 11-22 文章）、Endovascular Today 新闻列表（可见最近相关条目仍为 11-19 及更早，无 11-21 或 11-22 神经介入要闻）、Vascular News latest-news（最新为 2026-11-19T14:24:51+00:00 的 InspireMD 首批商业 TCAR 转载）。PR Newswire 健康频道可见的 11-21 稿件为消费电子智能戒指等，与监测范围无关。GlobeNewswire 检索见到 11-21 的生物制药并股、消费级动作捕捉等，亦与监测范围无关。MedTech Dive 新闻页、MassDevice、Fierce Medtech、BusinessWire 门户本期未能形成完整可检索目录（403 或页面过薄），不把未完整打开写成“已确认无稿”。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】今天是典型的周末空窗，没有需要重估仓位或临床路径的新事实。真正还挂在日程上的，仍是几笔未完成交易：美敦力收购 Contego、波士顿科学预计 2026-12-01 交割的优先票据及其尚未完成的 Penumbra 收购，以及 InspireMD 美国 TCAR 的实际铺开与现金消耗。另一个执行层面的观察是：FDA 官方可下载文件仍停在决定日 2026-11-15；若下周一文件更新，应优先核对 11-16 之后是否补出此前窗口可能漏掉的神经介入相关决定，而不是把今天的“未核实到”误读成那几天已经确认空白。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17、2026-11-18、2026-11-19、2026-11-20、2026-11-21 五期。本系列于 2026-11-17 首次执行，无法对 2026-11-15 至 2026-11-16 声称已完成日报交叉去重。本期已排除此前已收录的 InspireMD 绿鞋交割、波士顿科学票据定价及 8-K、InspireMD 首批商业 TCAR、Spryte INSYTE 首次结果、Remedy B 轮、Perfuze / Radical 的延迟公告、美敦力—Contego 宣布等。</li>
+<li>术语已核对：未把周末空窗写成“已证明无任何 FDA 决定”；未把上期窗口内的诱导性授予写成新融资；未把已宣布/已定价但未交割的并购或票据写成已完成；Breakthrough / 510(k) / PMA 等监管路径本期无新的已核实决定。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造监管编号、样本量或融资额，也未给仅有日期的来源补造时分。</li>
+<li>检索限制：FDA 官方可下载文件仍截止决定日 2026-11-15；未完成在线 510(k)/PMA/召回日期区间检索；openFDA 510(k)/PMA 滞后；部分公司新闻页（Terumo Neuro、MicroVention、Balt、Spryte、Perfuze、Avicenna 新闻列表、Stereotaxis IR、部分 Penumbra 日期渲染）及 MassDevice / Fierce / BusinessWire / MedTech Dive 完整目录未能核验。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>如果有人根据今天的空日报断言“FDA 在 11 月 16 日之后肯定没有批准任何神经介入相关产品”，这句话错在哪里？正确的表述应该受哪些检索限制约束？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-21）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-21</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-21</guid>
+      <pubDate>Sat, 21 Nov 2026 21:03:00 +0800</pubDate>
+      <description>过去 24 小时里，真正落下交割、并且可以用一级文件核对的，主要是一件融资增量，而不是新的 FDA 决定或临床试验首发。InspireMD 公开发行的超额配售（绿鞋）部分已于 2026-11-20 交割，扣除承销折扣、尚未扣除发行费用后，大约再拿到 530 万美元；这不是新启动的一轮融资，而是 11-13 定价、11-16 已完成基础发行交割之后，承销商全额行使 30 天超额配售权的增量交割。对你更有关系的地方在于：公司刚在上周宣布美国首批 CGuard Prime 经颈动脉血运重建（TCAR）商业手术，这笔现金增加的是商业化与运营弹药，但不能把它读成“又融了 3,750 万美元”或“上市路径又前进了一步”。监管、产品和适应证都没有在今天发生变化。建议先读下面的关键概念和第 1 条，其余领域今天偏静，只需扫一遍监测说明和限制。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-21<br>
+执行时间：2026-11-21 08:03（America/New_York，EST，UTC-5）<br>
+监测区间：2026-11-20 07:57 至 2026-11-21 08:03（America/New_York，EST，UTC-5）<br>
+对照：2026-11-21 21:03（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览</h2>
+<p>过去 24 小时里，真正落下交割、并且可以用一级文件核对的，主要是一件融资增量，而不是新的 FDA 决定或临床试验首发。InspireMD 公开发行的超额配售（绿鞋）部分已于 2026-11-20 交割，扣除承销折扣、尚未扣除发行费用后，大约再拿到 530 万美元；这不是新启动的一轮融资，而是 11-13 定价、11-16 已完成基础发行交割之后，承销商全额行使 30 天超额配售权的增量交割。对你更有关系的地方在于：公司刚在上周宣布美国首批 CGuard Prime 经颈动脉血运重建（TCAR）商业手术，这笔现金增加的是商业化与运营弹药，但不能把它读成“又融了 3,750 万美元”或“上市路径又前进了一步”。监管、产品和适应证都没有在今天发生变化。建议先读下面的关键概念和第 1 条，其余领域今天偏静，只需扫一遍监测说明和限制。</p>
+<h2>先理解一个概念：超额配售权（绿鞋）不是新的一轮融资</h2>
+<p>在已定价的承销公开发行里，承销商通常会拿到一项时限约 30 天、规模约为基础发行 15% 的额外购买权，用来覆盖超额需求或稳定价格，行业里常称“绿鞋”（greenshoe / overallotment option）。需要分开的是三件事：第一，11-13 的定价只确定条款，不等于钱已经到账；第二，11-16 交割的是基础发行，公司此前已披露扣除承销折扣、尚未扣除发行费用后约 3,490 万美元；第三，承销商在 11-18 通知全额行使该项权利，但增量股份和随附权证的交割发生在 11-20，这才是本期窗口内的新事实。交割完成不等于出现了新的适应证、新的 FDA 决定，也不等于商业放量已经被这笔钱“买到”。</p>
+<h2>重要动态</h2>
+<ol>
+<li>InspireMD：公开发行超额配售部分完成交割，增量净额约 530 万美元（扣除承销折扣、未扣除发行费用）</li>
+</ol>
+<p>事件时间：超额配售部分交割日为 2026-11-20，交割钟点未披露。承销商通知全额行使选择权的日期为 2026-11-18（亦未披露具体时分）。公司就本次交割提交的 Form 8-K 被 SEC 接受的时间为 2026-11-20 16:06:17（EDGAR 接受时间，按惯例为美国东部时间；当日为 EST，UTC-5）。基础发行的定价日为 2026-11-13，基础发行交割日为 2026-11-16，均不属于本期新事件。本期未检索到公司就绿鞋交割同步发布的新闻稿，首次公开依据为上述 8-K。</p>
+<p>事件类型：融资（已定价公开发行的超额配售部分完成交割，不是新的独立融资轮）</p>
+<p>公司及产品：InspireMD, Inc.（Nasdaq: NSPR）。核心产品为带 MicroNet 网的 CGuard / CGuard Prime 颈动脉支架系统，用于降低颈动脉血运重建过程中的栓塞性卒中风险。CGuard Prime 经股动脉路径的原 PMA，以及用于 TCAR 的 Panel Track PMA 补充 P240029/S005（FDA 决定日 2026-11-09，公司首次公开 2026-11-12 16:01 ET），均已在此前日报中核对；公司于 2026-11-18 16:30 ET 宣布美国首批商业 TCAR 手术。上述监管和商业节点都不是本期新事件，只构成本期融资交割的背景。</p>
+<p>核心事件：8-K 载明，公司此前已披露 2026-11-16 完成基础发行交割，内容包括 7,342,308 股普通股、可购买最多 50,350,000 股普通股的预付权证，以及随附的、可购买最多 43,269,231 股普通股的 Series L 普通权证；扣除承销折扣、尚未扣除发行费用后，基础发行约 3,490 万美元。根据 2026-11-13 承销协议，承销商代表（Lake Street Capital Markets, LLC）获得 30 天选择权，可按相同条款增购最多 8,635,846 股普通股，和/或可购买最多 6,490,384 股普通股的普通权证。2026-11-18，该代表通知公司已选择全额行使该选择权；选择权股份和选择权普通权证的发行于 2026-11-20 交割，扣除承销折扣、尚未扣除发行费用后，额外约 530 万美元。证据置信度高：交割事实、约数金额和接受时间来自公司 8-K 及 EDGAR 索引页。需要标明的不确定性包括：交割当日的具体钟点未披露；约 530 万美元尚未扣除发行费用，不能写成最终全部发行费用后的净额；公司未在该 8-K 中重述本次绿鞋的每股发行价。每股合并公开发行价 0.65 美元（普通股加随附普通权证；预付权证加随附普通权证为 0.6499 美元）以及 6.0% 承销折扣，来自 2026-11-13 的公司定价公告和同日 8-K，不是 11-20 文件新给出的数字。另有一处文本差异：2026-11-13 公司定价公告写明选择权为最多 8,653,846 股普通股和/或相应预付权证，和/或可购买 6,490,384 股的额外普通权证（约为基础发行股份与预付权证总数的 15%）；2026-11-20 的 8-K 将选择权股份写作 8,635,846 股。两份一级文件相差 18,000 股，本期无法从已打开文件中判定哪一处为笔误，故并列注明，不以自行换算后的股数或毛额代替公司披露的“约 530 万美元”。</p>
+<p>临床意义：本期事件本身不是临床结果，也不改变 CGuard Prime 已获批的适应证或使用方式。它只是为已经起步的美国 TCAR 商业化和既有研发、销售活动提供增量现金。不能把融资交割解读为新的疗效证据，也不能推断医院将因此加快采购。</p>
+<p>商业及VC/PE投资意义：【分析判断】对一家正在把 CGuard Prime 推进到美国 TCAR 商业阶段的小型上市公司，几百万美元量级的增量现金有实际意义，尤其是在 11-18 刚宣布首批美国商业 TCAR 之后，可能用于销售、市场、营运资金和研发。但这笔钱是同一公开发行的绿鞋交割，不是新投资人主导的新一轮定价，也不披露估值。11-13 公告写明净募集资金拟用于研发、销售和市场、营运资金及其他一般公司用途，没有把用途限定为 TCAR 一项。结构上仍是高稀释交易：基础发行已伴随大量预付权证和 Series L 权证，绿鞋再附加最多 6,490,384 股对应的普通权证，后续行权可能继续摊薄。颈动脉支架和 TCAR 赛道上，公司还面对 Silk Road / 波士顿科学体系，以及美敦力已宣布、但尚未交割的 Contego 收购所强化的竞争。没有可靠、可引用的新市场规模数字，这里不做数量推演。更值得看的后续指标是：美国 TCAR 的实际医院铺开和操作量、现金消耗、权证行权情况，以及是否还需要再融资。</p>
+<p>主要风险：发行费用仍未从约 530 万美元中扣除，实际入账会更低；权证存量较大，存在继续稀释风险；融资成功不等于商业化执行已经兑现；CGuard Prime 的 TCAR 商业放量、医院培训与采购节奏、报销和竞争格局都仍待观察；未披露的现金余额和跑道不能从这笔增量单独推断。把绿鞋交割写成“新一轮 3,750 万美元融资刚刚完成”，是对本期信息的误读。</p>
+<p>原始来源：
+- InspireMD Form 8-K（事项 8.01；报告期 / 最早事项日 2026-11-20；SEC 接受时间 2026-11-20 16:06:17）：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226053487/form8-k.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226053487/form8-k.htm</a>
+- 上述 8-K 的 EDGAR 索引页（接受时间）：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226053487/0001493152-26-053487-index.html">https://www.sec.gov/Archives/edgar/data/1433607/000149315226053487/0001493152-26-053487-index.html</a>
+- 公司定价公告（2026-11-13，具体时分未在已打开页面披露）：<a href="https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-pricing-375-million-public-offering">https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-pricing-375-million-public-offering</a>
+- 定价及承销协议 8-K（最早事项日 2026-11-13）：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226051997/form8-k.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226051997/form8-k.htm</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：已成功下载并解析 FDA 官方可下载 510(k)（<code>pmn96cur.zip</code>）、De Novo/现行清单（<code>pmnlstmn.zip</code>）和 PMA（<code>pma.zip</code>）文件。三个压缩包内部时间戳仍为 2026-11-16 00:27 或 00:40（文件未标注时区），文件内最大决定日仍为 2026-11-15，与上期相同，没有决定日落在 2026-11-16 及之后的记录。openFDA 的 510(k)/PMA 接口 <code>last_updated</code> 仍为 2026-11-09，对决定日 2026-11-16 至 2026-11-21 的查询返回无匹配。本期未完成 FDA 在线 510(k)/PMA/De Novo 数据库的日期区间检索。因此，不能声称 2026-11-16 至本期窗口结束期间没有新的相关决定；只能说：在已成功检索、且覆盖到 2026-11-15 的官方文件中，没有更新的决定日记录，也没有在滞后的 openFDA 接口中看到 11-16 及以后的匹配项。</li>
+<li>突破性器械认定：已做新闻与公司公告检索，窗口内未核实到监测范围内新的 Breakthrough Device Designation。不能排除未公开或未检索到的认定。</li>
+<li>卒中影像 AI：Viz.ai 新闻页可见的最近公司稿仍为 2026-11-16 与 Wolters Kluwer 的 UpToDate 合作（已在 11-17 日报收录）；RapidAI 新闻页可见条目未标注为 2026-11-20 或 2026-11-21 的重大监管或融资公告，部分页面日期不完整，不能把“未抓到日期”写成已穷尽全部子页面。另见《American Journal of Neuroradiology》于 2026-11-19 提前线上发表的单中心回顾性研究 DUEL（<a href="https://www.ajnr.org/content/early/2026/11/19/ajnr.A9418%EF%BC%89%EF%BC%8C%E6%AF%94%E8%BE%83">https://www.ajnr.org/content/early/2026/11/19/ajnr.A9418），比较</a> RapidAI LVO 与 Viz.ai LVO 在 1,523 例合格连续卒中警报中的检出表现；首次公开日在上期窗口，不作为本期新事件。该研究是回顾性真实世界比较而非前瞻性关键性试验，放射报告撰写时并未对 AI 输出设盲，其结果应作为有方法学限制的观察，不能直接外推成全国性能排名。</li>
+<li>机械取栓 / 导管 / 血流导向装置：窗口内未核实到 Stryker Neurovascular、Penumbra、美敦力神经血管、Terumo Neuro / MicroVention、Balt、Route 92 Medical、Imperative Care、Perfuze、Radical、Spryte 的新的重大监管、融资或上市公告（以新闻检索、NeuroNews / Endovascular Today / Vascular News 列表、部分公司新闻室/IR 页面及 SEC 检索为主）。Penumbra 投资者新闻页和美敦力新闻室可见内容中，未见 11-20 或 11-21 的神经介入新稿；美敦力拟收购 Contego 仍为已宣布、待交割，新闻室最新相关稿仍为 2026-11-16 的意向公告，本期未发现交割 8-K。InspireMD 除上述绿鞋交割外，未见新的 FDA 或产品上市公告。Endovascular Today 新闻列表在窗口日前可见的最新相关稿仍为 11-17 的 Perfuze / Radical 公告（已作上期背景）以及 11-19 的 Rhevera Detour 外周动脉里程碑（不属于本刊范围）。</li>
+<li>神经介入机器人：窗口内未核实到 XCath、Robocath、Remedy Robotics 的新的重大监管或融资公告。NeuroNews 首页 2026-11-20 刊出 Anaconda Biomed 任命 Omar Azanki 为首席技术官的报道；BusinessWire 稿件编号以 20261119 开头，本期未能独立打开该稿并核验精确发布时间，故不把 NeuroNews 的日期当成已核实的首次公开时分。该任命本身也不属于筛选标准中的重大融资、监管或临床事件，仅作背景。另在 SEC 检索中见到 Stereotaxis, Inc. 的 Form D：接受时间 2026-11-18 17:34:41，填报日 2026-11-19，非修订件，Rule 506(b)，首次销售日 2026-11-09，总发行额 2,400 万美元、已售 1,200 万美元、剩余 1,200 万美元，证券类型勾选为债务及待取得证券，投资者 10 人且均为合格投资者。首次销售日和接受时间均早于本期窗口，不作为本期新事件；Stereotaxis 的主业仍是电生理等磁导航机器人，不能把这份 Form D 自动理解成神经介入专用融资。Remedy 6,200 万美元 B 轮已在 11-17 日报收录，不再重复。</li>
+<li>关键临床试验：窗口内未核实到监测范围内关键性试验、重要 RCT 或首次人体结果的新的一级披露。NeuroNews 的 SVIN 2026 live blog 页面几乎没有可用正文；在已查阅的 NeuroNews / Endovascular Today 列表中，未见 11-20 会议日白天新增的、可核验的首次结果专稿。INSYTE 围术期结果已在上期收录。NEJM 发表的 LATE-MT（前循环大血管闭塞发病或最后看似正常后 24–72 小时取栓随机试验，NCT05326932）文内注明 2026-10-23 已在 NEJM.org 发表，远早于本期窗口。ClinicalTrials.gov API 按 LastUpdatePostDate 2026-11-20 至 2026-11-21 的筛选未返回可用的发布日字段（返回记录中该字段为空，并混入 11-15 至 11-19 的提交日条目），因此不能声称已完成对这两日全部相关试验状态变化的核验；在已查看的返回条目中，未见可确认为本期窗口内、且构成关键结果首次披露的监测范围内试验。</li>
+<li>融资并购：窗口内已核实的新交割仅有上述 InspireMD 绿鞋增量。波士顿科学就 11-19 已定价、尚未交割的美元及欧元优先票据，于 2026-11-20 16:06:04（EDGAR 接受时间，EST）提交 Form 8-K（事项 1.01、2.03、8.01、9.01），确认承销协议、拟将净募集资金用于收购 Penumbra 的现金对价及相关费用（如有剩余则用于一般公司用途），发行预计 2026-12-01 交割；发行不以 Penumbra 收购完成为条件，但若收购未能在约定时限内完成或公司通知不再推进，则除浮动利率票据外的各系列须按本金 101% 另加应计利息进行特殊强制赎回。该 8-K 是对上期已报道定价事件的正式备案，不是票据交割，也不是收购交割，不作为本期新的主条目。来源：<a href="https://www.sec.gov/Archives/edgar/data/885725/000088572526000076/bsx-20261119.htm">https://www.sec.gov/Archives/edgar/data/885725/000088572526000076/bsx-20261119.htm</a> 。未核实到其他监测公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 为 2026-11-19；对 <code>event_date_posted</code> / <code>event_date_initiated</code> 在 2026-11-10 至 2026-11-21 的查询返回无匹配。本期未完成 FDA 在线召回数据库的日期区间检索。因此不能声称“窗口内确认无新召回”。</li>
+<li>行业媒体：已查阅 NeuroNews latest-news / 2026 Update / 首页、Endovascular Today 新闻列表、Vascular News latest-news，以及 MedTech Dive 首页/新闻入口（可见条目为强生 Ottava 在美国医院的首个商业协议等，不属于本刊神经介入范围）。MassDevice、Fierce Medtech 本期未形成完整可检索目录，不把未完整打开写成“已确认无稿”。JSNET 2026（东京，11-19 至 11-21）仍在进行，本期未核实到可独立引用的、窗口内首次公开的重大产业或关键试验结果。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】今天的信息增量很小，而且性质要看准：InspireMD 多拿到的大约 530 万美元，是绿鞋交割，不是新一轮定价，也不是 CGuard Prime 又获得了新的监管通行证。它给刚刚开始的美国 TCAR 商业化增加了一点现金弹性，但权证稀释、发行费用和商业执行风险都还在。波士顿科学为收购 Penumbra 所发票据仍停在“已定价、待 12 月 1 日交割”，美敦力—Contego 也仍是已宣布、待交割。接下来更值得跟踪的，不是把这些备案再报道一遍，而是：InspireMD 的美国 TCAR 铺开和现金消耗、波士顿科学票据是否如期在 12 月 1 日交割、两笔大型并购是否出现交割 8-K，以及 FDA 官方文件何时补上 11-16 之后的决定日。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17、2026-11-18、2026-11-19、2026-11-20 四期。本系列于 2026-11-17 首次执行，无法对 2026-11-14 至 2026-11-16 声称已完成日报交叉去重。本期已排除上期及更早已收录的 Spryte INSYTE 首次结果、波士顿科学票据定价、InspireMD 首批商业 TCAR 及基础发行交割、Remedy B 轮、Perfuze / Radical 的延迟公告、美敦力—Contego 宣布等。</li>
+<li>术语已核对：超额配售权行使通知 ≠ 交割；绿鞋交割 ≠ 新的独立融资轮；扣除承销折扣、未扣除发行费用的约数 ≠ 最终净额；8-K 备案日 ≠ 基础发行交割日；票据已定价并提交 8-K ≠ 已交割；发行不以收购完成为条件 ≠ 收购已完成；Breakthrough / 510(k) / PMA 等监管路径本期无新的已核实决定。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。未编造绿鞋交割钟点，未把 8,635,846 与 8,653,846 的差异擅自抹平，未把约 530 万美元与约 3,490 万美元加总后写成公司新披露的合计净额。</li>
+<li>检索限制：FDA 官方可下载文件仍截止决定日 2026-11-15；未完成在线 510(k)/PMA/召回日期区间检索；openFDA 510(k)/PMA 滞后；ClinicalTrials.gov 日期筛选未完全可用；部分公司 IR 和大众媒体页面未能完整抓取。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>如果有人把今天的消息概括成“InspireMD 今天又完成了一轮 3,750 万美元新融资，说明 CGuard Prime 的审批或放量刚刚取得新突破”，这两句话各错在哪里？正确的区分应该是什么？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-20）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-20</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-20</guid>
+      <pubDate>Fri, 20 Nov 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时核实到2条符合筛选标准的窗口内新事件。最重要的是：Spryte Medical 于 2026-11-19 13:32 ET 宣布，评估其 nOCT 血管内光学相干断层成像系统的关键性试验 INSYTE，在 SVIN 2026 上首次公布围术期主要结果——成像性能主要终点达成，公司称无直接归因于 nOCT 的严重不良事件，并报告在完成标准影像后，超过 40% 的患者出现术者决策调整。这与神经介入术中看清支架/密网贴壁、血栓和载瘤动脉壁直接相关，但产品仍为在研，不能写成已经获准上市或已证明改善临床结局。
+
+建议先读下面的“关键概念”，再读第1条的核心事件、临床与商业意义。第2条是波士顿科学为拟收购 Penumbra 而定价的美元与欧元高级债券，属于融资进展，债券和收购均尚未交割。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-20<br>
+执行时间：2026-11-20 07:57（America/New_York，EST，UTC-5）；对应 2026-11-20 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-19 07:58 至 2026-11-20 07:57（America/New_York，EST，UTC-5）；对应 2026-11-19 20:58 至 2026-11-20 20:57（Asia/Shanghai）</p>
+<h2>今日概览</h2>
+<p>过去24小时核实到2条符合筛选标准的窗口内新事件。最重要的是：Spryte Medical 于 2026-11-19 13:32 ET 宣布，评估其 nOCT 血管内光学相干断层成像系统的关键性试验 INSYTE，在 SVIN 2026 上首次公布围术期主要结果——成像性能主要终点达成，公司称无直接归因于 nOCT 的严重不良事件，并报告在完成标准影像后，超过 40% 的患者出现术者决策调整。这与神经介入术中看清支架/密网贴壁、血栓和载瘤动脉壁直接相关，但产品仍为在研，不能写成已经获准上市或已证明改善临床结局。</p>
+<p>建议先读下面的“关键概念”，再读第1条的核心事件、临床与商业意义。第2条是波士顿科学为拟收购 Penumbra 而定价的美元与欧元高级债券，属于融资进展，债券和收购均尚未交割。</p>
+<h2>关键概念：IDE 关键性试验阳性 ≠ 上市许可，决策改变 ≠ 结局获益</h2>
+<p>把三件事分开，就不容易把今天的会议新闻读成“可以采购了”。第一，INSYTE 是经 FDA 批准的 IDE（试验用器械豁免）关键性试验，公司所说的“first FDA-approved pivotal trial”指的是试验方案获得了 IDE 许可，不是 nOCT 系统已经获得 510(k) clearance、De Novo authorization 或 PMA approval。该系统 2024 年获得的 Breakthrough Device Designation 同样不是上市许可。第二，本期公布的是围术期成像性能（清晰成像长度超过预设目标）和安全性陈述，以及预先设定的“影像是否改变术者决策”观察；公司脚注写明，试验并非设计用来评估这些决策调整是否带来更好的临床结局。第三，6 个月随访成像尚未完成，ClinicalTrials.gov 仍将研究完成日期列为 2029-02-28（估计），产品在美国仍不可商业销售。</p>
+<h2>重要动态</h2>
+<h3>1. [Spryte Medical]：在 SVIN 2026 首次公布 INSYTE 关键性试验围术期主要结果</h3>
+<p>事件时间：公司经 GlobeNewswire 公告时间为 2026-11-19 13:32 ET（America/New_York，EST，UTC-5；对应 2026-11-20 02:32 Asia/Shanghai CST）。同期由共同主要研究者 Ricardo Hanel 医生在 SVIN 年会（2026-11-18 至 2026-11-20，拉斯维加斯）口头报告；口头报告的钟点在本期来源中未披露。首次公开日期：2026-11-19（公司公告时分以 GlobeNewswire 为准）。这是试验结果的首次公开，不是窗口内新的上市许可，也不是新的 Breakthrough 认定。NeuroNews 的会议报道发布时间为 2026-11-19T22:20:16+00:00（17:20 EST），晚于公司公告，属二级报道。</p>
+<p>事件类型：临床试验（关键性试验围术期主要终点及预先设定的决策改变观察首次公开）。</p>
+<p>公司及产品：Spryte Medical（总部位于马萨诸塞州 Bedford）。Nipro 于 2026-08-04 的英文新闻稿中将其表述为“a US Affiliate of NIPRO”；本期结果公告未再展开股权结构，不作进一步推断。产品名为 Spryte nOCT Imaging System，是专为神经血管设计的血管内光学相干断层成像平台，经已放置的导管以类似导丝的探头进入颅内血管，提供微米级管壁和植入物成像。适应证方向为颅内动脉瘤血管内治疗及随后随访中的诊断性评估。当前阶段：在研器械，公司写明“not commercially available in the United States”。2024 年获 FDA Breakthrough Device Designation（认定年份来自本期公司公告，具体认定日期在本期未再核验）。监管提交路径（510(k) / De Novo / PMA）在本期公告中未披露；2026-07-22 入组完成稿曾提到将准备初始 FDA 申报，但本期结果公告未声称已经递交，不能写成已申报或已受理。</p>
+<p>核心事件：INSYTE（NCT07214220）是一项前瞻性、单臂、非盲、多中心试验，评估 nOCT 在颅内动脉瘤血管内治疗及随访中的安全性和成像性能。公司宣布：成像在全部受试者中完成，获得长度超过 50 mm 的诊断质量图像，超过预先设定的 24 mm 性能目标，因而达成主要有效性终点；“无严重不良事件被直接归因于 nOCT 成像”。预先设定的分析显示，在完成标准治疗影像后，nOCT 与超过 40% 患者的术者治疗决策改变相关；公司列举的调整类型包括器械尺寸、器械选择、因血栓形成而给予抗血小板药物，以及为纠正植入物贴壁不良而做血管成形。共同主要研究者 Demetrius Lopes（Advocate Health）和 Ricardo Hanel（Baptist Health Jacksonville）的评论与上述口径一致；Hanel 并称将在 6 个月时继续做 nOCT 随访成像。证据置信度：高（一级来源为公司 GlobeNewswire 公告，并可与 ClinicalTrials.gov 登记信息和 NeuroNews 会议报道交叉核对）。不确定性必须单独标明：本期结果公告和 NeuroNews 报道均未给出所分析样本的确切例数，也未给出决策改变的精确百分比（仅写“more than 40%”）；不得把“超过 40%”写成精确值。2026-07-22 入组完成公告曾写明“65 名受试者、5 个月内由 16 名研究者在 8 个中心、3 个国家入组”，但这是入组完成时的公司陈述，不能自动等同于本期分析集例数。ClinicalTrials.gov 截至本期仍将入组列为 67（ESTIMATED），最近一次更新提交日为 2026-07-22、发布日 2026-07-23，尚未发布结果模块。此外，“无直接归因于 nOCT 的严重不良事件”不等于“围术期无任何不良事件”——登记的主要安全性终点是指数手术的全部围术期不良事件，本期公告未公布该完整事件清单或发生率。试验为单臂、非盲，决策改变由研究者作出，存在观察偏倚可能。</p>
+<p>临床意义：已由本期公告支持的是：在这项 IDE 关键性试验的围术期评估中，该系统能够在全部受试者中完成超过预设长度目标的诊断质量成像，且公司未报告直接归因于成像的严重不良事件；同时，在标准 DSA / 三维旋转造影 / 锥形束 CT 之后，nOCT 提供了改变部分术者即时决策的额外信息。对动脉瘤手术的理论价值在于：造影主要显示充盈的管腔，而血管内成像可能补充贴壁不良、血栓形成、器械与管壁界面等造影不易直接显示的信息，从而影响尺寸选择、抗血小板或补救扩张。尚未被本期结果证实的是：这些决策调整能降低缺血/出血并发症、提高动脉瘤闭塞率或改善功能结局；也不能外推到取栓或其他非动脉瘤手术。6 个月纵向成像尚未完成，长期愈合信息仍缺。因此，对术中工作流的含义目前是“关键性试验级别的成像可行性与决策影响信号”，不是已经确立的临床获益。</p>
+<p>商业及VC/PE投资意义：【分析判断】这是神经介入术中血管内成像从入组完成迈向监管申报准备的关键临床节点，但商业化仍取决于后续申报路径、FDA 审查和随访数据，而不是本期会议结果本身。收入模式若未来获准，更可能接近导管室的一次性成像耗材加主机/控制台，与治疗器械销售既可能互补也可能改变术中评估习惯；本期未披露定价、医院采购或报销编码，不能估计收入。竞争格局上，颅内尚无已广泛商业化的同类专用 nOCT 平台可在本期被写成直接已上市对照，但不能据此宣称没有替代评估手段——标准造影和锥形束 CT 仍是主流。Nipro 将其称为美国关联公司，若属实可能影响后续资本和渠道，但股权比例、并表关系和后续融资条款本期未披露，不作估值推断。下一步更有信息量的指标是：正式监管提交是否发生、受理路径、6 个月随访成像，以及是否出现对照或真实世界结局数据。</p>
+<p>主要风险：单臂非盲设计下的决策改变可能被高估；主要安全性终点的完整不良事件数据未在本期公告中展开；6 个月及更长期随访未完成；监管路径未披露，Breakthrough 认定不保证审评结果或时限；产品尚未获准，不能产生美国销售；申报、生产、培训和导管室工作流改造都存在执行风险；未披露财务数据，不作现金或估值推断。</p>
+<p>原始来源：
+- 公司结果公告（GlobeNewswire，2026-11-19 13:32 ET）：<a href="https://www.globenewswire.com/news-release/2026/11/19/3407041/0/en/spryte-medical-announces-positive-results-from-the-insyte-pivotal-trial-at-svin-2026.html">https://www.globenewswire.com/news-release/2026/11/19/3407041/0/en/spryte-medical-announces-positive-results-from-the-insyte-pivotal-trial-at-svin-2026.html</a>
+- ClinicalTrials.gov 登记 NCT07214220（状态 ACTIVE_NOT_RECRUITING；入组仍标为 67 ESTIMATED；主要完成日期 2026-07-17，类型 ACTUAL；研究完成日期 2029-02-28，类型 ESTIMATED）：<a href="https://clinicaltrials.gov/study/NCT07214220">https://clinicaltrials.gov/study/NCT07214220</a>
+- 入组完成公告（GlobeNewswire，2026-07-22；背景，非本期新事件）：<a href="https://www.globenewswire.com/news-release/2026/07/22/3331606/0/en/spryte-medical-completes-insyte-trial-enrollment.html">https://www.globenewswire.com/news-release/2026/07/22/3331606/0/en/spryte-medical-completes-insyte-trial-enrollment.html</a>
+- Nipro 英文稿（2026-08-04；背景，称 Spryte 为 US Affiliate）：<a href="https://www.nipro.co.jp/en/assets/document/newsrelease/260804.pdf">https://www.nipro.co.jp/en/assets/document/newsrelease/260804.pdf</a>
+- NeuroNews 会议报道（发布 2026-11-19T22:20:16+00:00）：<a href="https://neuronewsinternational.com/insyte-trial-shows-physicians-altered-treatment-decisions-in-more-than-40-of-cases-based-on-noct-imaging-findings/">https://neuronewsinternational.com/insyte-trial-shows-physicians-altered-treatment-decisions-in-more-than-40-of-cases-based-on-noct-imaging-findings/</a></p>
+<h3>2. [Boston Scientific]：为拟收购 Penumbra 定价 30 亿美元及 42.5 亿欧元高级债券，发行与收购均尚未交割</h3>
+<p>事件时间：公司经 PR Newswire 发布定价公告的时间为 2026-11-19 20:45 ET（America/New_York，EST，UTC-5；对应 2026-11-20 09:45 Asia/Shanghai CST）。定价条款更早出现在 SEC 免费撰写说明书（FWP）中：欧元部分 FWP（accession 0001104659-26-130191）接受时间为 2026-11-19T21:51:33Z（16:51:33 EST）；美元部分 FWP（accession 0001104659-26-130228）接受时间为 2026-11-19T22:16:15Z（17:16:15 EST）。首次公开已定价条款的时点，以较早的欧元 FWP 接受时间为准（16:51:33 EST）；20:45 ET 的新闻稿是随后的公司汇总公告。同日更早的两份 424B5 仍是“待补全”的初步说明书（金额空白）：0001104659-26-129899 接受于 2026-11-19T11:03:26Z（06:03:26 EST，落入上期监测窗口，上期已作为“金额空白的初步说明书、非完成交易”记录）；0001104659-26-129952 接受于 2026-11-19T13:38:04Z（08:38:04 EST，落入本期窗口），正文仍标明 SUBJECT TO COMPLETION，金额未填。本期新信息是定价，不是交割。</p>
+<p>事件类型：融资（已定价、待交割的高级债券公开发行）；募集资金拟用于尚未完成的 Penumbra 收购。不属于股权融资完成，也不属于并购交割。</p>
+<p>公司及产品：Boston Scientific Corporation（NYSE: BSX）；欧元债券发行人为其间接全资融资子公司 American Medical Systems Europe B.V.，由母公司提供全额无条件担保。拟收购对象为 Penumbra, Inc.，与神经血管取栓及介入业务相关。本期公告本身不是产品或监管事件。</p>
+<p>核心事件：公司宣布已定价：（1）本金合计 3,000,000,000 美元的美元高级债券，包括 2029 年到期 5.375% 10 亿美元、2031 年到期 5.500% 7.5 亿美元、2033 年到期 5.750% 7.5 亿美元、2036 年到期 5.875% 5 亿美元；（2）本金合计 4,250,000,000 欧元的欧元债券，包括 2028 年到期浮动利率 5 亿欧元、2028 年到期 3.875% 5 亿欧元、2030 年到期 4.125% 7.5 亿欧元、2034 年到期 4.500% 7.5 亿欧元、2038 年到期 4.750% 10 亿欧元、2046 年到期 5.125% 7.5 亿欧元。两笔发行预计于 2026-12-01 交割，须满足惯常交割条件；彼此不以对方完成为前提。公司拟将净募集资金，连同短期借款和/或信贷协议提款及自有现金，用于支付收购 Penumbra 的现金对价及相关费用；若有剩余，可用于一般公司用途。发行不以 Penumbra 收购完成为前提；但若收购未在适用的特别强制赎回截止日前完成，或发行人通知受托人将不再推进该收购，则除浮动利率票据外，各系列美元和欧元债券将按本金的 101% 外加应计利息进行特别强制赎回。净募集额、收购现金对价总额及或有对价本期公告未重述，不作换算或加总。证据置信度：高（公司新闻稿与 SEC FWP / 424B5 交叉核对）。不确定性：债券尚未交割；收购仍未完成；特别强制赎回截止日的具体日历日期在本期已读新闻稿正文中未展开。</p>
+<p>临床意义：本条是收购融资安排，不改变当前取栓或动脉瘤治疗的已获准产品状态，也不构成新的临床证据。</p>
+<p>商业及VC/PE投资意义：【分析判断】这是已宣布、待交割的 Penumbra 收购在融资执行上的实质进展：定价条款已公开，说明债务端融资在按计划推进，但必须与“收购已经完成”严格分开。债券预计 12 月 1 日交割，收购完成时点在本期公告中未重新给出；结合上期已记录的公开表述，交割此前仍被预期为 2027 年初量级，且监管审查等惯常条件仍在。特别强制赎回条款表明，融资与并购结果是挂钩的：收购若失败或被放弃，多数系列需溢价赎回，融资成本不会自动消失。未披露的净额、费用、外汇和对冲安排，不足以把 30 亿美元与 42.5 亿欧元简单相加成“已落实的收购资金”。对行业的含义是：大型平台公司仍在为整合神经血管资产准备资金，但投资观察应跟踪 12 月 1 日债券是否交割，以及收购本身的监管和交割公告，而不是把定价日写成并购落地日。</p>
+<p>主要风险：债券或收购任一未能按预期完成；特别强制赎回可能带来额外成本；利率、评级和外汇波动；收购整合、商誉和执行风险；公司新闻稿还列有 2026-08-26 首次报告的网络安全事件等一般经营风险。未披露净募集和收购对价细节，不作确定财务推断。</p>
+<p>原始来源：
+- 公司定价新闻稿（PR Newswire，2026-11-19 20:45 ET）：<a href="https://www.prnewswire.com/news-releases/boston-scientific-announces-pricing-of-3-0-billion-and-4-25-billion-offerings-of-senior-notes-302946308.html">https://www.prnewswire.com/news-releases/boston-scientific-announces-pricing-of-3-0-billion-and-4-25-billion-offerings-of-senior-notes-302946308.html</a>
+- 公司新闻室同稿：<a href="https://news.bostonscientific.com/2026-11-19-Boston-Scientific-announces-pricing-of-3-0-billion-and-EUR4-25-billion-offerings-of-senior-notes">https://news.bostonscientific.com/2026-11-19-Boston-Scientific-announces-pricing-of-3-0-billion-and-EUR4-25-billion-offerings-of-senior-notes</a>
+- 欧元 FWP（SEC 接受 2026-11-19T21:51:33Z / 16:51:33 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926130191/tm2630016d6_fwp.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926130191/tm2630016d6_fwp.htm</a>
+- 美元 FWP（SEC 接受 2026-11-19T22:16:15Z / 17:16:15 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926130228/tm2630016d7_fwp.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926130228/tm2630016d7_fwp.htm</a>
+- 本期窗口内仍为初步、金额空白的 424B5（接受 2026-11-19T13:38:04Z / 08:38:04 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926129952/tm2630016-1_424b5.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926129952/tm2630016-1_424b5.htm</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：已下载并核验官方可下载数据库。<code>pmn96cur.zip</code> / <code>pma.zip</code> / <code>pmnlstmn.zip</code> 的压缩包内时间戳仍为 2026-11-16 00:27–00:40，HTTP Last-Modified 为 2026-11-16 10:56 GMT，510(k)、PMA 与该 De Novo/清单提取的最大决定日均为 2026-11-15，与上期相同，因此不能覆盖 2026-11-16 至 2026-11-20 的决定。openFDA 的 510(k) 接口 <code>last_updated</code> 仍为 2026-11-09，对决定日 2026-11-10 至 2026-11-20 的查询返回无匹配（HTTP 404），不能用来断言该区间无批件。本期未完成 FDA 在线数据库的决定日区间检索（上期该路径受 Akamai 验证码限制）。在已成功检索的来源中，未发现决定日落入本期监测窗口、且属于神经介入 / 卒中影像 AI / 血管内机器人范围的新的 510(k)、De Novo 或 PMA / PMA 补充批准。文件中可见、但属于窗口前的相关记录包括：MicroVention WEB 的 PMA 补充 P170032/S020 与 S023（决定日 2026-11-13），已出现在 2026-11-19 的 FDA 研究笔记中，不作为本期新事件。</li>
+<li>突破性器械认定：已做新闻与公司公告检索，窗口内未核实到监测范围内新的 Breakthrough Device Designation。Spryte nOCT 的认定为 2024 年既有事项。不能排除未公开或未检索到的认定。</li>
+<li>卒中影像 AI：窗口内见 MemorialCare 神经系统于 2026-11-19 14:46 ET 经 PR Newswire 宣布，其院内合格 CTA/MRA 已嵌入 RapidAI 的 Rapid Aneurysm，并称在洛杉矶和橙县医疗系统中属首次使用、且检测到首例未破裂动脉瘤。这是已有产品在单一卫生系统的采用与病例宣传，不是新的 FDA 决定、全国上市或重大融资/并购，不作为本期主要条目。Viz.ai、RapidAI、Aidoc、Brainomix 的新闻/博客页面已打开，页面可见内容中未发现标注为 2026-11-19 或 2026-11-20 的公司重大监管或融资公告；部分页面为前端渲染，不能把“页面未抓到日期”写成已穷尽全部子页面。</li>
+<li>机械取栓 / 导管 / 血流导向装置：窗口内未核实到 Stryker Neurovascular、Penumbra、Terumo Neuro / MicroVention、Balt、Route 92 Medical、Imperative Care、Perfuze、Radical、InspireMD 的新的重大监管、融资或上市公告（以新闻检索、部分公司新闻室/IR 页面及行业媒体为主，InspireMD IR 列表页本期返回 403，改以检索和既有公告交叉核对）。Endovascular Today 新闻列表中 11 月 19 日可见 Rhevera Detour 外周动脉里程碑，属于外周血管，不纳入本刊范围。美敦力拟收购 Contego 仍为已宣布、待交割：Medtronic plc 的 SEC 提交记录在 2026-11 月可见的最近条目为 11-10 的 SCHEDULE 13G 等，本期未发现交割 8-K；公司新闻室页面可见内容中亦无 11 月 19–20 日交割稿。</li>
+<li>神经介入机器人：窗口内未核实到 XCath、Robocath、Stereotaxis 或 Remedy Robotics 的新的重大监管或融资公告。Remedy 的 6,200 万美元 B 轮已在 11-17 日报收录；NeuroNews 11-19 01:00 UTC 的报道为同一事件的后续转载。</li>
+<li>关键临床试验：窗口内主要新披露为上述 INSYTE。ClinicalTrials.gov API 检索了最近更新日期在 2026-11-18 至 2026-11-20 的相关记录：Vesalio NeVa 研究 NCT04514562、登记研究 NCT03926988 的最近更新提交日为 2026-11-17、发布日 2026-11-18（属上期窗口或更早可见），状态为 COMPLETED，完成日期分别在 2024/2025 年，本期仍无结果模块，不作为新的结果披露。BrainQ 的 EMAGINE 2.0（NCT06386874，电磁场亚急性卒中治疗）最近发布日 2026-11-19，状态 TERMINATED，不属于本刊器械/AI/血管内机器人范围，仅作排除说明。该 API 查询不是对全部神经介入试验的穷尽人工审阅。</li>
+<li>融资并购：窗口内已核实波士顿科学债券定价（待交割），见第2条。未核实到其他监测公司在窗口内完成的重大股权融资、IPO 或并购交割。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 为 2026-11-19，但对 <code>event_date_posted</code> / <code>event_date_initiated</code> 在 2026-11-10 至 2026-11-20 的查询返回无匹配（HTTP 404）；本期未完成 FDA 在线召回数据库的日期区间检索。因此不能声称“窗口内确认无新召回”，只能说明在已查询的 openFDA 日期接口中未返回记录。</li>
+<li>行业媒体：已查阅 NeuroNews latest-news 与 INSYTE 专稿、Endovascular Today 新闻列表、MedTech Dive RSS（10 条最新中，11-19 可见条目为 GeneDx 任命 CEO，与本刊范围无关）。MassDevice、Fierce Medtech 本期未形成完整可检索目录（页面或 RSS 限制），不把未完整打开写成“已确认无稿”。SVIN 2026 年会仍在进行（至 11-20）；窗口截止对应拉斯维加斯当地约 04:57 PST，11-20 当日白天的会议报告大多落在本期窗口之后，若有新的首次结果，应留待下期核验。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】本期真正改变信息集的是神经介入术中血管内成像的关键性试验围术期数据首次公开：INSYTE 支持“能安全地看到并可能改变术中决策”，但还不能支持“已经改善患者结局”或“可以采购”。后续应看监管路径是否披露并真正递交、6 个月随访成像，以及决策调整能否转化为闭塞和并发症数据。波士顿科学为收购 Penumbra 完成债券定价，说明并购融资在推进，但 12 月 1 日债券交割和收购本身仍是未完成事件，多数系列还带有交易不成则溢价赎回的约束，不宜把定价日当成整合落地。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>去重覆盖：可核对的已交付日报为 2026-11-17、2026-11-18、2026-11-19 三期。本系列于 2026-11-17 首次执行，无法对 2026-11-13 至 2026-11-16 声称已完成日报交叉去重。本期已排除上期已收录的 InspireMD 首批商业 TCAR、Remedy B 轮、Perfuze / Radical 的延迟公告、美敦力—Contego 宣布等。</li>
+<li>术语已核对：IDE 许可 ≠ 上市许可；Breakthrough 认定 ≠ 上市许可；试验结果首次公开 ≠ 510(k) / De Novo / PMA；“无直接归因的严重不良事件” ≠ 已公布全部围术期不良事件；决策改变观察 ≠ 结局获益；债券已定价 ≠ 已交割；发行不以收购完成为条件 ≠ 收购已完成。</li>
+<li>数字与链接均来自已打开的一级或标明的二级来源。INSYTE 分析例数和精确百分比未披露，未编造；未把 65 例入组数写成分析集；未将美元与欧元债券换算成未核实的合计美元金额。</li>
+<li>检索限制：FDA 官方可下载文件仍截止决定日 2026-11-15；未完成在线 510(k)/PMA/召回日期区间检索；openFDA 510(k)/PMA 滞后；部分公司 IR 和大众媒体页面未能完整抓取。未声称已完成全部公司 IR 穷尽巡检，也未用空日报措辞掩盖上述限制。</li>
+</ul>
+<h2>阅读后自问</h2>
+<p>如果有人把今天的消息概括成“nOCT 已经 FDA 批准，而且改变决策超过 40% 说明患者结局更好”，这两句话各错在哪里？正确的区分应该是什么？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-19）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-19</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-19</guid>
+      <pubDate>Thu, 19 Nov 2026 20:58:00 +0800</pubDate>
+      <description>过去24小时核实到1条符合筛选标准的窗口内新事件：InspireMD 于 2026-11-18 16:30 ET 宣布，已完成 CGuard Prime TransCarotid Stent System 在美国的首批商业化 TCAR（经颈动脉血运重建）手术。这不是当天新的 FDA 批准——所依据的决定是 Panel Track PMA 补充申请 P240029/S005，FDA 决定日为 2026-11-09（具体时间未披露），公司首次公开是 2026-11-12 16:01 ET；因早于本例行任务的首个监测窗口，此前两期日报未收录该批准本身。
+
+对临床和行业观察的意义在于：颈动脉血运重建正在形成经股/经桡 CAS、TCAR 与开放 CEA 的设备再分工。美敦力刚宣布拟收购 Contego 的 TCAR-IEP 系统（尚未交割），InspireMD 则先把网覆支架送进美国商业 TCAR 路径，但自家脑保护系统 SwitchGuard 仍在试验、尚未在美国上市。建议先读下面的“关键概念”，再读第1条的核心事件、临床与商业意义。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-19<br>
+执行时间：2026-11-19 07:58（America/New_York，EST，UTC-5）；对应 2026-11-19 20:58（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-18 08:02 至 2026-11-19 07:58（America/New_York，EST，UTC-5）；对应 2026-11-18 21:02 至 2026-11-19 20:58（Asia/Shanghai）</p>
+<h2>今日概览</h2>
+<p>过去24小时核实到1条符合筛选标准的窗口内新事件：InspireMD 于 2026-11-18 16:30 ET 宣布，已完成 CGuard Prime TransCarotid Stent System 在美国的首批商业化 TCAR（经颈动脉血运重建）手术。这不是当天新的 FDA 批准——所依据的决定是 Panel Track PMA 补充申请 P240029/S005，FDA 决定日为 2026-11-09（具体时间未披露），公司首次公开是 2026-11-12 16:01 ET；因早于本例行任务的首个监测窗口，此前两期日报未收录该批准本身。</p>
+<p>对临床和行业观察的意义在于：颈动脉血运重建正在形成经股/经桡 CAS、TCAR 与开放 CEA 的设备再分工。美敦力刚宣布拟收购 Contego 的 TCAR-IEP 系统（尚未交割），InspireMD 则先把网覆支架送进美国商业 TCAR 路径，但自家脑保护系统 SwitchGuard 仍在试验、尚未在美国上市。建议先读下面的“关键概念”，再读第1条的核心事件、临床与商业意义。</p>
+<h2>关键概念：首次商业病例 ≠ 新的上市许可</h2>
+<p>把三个日期分开记，就不会把今天的新闻读成“FDA 刚批了”。FDA 决定日是监管机构作出批准的日期；公司首次公开日是批准被公之于众的日期；首次商业病例公告，只说明已获批产品开始在美国商业使用。P240029/S005 是原有 PMA（P240029）的 Panel Track 补充批准，不是一份全新的原研 PMA，也不是 510(k) clearance。此外，TCAR 通常需要“支架 + 经颈脑保护/血流逆转系统”两套组件；本期获准并开始商业使用的是较短的 80 cm 经颈输送系统，公司明确仍需配合标签指定、且已获 FDA clearance 的神经保护系统。其自有 SwitchGuard 仍在 CGUARDIANS III 中评价，属于在研，不等于已经组成可销售的完整 TCAR 方案。</p>
+<h2>重要动态</h2>
+<h3>1. [InspireMD]：宣布 CGuard Prime 经颈动脉支架系统完成美国首批商业化 TCAR 手术</h3>
+<p>事件时间：公司经 GlobeNewswire 公告时间为 2026-11-18 16:30 ET（America/New_York，EST，UTC-5；对应 2026-11-19 05:30 Asia/Shanghai CST）。公司投资者关系页仅标注日期 2026-11-18，未另给时分，时分以 GlobeNewswire 为准。首次公开日期：2026-11-18（本条商业化公告）。FDA 决定日期：2026-11-09（具体时间未披露）。公司就该 PMA 补充批准的首次公开日期：2026-11-12 16:01 ET。此为已获批产品的美国商业化启动公告，不是窗口内新的上市许可，也不是 De Novo authorization。</p>
+<p>事件类型：商业化（美国首批商业 TCAR 病例 / 经颈适应证产品开始投放）。所依据的监管路径为 Panel Track PMA 补充批准（P240029/S005），决定日和首次公开日均在窗口之前。</p>
+<p>公司及产品：InspireMD, Inc.（Nasdaq: NSPR；PMA 申请人登记为 InspireMD, Ltd.）。产品名为 CGuard Prime TransCarotid Stent System，产品代码 NIM（颈动脉支架）。FDA 批准函载明的适应证为：与标签指定的栓塞保护系统联合使用，用于改善颈动脉管腔直径，对象为颈动脉内膜剥脱术不良事件高风险、且需要颈动脉血运重建并符合下列标准的患者——有神经系统症状且造影显示颈总或颈内动脉狭窄≥50%，或无神经系统症状且狭窄≥80%；靶病变参考直径 6.4–9.0 mm；颈动脉分叉位置至少高于锁骨 5 cm，并经双功多普勒超声、CTA 或 MRA 核实。SSED 描述该补充涉及较短的 80 cm 输送系统（相对 135 cm）以方便经颈使用。公司称该系统采用其 MicroNet 网覆支架，在 TCAR 中与兼容的、已获 FDA clearance 的神经保护系统配合使用。公司正在另行开发 SwitchGuard 经颈神经保护系统，目前于 CGUARDIANS III 中评价；公司写明“若获批”后才能与经颈支架组成完整 TCAR 方案，该系统目前不能写成已在美国上市。</p>
+<p>核心事件：公司宣布已“成功完成”使用该经颈系统的美国首批商业 TCAR 手术，并点名三位“首批操作者之一”：佛罗里达 Tampa Bay 地区 Bay Surgical Specialists 的 Brett Almond 医生、纽约布法罗 Sisters of Charity Hospital（Catholic Health）的 Gregory T. Clabeaux 医生，以及德克萨斯达拉斯 Baylor Scott &amp; White 的 Bradley R. Grimsley 医生。具体例数未披露，不宜把“三位医生”写成已核实的总病例数。公告标题同时称这标志着 CGuard Prime 平台“重返美国市场”；需结合公司此前已记录的 CGuard Prime 135 cm 输送系统自愿召回（启动于 2026-05-01）来理解，但本期未获得该召回已结束或 135 cm 系统已恢复供货的一级证据，不能据此写成召回问题已经解决。公告中复述的 CGUARDIANS II 关键性试验数据（50 例、11 个美国中心、急性器械成功 100%，30 天无死亡、卒中、心肌梗死或支架内血栓）是对既有试验结果的再次引用，不是本期首次披露；NCT 号在 PMA 记录中为 NCT06653387。证据置信度：高——一级来源为公司 GlobeNewswire / 投资者关系公告，并可与 FDA PMA 记录、批准函、SSED 和标签交叉核对。不确定性：商业病例的即刻及随访结局未披露；所用神经保护系统的具体型号在本期公告中未点名；公司估计“每年超过 35,000 例 TCAR”属于公司主张，本期未独立核实。</p>
+<p>临床意义：已证实的是该经颈系统已获得 FDA PMA 补充批准，并已有公司宣布的美国首批商业使用。对术式选择的含义，主要是在 TCAR 路径中增加了一种网覆支架选项，使部分符合解剖标准（分叉距锁骨≥5 cm 等）的高危患者，可以在经颈入路下使用 CGuard Prime，而不必只依赖经股 CAS 或开放 CEA。尚未由本期公告证实的是：这些首批商业病例的安全与疗效、网覆支架在真实世界中优于现有 TCAR 支架，或医师评论中“减少栓塞、再狭窄和并发症”的主张——后二者属于医师观点和产品宣传，不是新的对照证据。CGUARDIANS II 为 50 例单臂关键性试验的 30 天终点，样本量有限，不能外推为相对 ENROUTE 等既有 TCAR 方案或 Contego Neuroguard IEP Direct 的优效。SwitchGuard 尚未获准，因此当前商业 TCAR 仍依赖第三方已 clearance 的神经保护系统；11 月 12 日批准公告曾提到 CGUARDIANS II 中使用 FDA-cleared 的 ENROUTE transcarotid NPS，但 11 月 18 日商业化公告未再次指明首批商业病例所用保护系统的具体名称。</p>
+<p>商业及VC/PE投资意义：【分析判断】这是 InspireMD 把已批准的经颈系统从监管节点推进到美国入院使用的一步，也是对“先有支架、后补自有脑保护”商业路径的检验。竞争格局上，美国 TCAR 培训和耗材组合长期由经颈神经保护系统与配套支架绑定；波士顿科学体系内的 Silk Road / ENROUTE，以及美敦力拟收购、但尚未交割的 Contego Neuroguard IEP Direct，都是更完整或更接近完整系统的对照。InspireMD 目前卖出的是支架侧，保护系统仍外采，收入抓手和医院转换成本都受此约束；只有 SwitchGuard 若未来获批，才可能改写其在 TCAR 中的捆绑能力，但这仍是或有事件。公司估计的年操作量不宜当作已核实市场规模。支付与准入方面，本期公告未披露定价、医院采购合同或报销新编码。与资本结构相关、但不构成本期新融资事件的事实是：公司 2026-11-16 已完成此前定价的承销公开发行，毛募资约 3,750 万美元（见下方记录更正）；净额未披露，超额配售权在 10-Q 当日尚未行使。公司在本期公告的前瞻性声明中，仍列出 135 cm 自愿召回的持续影响，以及经营亏损、流动性不确定和持续经营存在重大疑虑等风险，不能把首批商业病例解读为财务拐点。</p>
+<p>主要风险：临床证据仍主要来自小样本单臂 30 天终点，真实世界结果可能不同；SwitchGuard 监管与开发进度不确定；商业化执行、医院培训和第三方保护系统供应都可能限制放量；135 cm 召回的补救、销售损失、监管行动或诉讼风险在公司自身风险提示中仍被列示；公司披露存在持续经营重大疑虑，未来融资可能导致进一步稀释（已发行证券包括 7,342,308 股普通股、最多 50,350,000 股的预付权证，以及最多 43,269,231 股的 Series L 权证）；竞争来自资源显著更大的平台型公司。未披露净募资、本期收入或这些商业病例的财务贡献，不作确定推断。</p>
+<p>原始来源：
+- 商业化公告（GlobeNewswire，2026-11-18 16:30 ET）：<a href="https://www.globenewswire.com/news-release/2026/11/18/3406185/0/en/inspiremd-announces-first-u-s-commercial-tcar-procedures-using-the-fda-approved-cguard-prime-transcarotid-stent-system.html">https://www.globenewswire.com/news-release/2026/11/18/3406185/0/en/inspiremd-announces-first-u-s-commercial-tcar-procedures-using-the-fda-approved-cguard-prime-transcarotid-stent-system.html</a>
+- 公司 IR 同稿（日期 2026-11-18，具体时分未在该页披露）：<a href="https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-first-us-commercial-tcar-procedures-using">https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-first-us-commercial-tcar-procedures-using</a>
+- FDA PMA 补充记录 P240029/S005（决定日 2026-11-09）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029S005">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029S005</a>
+- 批准函：<a href="https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005A.pdf">https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005A.pdf</a>
+- SSED：<a href="https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005B.pdf">https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005B.pdf</a>
+- 标签：<a href="https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005C.pdf">https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005C.pdf</a>
+- 公司就该批准的首次公开（GlobeNewswire，2026-11-12 16:01 ET）：<a href="https://www.globenewswire.com/news-release/2026/11/12/3402142/0/en/inspiremd-announces-fda-approval-of-the-cguard-prime-transcarotid-stent-system-for-transcarotid-artery-revascularization-tcar-procedures.html">https://www.globenewswire.com/news-release/2026/11/12/3402142/0/en/inspiremd-announces-fda-approval-of-the-cguard-prime-transcarotid-stent-system-for-transcarotid-artery-revascularization-tcar-procedures.html</a>
+- 公司 IR 批准公告：<a href="https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-fda-approval-cguardr-prime-transcarotid">https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-fda-approval-cguardr-prime-transcarotid</a></p>
+<h2>其他领域监测结果</h2>
+<p>FDA 510(k)/De Novo/PMA：在已完成检索的来源中，未核实到决定日落在本监测区间内的神经介入 AI、神经血管器械或血管内机器人新上市许可，也未发现窗口内对更早决定的首次公司/媒体公告（InspireMD 11 月 18 日稿件是商业化而非首次公开批准）。必须说明的限制是：FDA 510(k) 与 PMA 的在线按日检索本轮被拦截；官方可下载数据库（<code>pmn96cur.zip</code>、<code>pma.zip</code>，内部时间戳 2026-11-16）的最晚决定日为 2026-11-15；Devices@FDA 与 De Novo 页面页脚为 2026-11-16。因此，不能把 2026-11-16 至 2026-11-19 的 live 数据库写成“已查无新增”。在官方文件覆盖的 11 月 10–15 日决定中：Bunkerhill NCCT Carotid（K261206，Traditional 510(k)，SESE，决定日 2026-11-12，产品代码 JAK）属于窗口前的颈动脉影像 AI 许可，官方摘要 PDF 本轮 404，适应证原文未能核验，也未找到注明日期的公司公告，不作为本期新事件或本期首次公开；MicroVention WEB 的 P170032/S020 与 S023（决定日 2026-11-13）仅为制造/灭菌场地变更，不是适应证或产品更新。已覆盖的 Contego P240009 在该文件中无晚于 S006（2026-11-04）的新补充决定。</p>
+<p>突破性器械认定：已获取 Breakthrough Devices 项目页，未在该页识别到 11 月 18–19 日针对本监测范围产品的、注明日期的新认定或随认定而来的上市许可；未能获得一份带日历日期的完整官方中旬清单。突破性认定本身不等于上市许可。</p>
+<p>卒中影像AI：窗口内未核实到新的一级监管决定、关键结果首次发表或重大商业化合作。行业媒体对既有事件的转载不重复计入。K261206 见上，决定日在窗口前。</p>
+<p>机械取栓/导管/FD：窗口内未核实到新的取栓支架、抽吸导管或血流导向装置上市许可，也未发现对 Perfuze NeuroSheath（K261449）或 Radical 064/076（K261089）的新的重大监管或商业进展；所见行业报道为上期已作背景的转载。WEB 场地补充见上，不作为产品事件。</p>
+<p>神经介入机器人：窗口内未核实到 XCath、Robocath、Stereotaxis、Remedy Robotics 的新完成融资、交割或关键临床/监管节点。Stereotaxis 于 2026-11-18 17:34:41 EST 被 SEC 接受的 Form D，对应的是 2026-11-09 已发生首笔销售、并已在 11 月 10 日 8-K 中披露的可转债发行通知，不作为本期新融资。</p>
+<p>关键临床试验：ClinicalTrials.gov 已按最近更新日期做定向检索。Vesalio NCT03926988、NCT04514562（CLEAR）在 2026-11-18 出现状态补登记象（具体时间未披露），无 Results first posted；CLEAR 主要结果已于 2024-11-22 发表于 JNIS，故视为延迟登记补录，不作为新结果。Artiria NeuroNAV Study I（NCT06972953）状态变为 Terminated，官方 lastUpdatePostDate 为 2026-11-17，落在上期窗口；停止原因记录为已获 CE 标记使该研究不再必要，实际完成 2026-07-17，n=6，不是安全性叫停。因发布时间不在本期，不计入本期新事件。J&amp;J 关于 SVIN 的预告稿日期为 2026-11-17 且无数据；MEMBRANE 认知终点晚突破报告时间为 11 月 19 日 10:30 a.m. PT，已晚于本窗口结束，本期不预写结果。NCT07491952（Imperative Care Zoom ADAPT20）仍为 RECRUITING，最近更新仍为 2026-11-16，无结果。</p>
+<p>融资并购：窗口内未核实到已完成的股权融资或已交割并购。波士顿科学子公司 American Medical Systems Europe B.V. 的初步 424B5（SEC 接受时间 2026-11-19 06:03:26 EST）为“subject to completion”的欧元高级票据说明书，面额、票息和期限均为空白，拟用于（连同拟议的同期美元票据等来源）支付仍待完成的 Penumbra 现金对价；说明书重申该收购仍需监管批准和惯例交割条件，并“预期于 2027 年初完成”。这不是已完成债券发行，也不是 Penumbra 交易交割；二级媒体援引的规模数字未出现在该初步说明书中，本期不予采用。链接：<a href="https://www.sec.gov/Archives/edgar/data/885725/000110465926129899/tm2630016-2_424b5.htm">https://www.sec.gov/Archives/edgar/data/885725/000110465926129899/tm2630016-2_424b5.htm</a> 。美敦力拟收购 Contego 一事仍为 2026-11-16 06:45 EST 宣布的意向，预期于美敦力财年第三季度交割、受惯例条件约束；本期未发现交割 8-K 或新的一级进展。</p>
+<p>召回与警示：FDA 召回库的按日/按企业检索本轮未完成（受到拦截），OpenFDA 的 last_updated 为 2026-11-09，因此不能写“窗口内已确认无新召回”。历史项目如 Penumbra RED 68（Z-2770-2026，企业启动 2026-06-03，公布 2026-07-21）和 InspireMD CGuard Prime 135 cm（启动 2026-05-01）仍为既有记录，不是本期新启动的召回。</p>
+<h2>记录更正（不属于本期新事件）</h2>
+<p>InspireMD 2026 年 11 月承销公开发行的交割，已在公司 Form 10-Q（接受时间 2026-11-16 16:15:53 EST）后续事项中确认：于 2026-11-16 交割（具体时钟时间未披露），毛募资约 3,750 万美元，未扣除承销折扣、佣金和估计费用；净额未披露。证券包括 7,342,308 股普通股、最多 50,350,000 股的预付权证，以及最多 43,269,231 股的 Series L 权证。10-Q 载明截至该文件日期超额配售权尚未行使，本期窗口内也未发现行使后的后续文件，因此不能把或有的约 4,310 万美元写成实际募资。未找到专门的交割 8-K 或交割新闻稿。该确认落入 2026-11-17 日报窗口，当时研究笔记已记录，但已发布的 11-17、11-18 日报仍写为交割未独立确认。现予更正：交割已在一级 SEC 文件中确认，但属于窗口前事实，不计入本期新事件。10-Q：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226052402/form10-q.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226052402/form10-q.htm</a></p>
+<h2>今日投资观察</h2>
+<p>【分析判断】本期窗口内真正需要记住的，不是新的取栓导管或卒中 AI 获准，而是颈动脉 TCAR 商业化在加快：InspireMD 已把获批网覆支架送入美国首批商业 TCAR 病例，美敦力收购 Contego 仍未交割，波士顿科学则为仍待 2027 年初完成的 Penumbra 收购提交了尚未定价的欧元债初步说明书。竞争更可能发生在“支架 + 脑保护 + 培训网络”的组合。后续应看经颈系统入院放量、135 cm 召回负担、SwitchGuard 进度，以及上述两笔交易是否按期完成。以上不构成投资建议或收益承诺。</p>
+<h2>去重与检索范围说明</h2>
+<p>近 7 日可对照的已交付日报为 2026-11-17、2026-11-18 两期（本例行任务自 2026-11-17 首次执行），7 日去重仅覆盖这两期已记录事件，不能声称已完成更早日期的交叉核对。P240029/S005 的决定与首次公开均早于首个监测窗口，故此前未作为日报条目出现，本期仅作为第1条商业化事件的监管背景写明，不另计为新的监管事件。已纳入或作背景的 Remedy Robotics B 轮、Viz.ai–Wolters Kluwer 合作、美敦力—Contego 拟收购、Contego Neuroguard Direct PMA 补充、Perfuze NeuroSheath、Radical 064/076、Avicenna UPTUNITY 及 Terumo Neuro RESTORE 延迟宣传，本期均不重复作为新事件。</p>
+<p>检索已覆盖：FDA 官方可下载 510(k)/PMA/De Novo 文件（至 2026-11-15）、部分单个 FDA 记录与 PMA 信件 PDF、Devices@FDA（页脚 11/16/2026）、已完成的 De Novo 日期查询、部分公司官网/IR、SEC <code>data.sec.gov</code> 提交记录与直接 accession、ClinicalTrials.gov API 定向检索，以及 NeuroNews、Endovascular Today、MedTech Dive、PR Newswire 等行业来源。限制：FDA 510(k)/PMA/召回在线按日检索未完成；部分 Business Wire、GlobeNewswire、MassDevice、Fierce Medtech、Balt 及部分公司新闻页出现超时、403 或 404，已改用可获取的一级文件或检索替代，未把未检索写成未发现；NeuroNews 的 SVIN 直播页在抓取时正文为空，无法据此核验会议现场结果。K261206 官方摘要 PDF 404。</p>
+<h2>渐进阅读提示</h2>
+<p>先读今日概览和“关键概念”，再读第1条的核心事件与临床意义；数字和链接在“原始来源”。若只记一件事：11 月 18 日公开的是已经获批产品的美国首批商业 TCAR 使用，不是当天新批的 PMA。</p>
+<p>自问：本期 InspireMD 的新闻，是 FDA 在 11 月 18 日新批准了 PMA，还是公司宣布已获批的经颈系统开始美国商业化使用？该批准的决定日和公司首次公开日分别是哪一天？若还想看 SwitchGuard 或美敦力—Contego 的对照进展，可在回复里标明要深读的部分。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-18）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-18</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-18</guid>
+      <pubDate>Wed, 18 Nov 2026 21:02:00 +0800</pubDate>
+      <description>过去24小时内，未核实到其关键发生日期（FDA决定日、交易完成日或研究结果首次发表日）落在监测区间内、且符合筛选标准的重大新增产业事件。窗口内最值得读的，是两家取栓相关公司于 2026-11-17 上午首次公开此前已作出的 FDA 510(k) 决定：Perfuze 在 09:00 EST 宣布 8F 长鞘 NeuroSheath（K261449，FDA 决定日 2026-11-05）获 clearance，并计划在部分美国卒中中心进行有限上市、2027 年再全面供货；Radical Catheter Technologies 在 08:30 EST 宣布 064/076 抽吸收复导管（K261089，FDA 决定日 2026-09-14）获 clearance，将平台从通路延伸到机械取栓。二者均不计入本期“窗口内新事件”，但因本期为首次公开，单列背景，避免漏报。对临床和器械选型的意义，主要在超大内径抽吸的通路配套，以及抽吸导管竞争格局，而不是新的结局证据。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-18<br>
+执行时间：2026-11-18 08:02（America/New_York，EST，UTC-5）；对应 2026-11-18 21:02（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-17 08:02 至 2026-11-18 08:02（America/New_York，EST，UTC-5）；对应 2026-11-17 21:02 至 2026-11-18 21:02（Asia/Shanghai）</p>
+<h2>今日概览</h2>
+<p>过去24小时内，未核实到其关键发生日期（FDA决定日、交易完成日或研究结果首次发表日）落在监测区间内、且符合筛选标准的重大新增产业事件。窗口内最值得读的，是两家取栓相关公司于 2026-11-17 上午首次公开此前已作出的 FDA 510(k) 决定：Perfuze 在 09:00 EST 宣布 8F 长鞘 NeuroSheath（K261449，FDA 决定日 2026-11-05）获 clearance，并计划在部分美国卒中中心进行有限上市、2027 年再全面供货；Radical Catheter Technologies 在 08:30 EST 宣布 064/076 抽吸收复导管（K261089，FDA 决定日 2026-09-14）获 clearance，将平台从通路延伸到机械取栓。二者均不计入本期“窗口内新事件”，但因本期为首次公开，单列背景，避免漏报。对临床和器械选型的意义，主要在超大内径抽吸的通路配套，以及抽吸导管竞争格局，而不是新的结局证据。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。以下两条为窗口前已作出的监管决定、于本期首次公开，按规则不计入本期新事件条数。</p>
+<h2>本期首次公开的窗口前重大监管决定（不计入本期新事件）</h2>
+<h3>背景 A. [Perfuze]：首次公开 NeuroSheath 8F 长鞘获得 FDA 510(k) clearance（K261449）</h3>
+<p>事件时间：公司经 Business Wire 公告时间为 2026-11-17 09:00 EST（UTC-5；转载页标注 “Published at November 17th 2026, 9:00 AM EST via Business Wire”）。首次公开日期：2026-11-17。FDA 决定日期：2026-11-05（早于本期窗口约 12 天，亦早于上期窗口）。此为 510(k) clearance，不是 PMA approval，也不是 De Novo authorization。</p>
+<p>事件类型：FDA 监管（Traditional 510(k)，决定日在窗口前）/ 本期首次公开；公司同时宣布启动美国有限市场投放。不等于 2027 年全面商业上市已经开始。</p>
+<p>公司及产品：Perfuze, Ltd.（爱尔兰戈尔韦）。产品名为 NeuroSheath，公司称为专为神经血管通路设计的 8F 长鞘，可容纳至 8F 导管，包括其超大内径抽吸导管 Millipede88（0.088 英寸，公司称基于 Corrugated 技术）。公司称该鞘将与已有的 Millipede88/Millipede70 抽吸导管及配套 Zipline88/Zipline70 通路导管一起，构成从通路到抽吸的系统。FDA 数据库记录：K261449，Device Name NeuroSheath，产品代码 QJP（Catheter, Percutaneous, Neurovasculature），21 CFR 870.1250，决定 Substantially Equivalent (SESE)，Traditional 510(k)，Date Received 2026-05-01，Decision Date 2026-11-05。本期尝试下载 FDA 510(k) 摘要/信函 PDF（常规路径 <code>/cdrh_docs/pdf26/K261449.pdf</code>）返回 404，故官方 Indications for Use 原文未能核验；下文产品用途按公司公告及 FDA 分类描述，不把公司宣传词写成已核验的适应证文本。</p>
+<p>核心事件：公司宣布已获得上述 510(k) clearance，并将在部分美国卒中中心开始有限市场投放（limited market release），预计 2027 年实现美国全面供货；CEO 称下一步重点是开展美国首批病例，再于 2027 年全面上市。公司解释：鞘决定后续导管可通过的最大尺寸，超大内径抽吸导管通常需要 8F 长鞘，而临床更熟悉的 6F 通路在操作便利性和通过性上往往更被接受；公司主张 NeuroSheath 旨在兼顾 8F 容量与包括 III 型主动脉弓在内的通过性。稿中引用的 MARRS 枢轴研究数据属于 Millipede88，而非 NeuroSheath：公司脚注写明，MARRS（NCT05714501）按方案分析中，以 Millipede88 首过直接抽吸治疗的 M1 闭塞，近完全或完全再灌注（mTICI 2c 或更好）为 75%（42/56），并明确“NeuroSheath was not used in MARRS”。证据置信度：监管记录与公告发生为高（FDA 数据库 + Business Wire 稿及行业媒体转载）；官方适应证原文未能从 510(k) 摘要核验，故适应证细节置信度中等；有限投放的中心名单、首例时间表和定价均未披露。</p>
+<p>临床意义：NeuroSheath 是通路鞘，不是取栓治疗器械本身。510(k) clearance 允许其按获准范围进入美国市场，但不等于已经证明缩短穿刺至再灌注时间、提高 FPE，或改善 90 天功能预后。MARRS 结果不能外推到该鞘。对操作的潜在价值是理论层面的：若 8F 长鞘在迂曲弓部更易送达，医师在选择 0.088 英寸级抽吸导管时可能较少受鞘尺寸限制；这仍有待真实世界操作数据和并发症（包括入路并发症）验证。</p>
+<p>商业及VC/PE投资意义：【分析判断】此事的投资含义主要是产品线补齐，而不是新的融资或并购拐点。超大内径抽吸要规模化进入导管室，通路配套往往是瓶颈之一；Perfuze 将鞘、通路导管和抽吸导管打包，有助于以“完整系统”参与医院采购，但全面供货要到 2027 年，短期收入影响不应高估。竞争上需面对已有超大内径/大口抽吸及配套通路的在位企业，本期无可靠的份额或价格数据，故不作市场规模推算。SVIN 2026（2026-11-18 至 11-20，拉斯维加斯，公司称展位 #410）是密集展示窗口，不等于订单已经落地。</p>
+<p>主要风险：官方 IFU 本期未能从 FDA 摘要核验；8F 长鞘在通过性、支撑力和入路并发症上的实际表现尚未被本期新的临床试验证明；有限上市执行、培训和库存节奏未披露；与 Zoom 等超大内径系统及传统 6F 通路的差异化仍待使用数据；公司财务和现金跑道未披露，不能推断商业化资金是否充足。</p>
+<p>原始来源：
+- FDA 510(k) 数据库记录 K261449，Decision Date 2026-11-05：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261449">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261449</a>
+- 公司 Business Wire 公告（FinancialContent 转载页标注 2026-11-17 09:00 EST）：<a href="https://www.businesswire.com/news/home/20261117035630/en/Perfuze-Receives-FDA-Clearance-for-NeuroSheath-8F-Long-Sheath-Completing-Its-Stroke-Thrombectomy-System">https://www.businesswire.com/news/home/20261117035630/en/Perfuze-Receives-FDA-Clearance-for-NeuroSheath-8F-Long-Sheath-Completing-Its-Stroke-Thrombectomy-System</a>
+- 同稿转载（含时间戳）：<a href="https://www.financialcontent.com/article/bizwire-2026-11-17-perfuze-receives-fda-clearance-for-neurosheath-8f-long-sheath-completing-its-stroke-thrombectomy-system">https://www.financialcontent.com/article/bizwire-2026-11-17-perfuze-receives-fda-clearance-for-neurosheath-8f-long-sheath-completing-its-stroke-thrombectomy-system</a>
+- Endovascular Today，2026-11-17：<a href="https://evtoday.com/news/perfuzes-neurosheath-8f-long-sheath-receives-fda-clearance">https://evtoday.com/news/perfuzes-neurosheath-8f-long-sheath-receives-fda-clearance</a>
+- NeuroNews International，2026-11-17：<a href="https://neuronewsinternational.com/perfuze-receives-us-fda-clearance-for-neurosheath-8fr-long-sheath/">https://neuronewsinternational.com/perfuze-receives-us-fda-clearance-for-neurosheath-8fr-long-sheath/</a></p>
+<h3>背景 B. [Radical Catheter Technologies / Maduro Medical]：首次公开 Radical 064/076 抽吸收复导管获得 FDA 510(k) clearance（K261089）</h3>
+<p>事件时间：公司经 Business Wire 公告时间为 2026-11-17 08:30 EST（UTC-5；转载页标注 “November 17, 2026 at 08:30 AM EST”）。首次公开日期：2026-11-17。FDA 决定日期：2026-09-14（早于本期窗口约两个月）。此为 510(k) clearance，不是 PMA approval。决定日与公告日不可互换。</p>
+<p>事件类型：FDA 监管（Traditional 510(k)，决定日在窗口前）/ 本期首次公开。公司将其描述为平台从神经血管通路/输送延伸到急性缺血性卒中机械取栓。不等于已发表关键性试验阳性结果。</p>
+<p>公司及产品：商业公告主体为 Radical Catheter Technologies（公司称其为 NeuroTechnology Investors (NTI) 投资组合公司）。FDA 510(k) 申请人是 Maduro Medical, Inc.（983 University Avenue, Building A, Los Gatos, California 95032）。本期未从公司注册文件或 SEC 文件独立核实二者的精确股权或“d/b/a”关系，只并列记录公告主体与 510(k) 申请人，不作未经核实的从属推断。产品名：Radical 064 Reperfusion Catheter、Radical 076 Reperfusion Catheter，以及 Radical Aspiration Tubing Kit。FDA 记录：K261089，产品代码 NRY（Catheter, Thrombus Retriever），21 CFR 870.1250，SESE，Traditional 510(k)，Date Received 2026-04-01，Decision Date 2026-09-14。主要谓词器械在 510(k) Summary 中列为 AXS Vecta Aspiration System（K191768）。公司称其 6F、7F、8F 通路导管此前已获 FDA clearance；本期未逐一复核这些既有编号。</p>
+<p>根据 K261089 的 Indications for Use（FDA 信函附件，本期已阅读）：Radical 064 与兼容负压泵及 Radical Aspiration Tubing Kit 一起，适用于症状出现 8 小时内、因颅内大血管闭塞（颈内动脉、大脑中动脉 M1 和 M2、基底动脉及椎动脉）所致急性缺血性卒中的血管重建；静脉溶栓不适用或未响应者可作为治疗候选。Radical 076 的适应证范围为症状 8 小时内、颈内动脉和大脑中动脉 M1 段闭塞，未在该 IFU 文本中写入 M2、基底动脉或椎动脉。二者适应证范围不同，不能把 076 写成与 064 完全相同的全循环适应证。</p>
+<p>核心事件：公司于 SVIN 年会前宣布上述 clearance，并将在 SVIN 2026（2026-11-18 至 11-20，拉斯维加斯，公司称展位 #111）展示新产品及既有通路导管家族。稿件引用 John Muir Medical Center 神经外科医师 Benjamin Yim 的个人使用体验（称导管通过迂曲解剖顺利，并在首过获得完全再灌注）。这是个案医生评价，不是临床试验结果，不能作为有效性证据。公司还有“在多数临床病例中取得成功”“正成为许多医师的一线选择”等主张，未披露样本量和研究设计，本期不作为事实引用。证据置信度：监管记录与公告时间为高（FDA 数据库及 510(k) 信函/摘要 + 带时戳的 Business Wire 转载）；临床疗效主张置信度低。</p>
+<p>临床意义：该 clearance 使 Radical 在美国可按各自 IFU 将 064/076 作为抽吸收复导管销售，属于适应证上的产品线扩展，而不是一项新的 RCT 证明其优于既有抽吸系统。510(k) 路径以实质等同性为主，不等于已证实更高的 FPE、更低的 sICH 或更好的 90 天 mRS。临床使用时需注意 064 与 076 适应证差异，尤其后循环和 M2。医师引言中的“首过完全再灌注”仅为个例，不能外推。</p>
+<p>商业及VC/PE投资意义：【分析判断】抽吸导管市场已较拥挤（在位者包括 Penumbra、Stryker、美敦力、Terumo Neuro、Imperative Care、Route 92 Medical 等，以上为竞争格局定性列举，不涉及未经核实的份额数字）。Radical 若能把既有通路客户延伸到治疗导管，存在平台化交叉销售的逻辑，但决定日与公告日相隔约两个月，更像是配合 SVIN 的披露节奏，而不是 11 月 17 日才获得监管许可。未披露定价、医院准入、销售团队规模或收入，故不能推断短期收入台阶。对投资跟踪的意义是：中小型导管平台仍在用 510(k) 补齐“通路+抽吸”组合，以贴近在位系统的产品广度。</p>
+<p>主要风险：缺乏公开的关键性试验数据；适应证范围在 064 与 076 之间并不对称，误用风险需由培训和标签管理约束；与成熟抽吸系统的差异化尚未被对照证据支持；申请人与商业品牌的法律主体关系未完全透明，可能影响对责任主体和制造质量体系的尽职调查；商业化能力、现金消耗和后续融资均未披露。</p>
+<p>原始来源：
+- FDA 510(k) 数据库记录 K261089，Decision Date 2026-09-14：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261089">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261089</a>
+- FDA 510(k) 信函及摘要 PDF（含 IFU）：<a href="https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261089.pdf">https://www.accessdata.fda.gov/cdrh_docs/pdf26/K261089.pdf</a>
+- 公司 Business Wire 公告：<a href="https://www.businesswire.com/news/home/20261117317089/en/Radical-Catheter-Technologies-Announces-FDA-510k-Clearance-of-Reperfusion-Catheters-Extending-its-Platform-into-Acute-Ischemic-Stroke-Treatment">https://www.businesswire.com/news/home/20261117317089/en/Radical-Catheter-Technologies-Announces-FDA-510k-Clearance-of-Reperfusion-Catheters-Extending-its-Platform-into-Acute-Ischemic-Stroke-Treatment</a>
+- 同稿转载（含 2026-11-17 08:30 AM EST 时戳）：<a href="https://index.businessinsurance.com/observerreporter/article/bizwire-2026-11-17-radical-catheter-technologies-announces-fda-510k-clearance-of-reperfusion-catheters-extending-its-platform-into-acute-ischemic-stroke-treatment">https://index.businessinsurance.com/observerreporter/article/bizwire-2026-11-17-radical-catheter-technologies-announces-fda-510k-clearance-of-reperfusion-catheters-extending-its-platform-into-acute-ischemic-stroke-treatment</a>
+- Endovascular Today，2026-11-17：<a href="https://evtoday.com/news/radicals-reperfusion-catheters-cleared-for-acute-ischemic-stroke-treatment">https://evtoday.com/news/radicals-reperfusion-catheters-cleared-for-acute-ischemic-stroke-treatment</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：已检索 FDA 510(k) 数据库记录、公司/通讯社公告及行业媒体，并查阅第三方 11 月决定汇总页。未定位到决定日为 2026-11-17 或 2026-11-18 的神经血管相关 510(k)、De Novo 或原始 PMA。存在动态但属窗口前决定、本期首次公开者见上文 K261449 与 K261089。限制：未能对 FDA 数据库按全部产品编码做官方按日完整导出；K261449 摘要 PDF 本期无法下载（404）；第三方 11 月汇总页（MedDevice Startups，称 11 月有 58 项 510(k)、0 项原始 PMA）完整性存疑，不能单独作为“窗口内无决定”的充分证据。</li>
+<li>突破性器械认定：本期定向检索未定位到窗口内新的 Breakthrough Device Designation。检索结果中出现的 XCath Iris 等认定为既有事项，不作为本期新增。突破性认定不等于上市许可。</li>
+<li>卒中影像 AI：已检索 Viz.ai、RapidAI、Avicenna.AI、Aidoc、Brainomix 相关新闻及主要行业媒体，未核实到窗口内新的 FDA 决定、融资或重大商业化事件。Viz.ai 与 Wolters Kluwer 的 UpToDate 合作已在 2026-11-17 日报覆盖，本期去重不重复。Avicenna.AI/Bracco UPTUNITY 的公司公告日期为 2026-11-13，FDA 决定日为 2026-10-19/20，已在上期排除。</li>
+<li>机械取栓/导管/FD：除上述两条首次公开的 510(k) 外，Terumo Neuro 于 2026-11-17 11:00 ET 就 RESTORE 注册研究结果发布新闻稿；该文已于 2026-09-24 在 JNIS Online First 发表（<a href="https://jnis.bmj.com/content/early/2026/09/24/jnis-2026-025721%EF%BC%8CDOI">https://jnis.bmj.com/content/early/2026/09/24/jnis-2026-025721，DOI</a>: 10.1136/jnis-2026-025721），属延迟公司宣传，不计入本期新临床事件。Balt 宣布 Silk Vista Baby PIONEER 研究北美首批患者入组的公司公告日期为 2026-10-01；后续医疗机构报道不构成窗口内新的试验启动。未核实到窗口内新的 FD/弹簧圈/颈动脉支架上市许可。</li>
+<li>神经介入机器人：未核实到窗口内新的监管决定、融资或关键试验进展。Remedy Robotics 6,200 万美元 B 轮已在上期覆盖，本期去重。</li>
+<li>关键临床试验：未能对 ClinicalTrials.gov 做按日完整导出核验；定向检索未定位到可确认的、发生于本期窗口内的关键状态变化或新结果首次披露。RESTORE 全文首次在线发表日为 2026-09-24，不是本期。</li>
+<li>融资并购：未核实到窗口内新的已完成融资或已交割并购。美敦力拟收购 Contego Medical（3.80 亿美元另加未披露或有付款、已宣布待交割）已在上期作窗口前背景，本期未定位到新的 Form 8-K 或交割公告，状态无新的一级证据更新。InspireMD 3,750 万美元承销公开发行此前已披露定价、并预计于约 2026-11-16 交割；本期查阅其 IR 的 SEC 文件列表，未见交割 8-K 或交割新闻稿。2026-11-17 提交的多份 Form 4 记录董事在该公开发行中购股，所载交易日为 2026-11-13，warrant 可行权起始日写为 2026-11-16，与此前定价安排相符，但不能单独视为交割已完成的一级确认。因此仍不将本次发行记为已交割。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断】本期没有新的估值锚或交割公告，真正的信号是 SVIN 2026 前夕的产品披露节奏：两家中小型导管公司把已经拿到的 510(k) 放到年会窗口首次公开，焦点都在“把通路做成可抽吸的完整系统”。这印证超大内径抽吸的配套通路仍是竞争要点，但 510(k) 等同性许可并不能回答谁能在导管室里换掉 Penumbra、Stryker 或 Zoom 的既有位置。后续更值得看的，是 Perfuze 有限投放的首批美国病例与 2027 年全面上市是否按期，以及 Radical 064/076 是否补上公开临床数据和明确的销售落地，而不是把公告日误读成新的获准日。美敦力—Contego 与 InspireMD 发行仍待一级交割证据，不宜提前写成已完成交易。以上不构成投资建议或收益承诺。</p>
+<h2>去重与检索范围说明</h2>
+<p>近 7 日可对照的已交付日报仅有 2026-11-17 一期（该日为本例行任务首次执行），故 7 日去重覆盖仅限该期已记录事件，不能声称已完成更早日期的交叉核对。上期已纳入或作背景的 Remedy Robotics B 轮、Viz.ai–Wolters Kluwer 合作、美敦力—Contego 拟收购、Contego Neuroguard Direct PMA 补充、InspireMD 定价（交割当时未确认）及已排除的 Avicenna UPTUNITY，本期均不重复作为新事件。</p>
+<p>检索已覆盖：FDA 510(k) 数据库相关记录与可获取的 510(k) PDF、部分公司官网/IR 与 SEC 文件列表、ClinicalTrials.gov 定向检索、PR Newswire/Business Wire/GlobeNewswire 及 NeuroNews、Endovascular Today、MedTech Dive、MassDevice 等行业检索。限制：Business Wire 原始页抓取超时，时间戳改从带时区标注的转载页核验；K261449 官方摘要 PDF 无法下载；ClinicalTrials.gov 与 FDA 全库未能做按日完整导出；未把未检索写成“未发现”。</p>
+<h2>渐进阅读提示</h2>
+<p>先读今日概览和“关键概念”，再读背景 A、B 的核心事件与临床意义；数字和链接在各条“原始来源”。若只记一件事：11 月 17 日公开的是两份已经作出的 510(k)，不是当天新批的许可。</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-11-17）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-11-17</link>
+      <guid isPermaLink="false">ai-medtech-2026-11-17</guid>
+      <pubDate>Tue, 17 Nov 2026 21:01:00 +0800</pubDate>
+      <description>过去24小时内，已核实的最重要新事件是 Remedy Robotics 于 2026-11-16 10:00 ET 宣布完成 6,200 万美元 B 轮融资，用于推进其仍在研发、尚未在任何司法辖区上市或获准临床使用的 N1 血管内机器人平台，并计划开展神经介入关键性试验。同日稍早、但早于本期窗口起点约 76 分钟，美敦力宣布拟以 3.80 亿美元（另有未披露的交割后或有付款）收购颈动脉器械公司 Contego Medical，交易尚未完成，属本期首次覆盖的窗口前重大背景，不计入本期新事件。卒中影像 AI 方面，Viz.ai 与 Wolters Kluwer 宣布将 UpToDate Expert AI 接入 Viz.ai One 平台，属软件工作流合作，未披露财务条款，且公告具体时分未能独立核验。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-11-17<br>
+执行时间：2026-11-17 08:01（America/New_York，EST，UTC-5）；对应 2026-11-17 21:01（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-11-16 08:01 至 2026-11-17 08:01（America/New_York，EST，UTC-5）；对应 2026-11-16 21:01 至 2026-11-17 21:01（Asia/Shanghai）</p>
+<h2>今日概览</h2>
+<p>过去24小时内，已核实的最重要新事件是 Remedy Robotics 于 2026-11-16 10:00 ET 宣布完成 6,200 万美元 B 轮融资，用于推进其仍在研发、尚未在任何司法辖区上市或获准临床使用的 N1 血管内机器人平台，并计划开展神经介入关键性试验。同日稍早、但早于本期窗口起点约 76 分钟，美敦力宣布拟以 3.80 亿美元（另有未披露的交割后或有付款）收购颈动脉器械公司 Contego Medical，交易尚未完成，属本期首次覆盖的窗口前重大背景，不计入本期新事件。卒中影像 AI 方面，Viz.ai 与 Wolters Kluwer 宣布将 UpToDate Expert AI 接入 Viz.ai One 平台，属软件工作流合作，未披露财务条款，且公告具体时分未能独立核验。</p>
+<h2>重要动态</h2>
+<p>本期严格窗口内纳入 2 条。美敦力—Contego 拟收购因首次公开时间早于窗口起点，单列于后文“窗口前重大背景”，不计入本期新事件条数。</p>
+<h3>1. [Remedy Robotics]：宣布完成 6,200 万美元 B 轮融资，用于推进 N1 血管内机器人及计划中的神经介入关键性试验</h3>
+<p>事件时间：2026-11-16 10:00 ET（来源：PR Newswire 时戳，11 月为 EST，UTC-5）。首次公开日期：2026-11-16。此为融资完成公告，不是计划融资。</p>
+<p>事件类型：融资（B 轮，公司称已完成募集）。</p>
+<p>公司及产品：Remedy Robotics, Inc.（旧金山）。产品为研发中的 N1 System：公司称其为人工智能赋能的血管内机器人与软件套件，可用于现场、远程或自主操作，覆盖神经、冠状动脉及外周血管干预。公司明确写明：该系统仍在开发中，目前在任何司法辖区均未上市销售，亦未获准临床使用。不等于 FDA 批准或上市许可。</p>
+<p>核心事件：公司宣布已筹集 6,200 万美元 B 轮资金。PR Newswire 稿称由 DCVC 领投；新投资者包括 UC Investments（加州大学投资办公室）、Skip Capital 和 Hostplus；原有投资者 Build Collective by Tony Fadell、Blackbird、Divergent Capital 和 KdT Ventures 追加投资。资金用途（公司主张）：支持与加州大学合作的计划中关键性临床试验、推进神经介入方向的 FDA 申报、在临床合作网络部署 N1 原型机，并继续开发人工智能与自主功能。公司同时提到与 SVIN Mission Thrombectomy、Australian Stroke Alliance 的战略合作，以及 2025 年 10 月曾宣布完成远程神经介入操作。估值、投前/投后股比、稀释比例均未披露。证据置信度：高（一级来源为公司经 PR Newswire 发布的完成融资公告）；估值与所有权结构无法核实。</p>
+<p>临床意义：此事本身是资本事件，不是临床试验结果，也不构成产品获准用于患者。公司所述“计划中的关键性试验”和“推进 FDA 批准”仅为研发规划，不能理解为试验已经启动或监管路径已经完成。远程或自主取栓若未来得到验证，理论上可能改善取栓可及性，但这属于未经证实的潜在价值，本期没有新的有效性或安全性数据。</p>
+<p>商业及VC/PE投资意义：【分析判断】神经介入机器人仍处临床前/试验准备阶段，本轮表明交叉领域资本（深科技、大学捐赠基金、养老金）仍愿意为“远程/自主血管内治疗”提供成长资金。在未披露估值的前提下，只能做定性判断：融资若按公告完成，可为试验和原型部署提供跑道，但商业化时点、医院采购与支付路径、以及与 XCath、Robocath/Stereotaxis 等竞品的差异化，均有待后续监管与关键性试验数据。公司宣传中的全球卒中经济负担、取栓可及性比例等数字未在本期独立核验，本文不引用为市场测算依据。</p>
+<p>主要风险：产品尚未获任何上市许可，存在临床证据、监管路径和适应证范围不确定性；关键性试验仍为计划，启动时间、设计、主要终点和样本量均未在本期公告中完整披露；现金消耗和后续融资稀释风险在估值未披露时无法量化；远程操作还涉及责任、连通性、资质和医院工作流障碍；“全球首例远程神经介入”等表述为公司历史主张，存在其他企业的类似主张，本期不作裁决。</p>
+<p>原始来源：
+- Remedy Robotics / PR Newswire，2026-11-16 10:00 ET：<a href="https://www.prnewswire.com/news-releases/remedy-robotics-raises-62-million-series-b-to-bring-life-saving-cardiovascular-intervention-to-patients-everywhere-302939871.html">https://www.prnewswire.com/news-releases/remedy-robotics-raises-62-million-series-b-to-bring-life-saving-cardiovascular-intervention-to-patients-everywhere-302939871.html</a></p>
+<h3>2. [Viz.ai / Wolters Kluwer Health]：宣布战略合作，将 UpToDate Expert AI 集成入 Viz.ai One 平台</h3>
+<p>事件时间：稿件日期为 2026-11-16；公司官网新闻稿与 Business Wire 稿均标注该日，具体时分在本期未能从页面时戳独立核验，故记为“具体时间未披露（已核验日期，未核验时分）”。窗口起点为当日 08:01 EST，若实际发布时间早于此时，则应视为窗口前事件。首次公开日期：2026-11-16（时分未核验）。</p>
+<p>事件类型：商业化 / 产品合作（软件工作流集成）。未披露许可费、收入分成或其他对价，不能写成融资或并购。</p>
+<p>公司及产品：Viz.ai 为卒中及多专科 AI 识别与诊疗协同平台公司，产品为 Viz.ai One。Wolters Kluwer Health 将其临床决策工具 UpToDate Expert AI 接入上述平台。合作被双方称为“战略合作”，内容是在 Viz.ai 已协调的专科工作流中回答基于患者语境的临床问题。这不等于新的影像 AI 510(k) 或新适应证获准，也不等于正式验证了临床结局获益。</p>
+<p>核心事件：双方宣布，将把 UpToDate Expert AI 集成到 Viz.ai One，使专科医生可在现有工作流中提问并获得 UpToDate 的循证回答；公司称这是 UpToDate 首次进入 AI 驱动的诊疗协同工作流。Viz.ai 在稿中主张其系统已部署于 2,000 家美国医院、支持 50 余条 AI 诊疗路径，并与多家药企/器械公司合作——上述均为公司主张，本期未独立审计。财务条款、上线时间表、覆盖科室（是否首先用于卒中路径）均未披露。证据置信度：事件发生为高（公司官网与 Business Wire 一级稿）；对临床结局和收入影响的推断置信度低。窗口归属因时分未核验而存在边界不确定性。</p>
+<p>临床意义：该合作用于在已识别患者、已启动协同流程之后提供循证信息，并不自动等同于提高 LVO 识别率、缩短 DPT 或改善动脉瘤随访质量。是否减少治疗变异、是否改变神经介入决策，目前只有公司愿景陈述，没有同期临床试验结果。应严格区分为工作流层面的理论便利，而非已证实的救治获益。</p>
+<p>商业及VC/PE投资意义：【分析判断】对 Viz.ai 而言，这更像平台粘性和医院 IT 整合的延伸，有助于在多病种协同场景中绑定现有客户，但因未披露商业条款，不能推断增量 ARR、定价权或对医院采购的实质影响。对投资跟踪的意义主要是：卒中影像 AI 龙头继续向“识别 + 协同 + 循证内容”的平台化演进，而非本期出现新的监管壁垒或融资拐点。</p>
+<p>主要风险：合作为公告阶段，落地范围和医院采用速度未披露；可能面临信息安全、责任归属和与 EHR 深度整合的执行风险；若仅在会议（稿件提及 HLTH 2026 展位）期间发布而缺少部署里程碑，商业化影响可能有限。</p>
+<p>原始来源：
+- Viz.ai 官网新闻稿，日期 2026-11-16（时分未核验）：<a href="https://www.viz.ai/news/viz-ai-and-wolters-kluwer-partner-to-unite-patient-identification-care-coordination-and-uptodate-clinical-evidence-on-a-single-platform">https://www.viz.ai/news/viz-ai-and-wolters-kluwer-partner-to-unite-patient-identification-care-coordination-and-uptodate-clinical-evidence-on-a-single-platform</a>
+- Business Wire 同题稿：<a href="https://www.businesswire.com/news/home/20261116693879/en/Viz.ai-and-Wolters-Kluwer-Partner-to-Unite-Patient-Identification-Care-Coordination-and-UpToDate-Clinical-Evidence-on-a-Single-Platform">https://www.businesswire.com/news/home/20261116693879/en/Viz.ai-and-Wolters-Kluwer-Partner-to-Unite-Patient-Identification-Care-Coordination-and-UpToDate-Clinical-Evidence-on-a-Single-Platform</a></p>
+<h2>窗口前重大背景（不计入本期新事件）</h2>
+<p>以下事件首次公开时间早于本期窗口起点，但因本日为该日报首次执行、既往 7 日无已交付条目可对照，且事件与监测领域直接相关，故作背景完整记录，避免漏报。不将其计为“本期窗口内新事件”。</p>
+<h3>背景 A. [Medtronic / Contego Medical]：美敦力宣布拟以 3.80 亿美元收购 Contego Medical（另有未披露交割后或有付款）</h3>
+<p>事件时间：2026-11-16 06:45 ET（PR Newswire 时戳，EST，UTC-5）。首次公开日期：2026-11-16 06:45 ET。该时点早于本期窗口起点 2026-11-16 08:01 EST 约 76 分钟。交易状态：已宣布“有意收购 / 计划收购”，尚未完成；公司称预计于其财年第三季度交割，须满足惯常交割条件。不能写成已完成并购。本期检索未定位到美敦力就该交易提交的同日 Form 8-K，一级依据为公司新闻稿及 PR Newswire。</p>
+<p>事件类型：并购（已宣布、待交割）。</p>
+<p>公司及产品：收购方为 Medtronic plc（NYSE: MDT）。标的 Contego Medical, Inc. 为私营公司，产品包括 Neuroguard IEP 系统、Neuroguard IEP Direct 系统（经颈动脉入路的 TCAR-IEP）以及 Excipio 血栓清除装置（外周，非颅内取栓）。美敦力称将在 2025 年 1 月宣布的美国独家经销协议基础上深化合作。Neuroguard IEP Direct 的监管背景（均早于本期窗口，详见下条）：FDA 于 2026-11-04 批准 PMA 补充申请 P240009/S006（Panel Track），并于同日 510(k) cleared Neuroguard IEP Embolic Protection System（K260600）；公司于 2026-11-10 公告。不得把 11 月 4 日决定或 11 月 10 日公司公告写成今日新批准。</p>
+<p>核心事件：交易对价为 3.80 亿美元，另有“potential payments post-acquisition”，或有对价金额、触发条件和结构均未披露，不能自行加总或折现。公司主张：该交易对美敦力调整后 EPS 在 FY27 和 FY28 预计为轻微稀释，此后预计转为中性至增厚——此为公司前瞻表述，不是已实现财务结果。美敦力神经介入业务总裁 Linnea Burman 在稿中就降低卒中风险与颈动脉疾病治疗发表了评论，显示公司将此交易与神经介入/防卒中组合一并叙述；但组织归属上，稿中主引用的业务负责人是外周血管健康业务总裁 David Moeller。PERFORMANCE III 30 天结果被公司用来支持产品临床背景（见下，属既有研究数据，非今日新披露）。证据置信度：交易宣布和头条对价为高（公司一级稿）；或有对价、交割时点与协同效益为中低（前瞻、未完成）。</p>
+<p>临床意义：若交易最终完成，可能把已获 FDA PMA 补充批准的 TCAR-IEP 系统更紧密地纳入美敦力的渠道与培训体系，从而影响医院在 CEA、经股/经桡 CAS 与 TCAR 之间的设备选择。PERFORMANCE III 的零卒中等 30 天结果来自已发表研究，不是本期新数据；且该试验规模有限，Cleveland Clinic 对 JVS 论文的综述亦提示尚需登记研究验证可扩展性。已证实的是该器械已获得针对 Direct/TCAR-IEP 的 FDA PMA 补充批准；把 30 天单臂结果外推为长期优效或全面替代现有 TCAR 系统，属于过度推断。</p>
+<p>商业及VC/PE投资意义：【分析判断】在已有独家经销的前提下发起收购，符合“先分销、再收期权/标的”的器械整合路径，也说明美敦力将颈动脉血运重建视为可与神经介入防卒中叙事协同的资产。对 Contego 既有投资方（公司介绍中列出 Hatteras Venture Partners、U.S. Venture Partners、Lightstone Ventures、Amzak Health）而言，这是一次潜在退出，但因交易未交割、或有对价未披露，退出金额不能确定。竞争上需持续观察经颈路径其他参与者（包括已商业化的 TCAR 方案及 InspireMD 等颈动脉支架公司）的医院准入与培训网络，但本期不对竞品市场份额作无来源估算。后续关键指标是：交割是否按财年第三季度完成、或有对价细节是否在 SEC 文件中披露、以及美国入院与支付执行情况。</p>
+<p>主要风险：交易可能因交割条件未能满足而延迟或失败；或有付款使真实对价高于 3.80 亿美元，但幅度未知；整合、培训和与既有经销安排的衔接存在执行风险；PERFORMANCE III 之外的真实世界卒中/颅神经损伤发生率仍待更大规模数据；本期未检索到同日 8-K，公开披露完整度仍以新闻稿为限。</p>
+<p>原始来源：
+- 美敦力官网新闻稿，2026-11-16：<a href="https://news.medtronic.com/2026-11-16-Medtronic-to-acquire-Contego-Medical,-expanding-access-to-next-generation-carotid-therapies">https://news.medtronic.com/2026-11-16-Medtronic-to-acquire-Contego-Medical,-expanding-access-to-next-generation-carotid-therapies</a>
+- PR Newswire 同稿（时戳 2026-11-16 06:45 ET）：<a href="https://www.prnewswire.com/news-releases/medtronic-to-acquire-contego-medical-expanding-access-to-next-generation-carotid-therapies-302939849.html">https://www.prnewswire.com/news-releases/medtronic-to-acquire-contego-medical-expanding-access-to-next-generation-carotid-therapies-302939849.html</a>
+- 二级媒体（转述，非交易条款的一级依据）：MedTech Dive，2026-11-16，<a href="https://www.medtechdive.com/news/medtronic-to-buy-contego-medical-for-380m/874754/">https://www.medtechdive.com/news/medtronic-to-buy-contego-medical-for-380m/874754/</a></p>
+<h3>背景 B. Neuroguard IEP Direct 的 FDA 决定（为上述并购提供监管背景，非本期新批件）</h3>
+<p>FDA 决定日期：2026-11-04。公司首次公开公告：2026-11-10 08:00 ET（Contego / PRWeb）。
+- PMA 补充批准（Panel Track）：P240009/S006，产品名在 FDA 记录中为 Neuroguard IEP Direct 相关的 3-in-1 颈动脉支架及后扩张球囊整合栓塞保护系统，与 Neuroguard IEP Embolic Protection System 联合使用；决定日 2026-11-04。这是原 PMA P240009（原批准日 2024-10-11，经股/经桡等既有适应证）的 Panel Track 补充，不是全新独立 PMA 编号，也不是 510(k) clearance。FDA 记录：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240009S006">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240009S006</a>
+- 同期 510(k) clearance：K260600，Neuroguard IEP Embolic Protection System，决定日 2026-11-04，结论 Substantial Equivalence。openFDA/数据库记录已核验。FDA 查询页：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260600">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K260600</a></p>
+<p>PERFORMANCE III（既有研究，非本期首次披露）：Cleveland Clinic 对已发表 JVS 论文的综述（2026-07-08）称，共入组 178 例（26 个美国中心及 1 个法国中心），其中导入组 32 例、关键队列 146 例；在完成 30 天随访的 145 例 ITT 分析中，主要复合终点（卒中、心肌梗死或死亡）发生 1 例（约 0.7%，95% CI 0.02%–3.78%），为术后 18 天心脏性死亡，被裁定不太可能与操作相关且与器械无关；无卒中、无神经源性死亡。方案分析 144 例复合终点为 0%。公司 2026-11-10 公告引述 ITT 主要不良事件 0.69%、方案分析 0%，以及 0 卒中、0 心肌梗死、0 颅神经损伤、0 神经源性死亡、0 支架内血栓。本期未能打开 JVS 全文（站点返回 403），上述数字分别来自 Cleveland Clinic 综述和公司公告，不是对论文全文的逐页复核。JVS 条目：<a href="https://www.jvascsurg.org/article/S0741-5214(26)01170-5/fulltext">https://www.jvascsurg.org/article/S0741-5214(26)01170-5/fulltext</a> ；Cleveland Clinic 综述：<a href="https://consultqd.clevelandclinic.org/dual-neuroprotection-tcar-approach-performance-iii-trial">https://consultqd.clevelandclinic.org/dual-neuroprotection-tcar-approach-performance-iii-trial</a> ；公司 2026-11-10 公告：<a href="https://www.prweb.com/releases/contego-medical-receives-fda-approval-for-neuroguard-iep-direct-system-for-tcar-iep-302934443.html">https://www.prweb.com/releases/contego-medical-receives-fda-approval-for-neuroguard-iep-direct-system-for-tcar-iep-302934443.html</a></p>
+<h3>背景 C. [InspireMD]：2026-11-13 已公告定价的 3,750 万美元公开发行，交割并未在本期得到独立确认</h3>
+<p>2026-11-13，InspireMD（Nasdaq: NSPR，CGuard/CGuard Prime 颈动脉支架）宣布已定价承销公开发行，并签署承销协议；公司及 8-K 称预计于 2026-11-16 或前后交割，取决于惯常条件。8-K 于 2026-11-16 提交，但披露的是 11 月 13 日定价/协议，文中仍写“expected to close on or about November 16, 2026”，并未确认已经交割。条款（8-K）：发行 7,342,308 股普通股，以及可购买最多 50,350,000 股的预融资权证，并附带可购买最多 43,269,231 股的 Series L 普通权证（占股份与预融资权证合计的 75%）；每股普通股连同普通权证的合并公开发行价为 0.65 美元，预融资权证连同普通权证为 0.6499 美元；承销折扣 6.0%；公司估计募集总额约 3,750 万美元（若超额配售权全部行使则约 4,310 万美元），未扣除费用，且不包括权证行权所得；承销商有 30 天超额配售权。定价与协议发生在窗口前；本期未检索到单独的“已交割”新闻稿或交割 8-K，因此不能把本次融资写成“已于 11 月 16 日完成”。另：公司稿件风险因素中提及的 CGuard Prime 135 cm 输送系统美国自愿召回，根据既有记录始于 2026-05-01，属旧事件，不纳入本期。</p>
+<p>原始来源：
+- 定价新闻稿，2026-11-13：<a href="https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-pricing-375-million-public-offering">https://investors.inspiremd.com/news-releases/news-release-details/inspiremd-announces-pricing-375-million-public-offering</a>
+- Form 8-K，最早事件日 2026-11-13，提交日 2026-11-16：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226051997/0001493152-26-051997.txt">https://www.sec.gov/Archives/edgar/data/1433607/000149315226051997/0001493152-26-051997.txt</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：已查询 openFDA 的 510(k) 与 PMA 接口。该接口在本期可检索到的最近决定日均为 2026-11-08，因此不能用“openFDA 在 11-16/11-17 无记录”来断言这两日一定没有批件，只说明数据库存在约 9 日滞后。结合新闻检索与 accessdata 个别记录，窗口内未核实到符合筛选标准的新的神经介入/卒中影像 AI/机器人 510(k)、De Novo 或 PMA/PMA 补充批准。窗口前已核实：P240009/S006（2026-11-04）及 K260600（2026-11-04），见背景 B。未在本期打开 FDA“Devices Cleared”逐日完整人工清单（若该页可得到更新记录，仍可能补充 openFDA 滞后区间）。未检索到窗口内相关 De Novo 或 Breakthrough Device Designation 的一级公告。</li>
+<li>突破性器械认定：已做新闻检索，窗口内未核实到监测范围内新的 Breakthrough Device Designation；不能排除未公开或未检索到的认定。</li>
+<li>卒中影像 AI：窗口内见上述 Viz.ai–Wolters Kluwer 合作（时分未核验）。Avicenna.AI / Bracco 的 UPTUNITY | Aneurysm（CINA-Aneurysm K262062、CINA-Aneurysm+ K262147）FDA 决定日分别为 2026-10-20 与 2026-10-19，公司约于 2026-11-13 公告，均早于本期窗口，11 月 16 日前后仅见转载，不作为新事件。RapidAI、Aidoc、Brainomix 等主要以关键词检索核验，未逐一打开全部 IR 页面做穷尽浏览；检索未发现这些公司在窗口内可核实的重大监管/融资/并购公告，但不能把“未逐页打开 IR”写成“已确认无新闻”。</li>
+<li>机械取栓 / 导管 / 血流导向装置：窗口内未核实到 Stryker Neurovascular、Penumbra、Terumo Neuro / MicroVention、Balt、Route 92 Medical 的重大监管、融资或上市公告（同样以检索为主，非全部 IR 穷尽）。美敦力—Contego 见窗口前背景。ClinicalTrials.gov 检索到 Imperative Care 赞助的观察性研究 NCT07491952（Zoom System、ADAPT 2.0 / CDAT，状态 RECRUITING，首次发布 2026-03-25，最近更新日期 2026-11-16，计划入组约 750 例，尚无结果），本期未能核验该更新是否为实质性状态变化，故不作为确定新事件。</li>
+<li>神经介入机器人：窗口内见 Remedy Robotics B 轮。XCath、Robocath、Stereotaxis 在窗口内未核实到新的重大监管或融资公告；其既有 TAP、远程操作或冠脉真人研究等进展属更早日期。</li>
+<li>关键临床试验：除上述 NCT07491952 日常更新性质待核验外，ClinicalTrials.gov API 以 2026-11-16 至 2026-11-17 最近更新日期检索到多条记录，但首批结果多为药物、心电生理、学术登记或与器械产业无直接关系的条目，未发现可确认的关键性试验完成、结果首次公布或终止等重大状态变化。该 API 查询不是对全部神经介入试验的穷尽人工审阅。</li>
+<li>融资并购：窗口内已核实 Remedy B 轮；美敦力—Contego 为窗口前已宣布、待交割并购。InspireMD 发行见背景 C，交割未确认。未核实到其他监测公司在窗口内完成的重大并购或 IPO。</li>
+<li>范围外提示（避免误收）：检索见到 Bayer 的 Factor XIa 抑制剂 asundexian（Sunharbo）于 2026-11-09 获得 FDA 药物批准，用于特定高风险成人卒中预防。该事件既早于窗口，也不属于本刊器械/AI/机器人监测范围，仅作排除说明。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>【分析判断，不作为确定收益承诺】美敦力宣布收购 Contego，表明其将 TCAR-IEP 与防卒中组合视为可协同资产，但交易尚未交割、或有对价未披露，下一步应关注交割时点与入院执行，不宜把交易金额或 PERFORMANCE III 单臂 30 天数据外推为收入。Remedy 的 B 轮显示远程/自主神经介入仍能获得资本，但产品尚未获任何上市许可，关键性试验仍为计划，价值验证取决于试验启动、终点和监管路径。Viz.ai 的内容合作可增强平台粘性，财务影响未披露，不宜据此上调收入预期。</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>本期为“神经介入AI与MedTech产业日报”首次执行。工作区与可检索记忆中未找到过去 7 日已交付的本系列日报或去重表，因此无法完成与既有日报条目的交叉去重；仅能依据本期检索到的首次公开日期判断是否落入窗口。不声称已完成无法验证的 7 日去重。</li>
+<li>不得把窗口前事件计为今日新事件。美敦力—Contego、Neuroguard FDA 决定/公司公告、InspireMD 定价均已按此处理。</li>
+<li>术语已核对：拟收购 ≠ 已完成交割；PMA 补充批准（P240009/S006，Panel Track）≠ 新独立 PMA，更 ≠ 510(k)；K260600 为 510(k) clearance；Breakthrough 本期未核实到新认定；IDE/试验登记 ≠ 上市许可；计划中的关键性试验 ≠ 已出结果；产品演示或会议展位 ≠ 正式商业上市。</li>
+<li>数字与链接均来自上述已打开的一级或标明的二级来源。融资估值、或有对价、PERFORMANCE III 全文中的未核字段，凡未披露或未能打开原文者，均未编造。</li>
+<li>检索限制：openFDA 决策日滞后至 2026-11-08；部分行业媒体首页未逐篇打开，主要以关键词检索 + 一级来源核验；Business Wire 页面时戳抓取失败，Viz.ai 稿时分未独立核验；JVS 全文 403；未声称已完成全部公司 IR 穷尽巡检。</li>
+</ul>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>
