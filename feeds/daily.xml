@@ -5,9 +5,84 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:10:02 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:06:50 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-02）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-02</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时最值得先看的，不是又一份上市批件，而是迈阿密的神经介入机器人公司 NAVIGANTIS 宣布：FDA 已批准其 VASCO 血管内机器人系统的 IDE，从而可以启动美国关键性试验 CATALYST。这不是把机器人卖进导管室的许可，试验比较的也是机器人辅助脑血管造影和传统手工造影，公司预计 2027 年一季度开始入组。对关注血管内手术机器人和远程取栓愿景的读者，这是证据链从境外探索性病例走向美国随机关键性试验的一步；但不能把它读成“机器人已获准做取栓”，更不能读成已经获准上市。
+
+同期，波士顿科学完成了此前已定价的 30 亿美元及 42.5 亿欧元优先票据发行，净筹资分别约 29.7 亿美元和 42.1 亿欧元，计划用于支付尚未交割的 Penumbra 收购现金对价。票据已经发行完毕，并不等于并购已经完成。
+
+建议先读：下面的 IDE 概念，以及第1条 NAVIGANTIS。读完后再看第2条，核对“融资已完成”和“收购已完成”不是同一件事。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-02<br>
+执行时间：2026-12-02 07:57（America/New_York，EST，UTC-5）；对应 2026-12-02 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-01 07:57 至 2026-12-02 07:57（America/New_York，EST，UTC-5）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时最值得先看的，不是又一份上市批件，而是迈阿密的神经介入机器人公司 NAVIGANTIS 宣布：FDA 已批准其 VASCO 血管内机器人系统的 IDE，从而可以启动美国关键性试验 CATALYST。这不是把机器人卖进导管室的许可，试验比较的也是机器人辅助脑血管造影和传统手工造影，公司预计 2027 年一季度开始入组。对关注血管内手术机器人和远程取栓愿景的读者，这是证据链从境外探索性病例走向美国随机关键性试验的一步；但不能把它读成“机器人已获准做取栓”，更不能读成已经获准上市。</p>
+<p>同期，波士顿科学完成了此前已定价的 30 亿美元及 42.5 亿欧元优先票据发行，净筹资分别约 29.7 亿美元和 42.1 亿欧元，计划用于支付尚未交割的 Penumbra 收购现金对价。票据已经发行完毕，并不等于并购已经完成。</p>
+<p>建议先读：下面的 IDE 概念，以及第1条 NAVIGANTIS。读完后再看第2条，核对“融资已完成”和“收购已完成”不是同一件事。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>IDE（Investigational Device Exemption，研究用器械豁免）获准，不等于产品获准上市。</strong> IDE 只允许在符合方案的临床试验里使用尚未上市的器械；CATALYST 若顺利入组，也只是在为以后的上市申报准备证据。公司在稿件中写明 VASCO 仍为研究用器械、不得销售。还要再分清两层适应证：这次关键性试验的对照场景是脑血管造影，不是机械取栓，也不是远程手术；把“获准做美国关键性试验”说成“已获准用于卒中取栓或远程治疗”，是把研究许可、适应证范围和公司愿景叠在了一起。</p>
+<h2>重要动态</h2>
+<h3>1. [NAVIGANTIS]：FDA 批准 VASCO 血管内机器人系统关键性试验 CATALYST 的 IDE；不是上市许可</h3>
+<p>事件时间：公司通过 BusinessWire 发布的公告，经 Morningstar 转载页标注为 2026-12-01 16:30（该页写作 “Dec 1, 2026, 4:30:00 PM”，未另标时区；按美国 BusinessWire 电稿惯例记为 ET，即 16:30 EST，UTC-5），落在本期监测区间内。首次公开日期：2026-12-01。FDA 对 IDE 申请的决定日期、决定文书和 IDE 编号在该公告中均未披露；本期未能从 FDA 公共数据库核验到对应批件原文。公司官网本期打开后可见产品介绍和“研究用、不得销售”声明，但未见同步挂出同一篇 CATALYST 新闻稿。</p>
+<p>事件类型：临床试验 / FDA 监管（IDE 研究许可）。这不是 510(k) clearance，不是 De Novo authorization，也不是 PMA approval 或 Breakthrough Device Designation。</p>
+<p>公司及产品：NAVIGANTIS, Inc.，官网自称总部位于迈阿密（页面显示地址为 801 Brickell Avenue, Suite 1600, Miami, FL 33131）。产品名为 VASCO Endovascular Robotic System（血管内机器人系统）。公司官网将其定位为神经血管介入机器人，并写有远程协助、医师在射线野外操作、以及“shared-autonomy”（共享自主）辅助导航等研发方向；同时明确：VASCO 是研究用器械，安全性和有效性尚未确立，不可商业销售。CATALYST 公告中的试验场景是机器人辅助脑血管造影，不是已获准的取栓或远程手术适应证。</p>
+<p>核心事件：NAVIGANTIS 宣布，FDA 已批准其就 CATALYST 提交的 IDE 申请。按公司公告，CATALYST 是一项前瞻性、随机、对照、多中心研究，比较使用 VASCO 系统进行机器人辅助脑血管造影，与传统手工脑血管造影。公司预计 2027 年第一季度开始入组，并称该试验旨在为“首份美国上市申报”准备临床证据。样本量、中心数量、主要终点、对照细节和统计假设在该公告中均未披露。ClinicalTrials.gov 本期检索未找到名为 CATALYST 或与该关键性试验对应的新登记记录。与此相关、但属于更早背景的是：公司已有一项境外探索性试验 NCT06752096（标题为 Robot-Assisted Neurovascular Intervention），申办方为 Navigantis Inc.，合作方登记为 Severance Hospital, Yonsei University College of Medicine；状态仍为 RECRUITING；实际开始日期 2024-12-27；估计入组 10 例；主要终点为 Vasco 系统将导管或其他器械成功送达目标血管的成功率；干预包括机器人辅助脑血管造影、脑膜瘤栓塞和机械取栓。该记录的首次公布日期为 2024-12-30，最近一次 LastUpdatePostDate 为 2026-01-16，均远早于本期，不能当作本期新结果。公司稿中有一句自我定位：“VASCO is the first neurovascular robotic system approved to begin a U.S. pivotal clinical study.” 这是公司主张，本期未对所有竞争产品的 IDE/关键性试验状态做穷尽核对，不能写成已独立证实的行业第一。证据置信度：公告本身有 BusinessWire 电稿及 Morningstar 全文转载支持，对“公司宣布 FDA 已批准该 IDE、试验设计为随机对照多中心脑血管造影比较、预计 2027 年一季度入组、产品仍不可销售”置信度较高；FDA 决定日与 IDE 编号缺乏一级批件，只能标为未披露；关于“美国首个进入关键性试验的神经介入机器人”的表述，应视为公司主张而非已核实事实。</p>
+<p>临床意义：已核实的，是美国监管路径上的研究许可，而不是对操作安全、造影质量、辐射暴露、手术时间或患者结局的已证实获益。CATALYST 若按公告启动，将第一次在美国以随机对照方式检验机器人辅助造影能否作为后续上市申报的证据基础；在主要终点和样本量公布前，不能预判优效、非劣效或仅安全性/可行性。把远期的远程取栓能力写成这次 IDE 已经覆盖的适应证，没有公告支持——主席 Maurice R. Ferré 的评论是把造影套件中的机器人平台，当作“把专家血管内治疗送到患者身边”的基础，这是公司愿景，不是本期试验将直接验证的终点。对华山神外的操作场景而言，现阶段的意义是关注美国神经介入机器人是否开始进入可随机对照的临床证据阶段，而不是改变当前取栓或动脉瘤治疗的常规路径。</p>
+<p>商业及VC/PE投资意义：（分析判断，不构成确定收益承诺。）神经介入机器人的投资叙事，长期往往落在人手不足、辐射防护和远程卒中救治；但可投资的近端里程碑，首先是能否在美国合法开展关键性试验，以及试验适应证是否足够接近未来的收费场景。CATALYST 选择脑血管造影而不是直接做取栓关键性试验，更像是先证明平台在神经血管路径上的可控性和安全性，再谈更复杂的治疗适应证。这降低了单次试验的操作复杂度，也可能拉长从“能做造影”到“能规模化治疗并进入医院采购”的时间。本期公告未披露融资金额、估值、商业条款或上市路径（510(k) / De Novo / PMA 均未写明），因此不应推断市场规模或收入。竞争格局上，监测范围内仍有 Remedy Robotics、XCath、以及 Stereotaxis 收购 Robocath 后的平台等参与者，不能仅凭公司“第一”的表述判断它已经建立监管或临床壁垒。后续更值得跟踪的，是 CATALYST 是否出现可核验的 ClinicalTrials.gov 登记（样本量、终点和中心名单）、首例美国入组时间，以及公司是否就后续治疗适应证另提 IDE。</p>
+<p>主要风险：IDE 不是上市许可，VASCO 目前不可销售；关键性试验尚未开始入组，预计窗口在 2027 年一季度，存在推迟可能；样本量、主要终点和中心名单未披露，试验能否支持“首份美国上市申报”尚不确定；试验适应证是造影，不能外推取栓、栓塞或远程手术的有效性；公司“美国首个关键性试验”的主张未经独立穷尽核验；FDA 决定日和 IDE 编号未公开，后续若出现补充限制或方案修改，以批件为准；早期机器人公司通常面临现金消耗、融资稀释和医院采购验证周期，但本期未披露财务数据，不作确定推断。</p>
+<p>原始来源：
+- Morningstar 转载的 BusinessWire 公司公告（页面标注 2026-12-01 16:30，未另标时区；按 ET 记录）：<a href="https://www.morningstar.com/news/business-wire/20261201083718/navigantis-receives-fda-approval-of-investigational-device-exemption-for-catalyst-pivotal-trial-of-the-vasco-endovascular-robotic-system">https://www.morningstar.com/news/business-wire/20261201083718/navigantis-receives-fda-approval-of-investigational-device-exemption-for-catalyst-pivotal-trial-of-the-vasco-endovascular-robotic-system</a>
+- 同一电稿的 BusinessWire 原始链接（本期直接抓取返回 403，正文改以上述转载页核对）：<a href="https://www.businesswire.com/news/home/20261201083718/en/NAVIGANTIS-Receives-FDA-Approval-of-Investigational-Device-Exemption-for-CATALYST-Pivotal-Trial-of-the-VASCO-Endovascular-Robotic-System">https://www.businesswire.com/news/home/20261201083718/en/NAVIGANTIS-Receives-FDA-Approval-of-Investigational-Device-Exemption-for-CATALYST-Pivotal-Trial-of-the-VASCO-Endovascular-Robotic-System</a>
+- 公司官网产品与研究用声明（本期打开，具体更新时分未披露）：<a href="https://www.navigantis.co/">https://www.navigantis.co/</a>
+- 探索性试验 NCT06752096（首次公布 2024-12-30，最近更新公布 2026-01-16）：<a href="https://clinicaltrials.gov/study/NCT06752096">https://clinicaltrials.gov/study/NCT06752096</a></p>
+<h3>2. [Boston Scientific]：已完成此前宣布的 30 亿美元及 42.5 亿欧元优先票据发行，为尚未交割的 Penumbra 收购筹集现金对价</h3>
+<p>事件时间：Form 8-K 载明最早事件日为 2026-12-01；SEC <code>acceptanceDateTime</code> 为 2026-12-01T21:18:57.000Z，即 2026-12-01 16:18:57 EST（UTC-5），落在本期窗口内。公司新闻稿日期为 2026-12-01，新闻室列表未披露具体时分；8-K 将新闻稿列为 Exhibit 99.1，日期同样为 2026-12-01，具体发布时间未披露。首次公开日期：2026-12-01（完成交割本身）；定价和“预计于 2026-12-01 或前后交割”已在 2026-11-19 及随后几期日报中记录，不作为新的发行计划。</p>
+<p>事件类型：融资（已完成的已登记优先票据发行交割）。这不是新的股权融资，不是 IPO，也不是 Penumbra 并购交割。</p>
+<p>公司及产品：Boston Scientific Corporation（NYSE: BSX）。欧元票据发行人为其间接全资融资子公司 American Medical Systems Europe B.V.（AMS Europe），由母公司提供全额无条件担保。拟收购标的仍为 Penumbra, Inc.；并购协议日期为 2026-01-14，本期 Penumbra 方面未出现新的交割 8-K。</p>
+<p>核心事件：2026-12-01，公司完成此前已宣布的美元票据发行，本金合计 <strong>30 亿美元</strong>，具体为：10 亿美元 5.375% 优先票据（2029 年到期）、7.5 亿美元 5.500%（2031）、7.5 亿美元 5.750%（2033）、5 亿美元 5.875%（2036）。同日，AMS Europe 完成本金合计 <strong>42.5 亿欧元</strong> 的欧元优先票据发行，具体为：5 亿欧元浮动利率票据（2028 年到期）、5 亿欧元 3.875%（2028）、7.5 亿欧元 4.125%（2030）、7.5 亿欧元 4.500%（2034）、10 亿欧元 4.750%（2038）、7.5 亿欧元 5.125%（2046）。上述票据依据已有 Form S-3 货架注册（File No. 333-285032）发行。扣除承销折扣和公司估计的发行费用后，净筹资分别约为 <strong>29.7 亿美元</strong> 和 <strong>42.1 亿欧元</strong>。公司打算将净筹资金额，连同短期借款和/或信贷协议借款及账面现金，用于支付此前宣布的 Penumbra 收购现金对价及相关费用；若有剩余，则用于一般公司用途。8-K 写明：本次发行<strong>不以</strong> Penumbra 收购完成为前提，若收购完成，将发生在本次票据交割之后。同时设有特殊强制赎回安排：若收购未能在 2027-01-14（可按并购协议延至不晚于 2028-01-14）或此后按协议延长的 Outside Date 再加五个工作日之前完成，或公司/AMS Europe 通知受托人将不再推进该收购，则除浮动利率票据外，美元及欧元各系列须按本金的 101% 加截至赎回日（不含该日）的应计未付利息赎回。证据置信度：8-K 为一级来源，金额、结构、净筹资约数、资金用途和强制赎回条款置信度高。Penumbra 收购仍未完成，这是已核实的“未完成”状态，而不是对交割日的预测。</p>
+<p>临床意义：本次事件本身不改变取栓、抽吸或神经介入耗材的适应证或操作路径。其意义在于为波士顿科学收购 Penumbra 准备现金，而不是新的产品获批或临床结果。</p>
+<p>商业及VC/PE投资意义：（分析判断，不构成确定收益承诺。）对跟踪该笔交易的读者，今天可以确认的变化是：用于支付现金对价的债券融资，已经从“已定价、预计交割”变成“已完成交割并完成 8-K 披露”。交易本身仍取决于后续交割条件，且存在若收购未完成则多数系列须溢价赎回的约束。净筹资是约数，8-K 未在此披露 Penumbra 的企业价值、现金对价精确金额或换股比例，不应从本次发行规模反推估值。对神经介入器械竞争格局而言，在收购完成前，Penumbra 仍是独立上市公司；把今天的票据交割写成“波士顿科学已经买下 Penumbra”，与文件不符。后续仍应看有没有真正的交割 8-K 或双方完成公告，而不是把融资完成日当成并购完成日。</p>
+<p>主要风险：并购仍可能延迟、放弃或按协议延期，届时（浮动利率票据除外）可能触发 101% 特殊强制赎回；发行不以收购完成为条件，因此融资完成不能消除交割风险；本期未披露新的协同、整合或反垄断进展；利率、负债水平和后续再融资条件需结合完整财务报表理解，8-K 未在此给出新的盈利预测。</p>
+<p>原始来源：
+- Boston Scientific Form 8-K（最早事件日 2026-12-01；SEC 接收时间 2026-12-01 16:18:57 EST）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/bsx-20261201.htm">https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/bsx-20261201.htm</a>
+- 同一申报的完整提交文本（含 Exhibit 99.1 新闻稿）：<a href="https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079.txt">https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079.txt</a>
+- 公司新闻室稿（日期 2026-12-01，具体时分未披露）：<a href="https://news.bostonscientific.com/2026-12-01-Boston-Scientific-announces-completion-of-3-billion-and-EUR4-25-billion-offerings-of-senior-notes">https://news.bostonscientific.com/2026-12-01-Boston-Scientific-announces-completion-of-3-billion-and-EUR4-25-billion-offerings-of-senior-notes</a></p>
+<p>本期无符合筛选标准的其他新主条目。以下仅作背景或监测说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：CGI / HUS / Planmeca 的头颅 CT 脑出血 AI 已获欧盟 MDR IIb 类认证，但公司一级公告早于本期窗口</h3>
+<p>CGI 公司稿和 PR Newswire 均标注为 2026-11-24 06:30 ET，产品为 CGI AI Head Analysis，用于在头颅 CT 上辅助检测非创伤性、自发性颅内出血（ICH），认证类型为欧盟 MDR IIb 类，不是 FDA 510(k) 或 De Novo。NeuroNews 于 2026-12-01 18:10:20 +0000（13:10:20 EST，落在本期窗口）作转载，这是对已有公司公告的二次报道，不是新的认证决定。该条未出现在 2026-11-24 或 11-25 已交付日报的主条目中；按去重规则，原始事件与首次公开均早于本期 24 小时窗口，仅作补记背景，不计入今日新事件。该认证本身也不是美国上市许可。</p>
+<p>原始来源：
+- CGI 公司稿（文首标注 HELSINKI, Finland, November 24, 2026）：<a href="https://www.cgi.com/en/cgi-hus-ai-solution-earns-eu-mdr-certification">https://www.cgi.com/en/cgi-hus-ai-solution-earns-eu-mdr-certification</a>
+- PR Newswire（2026-11-24 06:30 ET）：<a href="https://www.prnewswire.com/news-releases/cgi-and-huss-ai-solution-certified-as-eu-mdr-medical-device-for-brain-hemorrhage-detection-302948683.html">https://www.prnewswire.com/news-releases/cgi-and-huss-ai-solution-certified-as-eu-mdr-medical-device-for-brain-hemorrhage-detection-302948683.html</a>
+- NeuroNews 转载（2026-12-01 18:10:20 +0000）：<a href="https://neuronewsinternational.com/new-ai-driven-solution-gains-eu-mdr-certification-for-brain-haemorrhage-detection/">https://neuronewsinternational.com/new-ai-driven-solution-gains-eu-mdr-certification-for-brain-haemorrhage-detection/</a></p>
+<h3>窗口内非主条目：Vall d'Hebron 登记 EASY-TREAT LATE（NCT07965698），属学术单臂药物试验登记，不是器械或公司产品的关键结果</h3>
+<p>ClinicalTrials.gov 的 StudyFirstPostDate 为 2026-12-01（类型 ACTUAL，具体时分未披露）；首次提交和 QC 日期为 2026-11-23。研究为尚未招募的 II 期单臂试验，估计入组 50 例，申办方为 Hospital Universitari Vall d'Hebron Research Institute。干预是发病 4.5–24 小时或发病时间不明的缺血性卒中患者接受静脉阿替普酶；入组筛选用 AI 辅助非增强 CT 评估梗死体积（登记中写明 Methinks®），核心体积 ≤35 mL 才给溶栓。主要终点为 7 天和 90 天死亡，以及约 24 小时症状性颅内出血。登记不等于结果，也不是 Methinks 的新监管决定或关键性器械试验披露，故不作为本期主事件。</p>
+<p>原始来源：<a href="https://clinicaltrials.gov/study/NCT07965698">https://clinicaltrials.gov/study/NCT07965698</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：已下载并核验官方可下载数据包。<code>pmnlstmn.zip</code> / <code>pmn96cur.zip</code> 的 HTTP Last-Modified 仍为 2026-11-30 10:13:12 / 10:13:11 GMT，最大决定日仍为 <strong>2026-11-29</strong>；<code>pma.zip</code> Last-Modified 仍为 2026-11-30 10:13:06 GMT，最大决定日仍为 <strong>2026-11-27</strong>。在这些已更新至上述日期的文件中，未见本期窗口内的新决定，也未见 11-23 以来符合监测范围的重大神经介入或卒中影像 AI 新决定（文件中可见的相关历史条目，如 iSchemaView Rapid Aortic Dissection 的 K262882、Contego Neuroguard 的 P240009/S010 制造变更等，均早于本期且已在既有日报中处理或超出核心范围）。未能完成对 FDA 在线日期范围检索表的逐日查询；De Novo 检索页已打开但未完成日期范围检索；CDRH 新批件页和 Breakthrough 介绍页本期返回 401，Early Alerts 页返回 404。因此：<strong>不能</strong>把 2026-11-30 至 2026-12-02 尚未进入官方摘录的决定写成“已确认不存在”，也不能声称本期已完成 Breakthrough 认定的穷尽检索。</li>
+<li>突破性器械认定：未能完成实时核验。</li>
+<li>卒中影像 AI：窗口内未见监测核心公司（Viz.ai、RapidAI、Avicenna.AI、Aidoc、Brainomix）的新的已核实 FDA 决定、融资或关键结果首次披露。已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页，未见可确认为窗口内的一级新公告；Avicenna 尝试打开的新闻路径返回 404，不能写成“已确认无稿”。GE HealthCare / Icometrix 就其 Icobrain MR 平台向 FDA 提交两项新的 510(k)（多发性硬化和脑肿瘤方向），NeuroNews 时间为 2026-12-02 09:21:04 +0000（04:21:04 EST，在窗口内），但这是提交而非 clearance，且不属于神经介入或卒中分诊核心范围，仅作监测记录。CGI 脑出血 AI 见上方背景。</li>
+<li>机械取栓 / 导管 / 血流导向装置 / 液体栓塞：已打开 Penumbra 新闻与投资者页、Medtronic 新闻页、Stryker 新闻页、Boston Scientific 新闻页、Route 92、Imperative Care、Remedy 页面。除上述波士顿科学票据完成公告外，未见窗口内可核验的取栓支架、抽吸导管、血流导向装置或液体栓塞的新的已完成监管决定、首发关键结果或重大全面上市。Terumo Neuro 新闻路径本期返回 404，InspireMD 投资者新闻页返回 403，不能把这两家写成“已确认无新稿”。上期主事件 PHIL 美国有限上市不在此重复。</li>
+<li>神经介入机器人：窗口内主事件即上述 NAVIGANTIS IDE。已打开 XCath 首页、Robocath 新闻页、Remedy Robotics 首页和 Stereotaxis 新闻页，未见可确认为窗口内的其他重大新公告。公司官网显示 VASCO 仍为研究用器械。CATALYST 尚未出现在 ClinicalTrials.gov。Stereotaxis 的 submissions API 本期所用 CIK 无效，不能把“无新 8-K”写成已完成的申报检索结论。Microbot Medical 于 2026-12-01 17:30:07 EST 提交 Form S-3，属货架注册文件；该公司主线为外周介入机器人，不作为本刊神经介入主事件。</li>
+<li>关键临床试验：ClinicalTrials.gov v2 API 可用。使用 <code>AREA[字段]RANGE[日期,日期]</code> 语法：LastUpdatePostDate 在 2026-12-01 至 2026-12-02 共 77 条（返回前 50 条已浏览）；StudyFirstPostDate 同期 totalCount 为 202（返回 100 条并按关键词筛选）；ResultsFirstPostDate 在 2026-11-30 至 2026-12-02 共 41 条，已列表核对应范围条目，未见取栓、动脉瘤、液体栓塞或神经介入机器人的关键结果模块首次披露。需要标明的方法学限制是：直接用 <code>filter.advanced=字段:单日</code> 的计数查询本期全部返回 0，与 RANGE 查询矛盾，故不以单日精确计数作为“当日零更新”的依据；12-02 当天字段在 07:57 EST 执行时也可能尚未回补。与监测范围最接近的新登记是上述 EASY-TREAT LATE，不作为主事件。本期未见 CATALYST 的登记。</li>
+<li>融资并购：已用 SEC submissions API 核验 Boston Scientific、Penumbra、Medtronic plc、Stryker、InspireMD。窗口内与本刊相关的已完成融资事件，即上述波士顿科学票据交割 8-K。Penumbra 在 2026-11-20 之后至本期执行时没有新的 Form 8-K，收购仍未完成。Medtronic 最近仍为 2026-11-24 的财报 8-K，Contego 交易仍为已宣布意图、未完成交割。Stryker 在 2026-12-01 有 Form 144（内部人拟出售报告），不是公司层面的重大股权融资。InspireMD 最近 8-K 仍为 2026-11-20。Medtronic 新闻页可见 2026-12-01 条目，标题为建议股东拒绝 New York Stock and Bond LLC 的低于市价 mini-tender offer，属一般公司事务，与神经介入产品或本次监测主线无关。EFTS 全文检索本期 GET 查询因参数构造失败，不能作为已完成的全市场 8-K 扫描。</li>
+<li>召回：openFDA device/recall 的 <code>last_updated</code> 仍为 <strong>2026-11-28</strong>（与上期相同）。按公布日降序，可见较新条目包括 2026-11-25 的 GE CT 系统及 Medline 病床、Arrow 外周/中心导管等，均不在本期窗口，且不是神经介入专用器械的重大新召回。openFDA 的 510(k)/PMA <code>last_updated</code> 仍为 2026-11-23，新于该日的决定应以上述官方摘录文件为准。官方召回可下载文件本期未重新确认。因召回库更新日只到 11-28，不能把 11-29 至 12-02 写成“已完整确认无新的神经介入召回”。</li>
+<li>行业媒体：已打开 NeuroNews 首页、最新列表和 RSS。窗口内相关新条目为 CGI 脑出血 AI 转载（2026-12-01 18:10:20 +0000）以及范围外的 Icobrain MR 提交报道（2026-12-02 09:21:04 +0000）；PHIL 和 Philips Novion 已在上期处理。Vascular News RSS 最新条目仍停在 2026-11-27，未见窗口内新的神经介入主稿。Endovascular Today 本期返回 403，MedTech Dive 返回 403，MassDevice 页面过小且为 403，Fierce Medtech 返回 500，PR Newswire 健康列表路径返回 404，故这些来源不能写成“已确认无稿”。NAVIGANTIS 的二级报道可见 Medical Device Network 日期为 2026-12-02 的转写，具体时分未披露，主证据仍以上述 BusinessWire 转载为准。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（分析判断，不构成确定收益承诺。）今天并行的两条线，其实是两类完全不同的“完成”。一条是早期神经介入机器人拿到了进入美国随机关键性试验的门票，但门票上写的是造影、不是取栓，更不是已经可以销售；投资上更应跟踪 CATALYST 会不会尽快出现可核验的登记信息、入组是否按 2027 年一季度启动，以及“美国第一”这种自我定位有没有被后续批件或竞争产品证伪。另一条是大公司把为收购准备的债券真正发行完毕，金额清楚、用途清楚，但 Penumbra 和 Contego 两笔交易都还停在“已宣布、未交割”。后续最值得核对的指标很具体：CATALYST 的 ClinicalTrials.gov 记录（样本量、终点、中心），以及波士顿科学或 Penumbra 是否出现真正的交割 8-K——而不是把预计日、融资日和交割日继续混用。</p>
+<h2>读完可自问</h2>
+<p>如果有人把今天的新闻概括成“FDA 批准了第一台可做远程取栓的神经介入机器人，而且波士顿科学已经买下 Penumbra”，错在哪几步？IDE、关键性试验适应证、公司愿景，以及“债券发行完成”与“并购交割完成”，应当怎样分开表述？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-01）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-01</link>
