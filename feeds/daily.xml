@@ -5,9 +5,82 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:06:50 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:04:01 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-03）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-03</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 20:54:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或关键试验结果，而是把几件“今天出现在媒体时间线上”的事情放回正确的日期和品类边界：Basking 的 BB-031 获得的是药品 Fast Track，一级公告在 2026-12-01 08:00 ET；GE HealthCare 旗下 icometrix 就 Icobrain MR 新增能力提交的是尚待审评的 510(k)，公司稿日期为 2026-11-29，适应证是多发性硬化和脑肿瘤，不是卒中或神经介入；波士顿科学今天宣布的 SEISMIQ 4CE 获批，属于冠状动脉血管内碎石，也不在本刊监测范围。窗口内真正与神经介入机器人相关、但又不能写成“已经批准上市”的，是 FDA 于 2026-12-02 10:00–16:00 ET 召开的自主/远程遥控机器人器械获益-风险公开研讨会第一天。
+
+建议先读：下面这一小节“公开研讨会不是上市许可”，再扫一眼背景条目，确认没有把旧公告或范围外批准误当成今日新事件。不必为了凑条数去重读昨天的 NAVIGANTIS IDE 或波士顿科学票据交割。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-03<br>
+执行时间：2026-12-03 07:54（America/New_York，EST，UTC-5）；对应 2026-12-03 20:54（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-02 07:54 至 2026-12-03 07:54（America/New_York，EST，UTC-5）；对应 2026-12-02 20:54 至 2026-12-03 20:54（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或关键试验结果，而是把几件“今天出现在媒体时间线上”的事情放回正确的日期和品类边界：Basking 的 BB-031 获得的是药品 Fast Track，一级公告在 <strong>2026-12-01 08:00 ET</strong>；GE HealthCare 旗下 icometrix 就 Icobrain MR 新增能力提交的是尚待审评的 510(k)，公司稿日期为 <strong>2026-11-29</strong>，适应证是多发性硬化和脑肿瘤，不是卒中或神经介入；波士顿科学今天宣布的 SEISMIQ 4CE 获批，属于冠状动脉血管内碎石，也不在本刊监测范围。窗口内真正与神经介入机器人相关、但又不能写成“已经批准上市”的，是 FDA 于 <strong>2026-12-02 10:00–16:00 ET</strong> 召开的自主/远程遥控机器人器械获益-风险公开研讨会第一天。</p>
+<p>建议先读：下面这一小节“公开研讨会不是上市许可”，再扫一眼背景条目，确认没有把旧公告或范围外批准误当成今日新事件。不必为了凑条数去重读昨天的 NAVIGANTIS IDE 或波士顿科学票据交割。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>FDA 召开公开研讨会、发布讨论文件并征求意见，不等于已经批准某一类器械上市，也不等于新的审评路径已经生效。</strong> 这次会议的正式名称是“Evaluating Benefit-Risk in Robotic Medical Devices with Autonomous or Remote Teleoperation Capabilities”。官方页面写明：这是一场为期两天的混合式公开研讨会，由器械与放射健康中心（CDRH）听取制造商、临床医生和其他利益相关方对带有自主功能和/或远程遥控能力的机器人医疗器械的体验与看法，目的是加深对获益-风险的理解，并“探索有助于未来政策制定的考虑因素”。它讨论的是术语、技术考虑、潜在获益与风险，以及如何在创新和安全有效性标准之间保持适应；并同时就一份讨论文件公开征求意见。这与昨天日报里的 IDE 是不同层次的事情：IDE 是针对某个具体试验的研究许可，研讨会是面向整个品类的政策沟通。把“FDA 在开远程机器人会”读成“远程取栓已经可以在美国销售”，或读成“自主手术机器人已经获得上市许可”，都超出了这份官方通知本身所写的内容。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。以下仅作背景说明，不计入今日新事件条数。</p>
+<h3>背景（不计入本期新事件）：FDA 公开研讨会讨论自主/远程遥控机器人器械的获益-风险，第一天落在本期窗口内</h3>
+<p>事件时间：官方页面将活动日期写作 2026-12-01 至 2026-12-03，但日程本身写明 Day 1 为 2026-12-02（星期三）10:00–16:00 ET，Day 2 为 2026-12-03（星期四）10:00–16:00 ET。本期监测区间止于 2026-12-03 07:54 EST，因此只有第一天完整落入窗口；第二天在本期执行时尚未开始。页面未另外披露更精确到分钟的开幕致辞时钟，除上述日程时段外，具体时间未披露。首次公开：该研讨会页面的标题路径含 12/01/2026，讨论文件与议程属于会前材料，不是本期才首次出现的监管决定。</p>
+<p>事件类型：监管政策沟通 / 公开研讨会与讨论文件征求意见。这不是 510(k) clearance，不是 De Novo authorization，不是 PMA approval，也不是 Breakthrough Device Designation，更不是针对某一公司产品的 IDE 或上市许可。</p>
+<p>核心事件：FDA 在官方页面确认举办这场混合式（可网上直播）研讨会，讨论对象明确限定为具有自主功能和/或远程遥控能力的机器人医疗器械。会议目标按原文包括：促进术语与技术考虑的对话，更好地理解潜在获益与风险，以及探索有助于未来政策制定、同时维持安全有效性标准的考虑因素。官方同时在就讨论文件 Evaluating Benefit-Risk in Robotic Medical Devices with Autonomous or Remote Teleoperation Capabilities: Discussion Paper and Request for Feedback 征求公众意见，并提供了议程 PDF 与讲者简介 PDF。官方通知回顾称，美国首个机器人医疗器械在 1990 年代获准，FDA 此后三十余年持续审评该类产品，并曾于 2015 年举办过机器人辅助手术器械研讨会；这次是在既有监管框架下的延续讨论，不是一份新的批准函。证据置信度：FDA 一级页面与日程可核对，高。本期未逐字打开讨论文件全文或评论截止日的全部条款，故评论截止日、讨论文件中的具体监管主张均标为未在本期核验，不编造。</p>
+<p>临床与投资上为什么只作背景：它对关注血管内手术机器人、远程取栓和昨日 NAVIGANTIS IDE 的读者有信息价值，但筛选标准里的“产业变化”指的是重大召回、警示、核心专利诉讼或业务重组，而不是一场意见征询会。不能把它写成已经出现新的远程神经介入上市路径。</p>
+<p>原始来源：
+- FDA 研讨会官方页面（页面日期标注 December 1–3, 2026；Day 1/Day 2 时段见正文）：<a href="https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation">https://www.fda.gov/news-events/fda-meetings-conferences-and-workshops/public-workshop-evaluating-benefit-risk-robotic-medical-devices-autonomous-or-remote-teleoperation</a>
+- 议程 PDF：<a href="https://www.fda.gov/media/197065/download">https://www.fda.gov/media/197065/download</a>
+- 讲者简介 PDF：<a href="https://www.fda.gov/media/197073/download">https://www.fda.gov/media/197073/download</a></p>
+<h3>背景（不计入本期新事件）：Basking 宣布 BB-031 获得 FDA 药品 Fast Track，一级公告早于本期，且不属于器械/AI/机器人监测范围</h3>
+<p>事件时间：公司 PR Newswire 稿的机器可读发布时间为 <strong>2026-12-01T13:00:00Z</strong>，页面同时标注 <strong>Dec 01, 2026, 08:00 ET</strong>。该时点落在昨日监测区间（2026-12-01 07:57 至 2026-12-02 07:57 EST）内，但不属于本刊器械与 AI 范围，故昨日未作为主条目。本期窗口内出现的，是 NeuroNews 于 <strong>2026-12-03 07:08:42 +0000</strong>（02:08:42 EST）对同一公告的转载综述。首次公开日期：2026-12-01。FDA 作出 Fast Track 认定的决定日期在已打开的公司稿中未单独列出，具体时间未披露，不能把公司公告日写成 FDA 决定日。</p>
+<p>事件类型：药品监管（Fast Track designation）。这不是器械的 Breakthrough Device Designation，不是 510(k)、De Novo 或 PMA，也不是上市批准。</p>
+<p>公司及产品：Basking Biosciences。产品为 BB-031（通用名 gidaptivon）注射剂，公司称为研究用、可逆的溶栓药物，拟用于成人急性缺血性卒中。这是生物制药管线，不是神经介入器械、卒中影像 AI 或血管内手术机器人。</p>
+<p>核心事件：公司宣布 FDA 已授予该候选药物 Fast Track 认定。Fast Track 是药品审评沟通程序，便于更频繁交流和滚动提交，不等于已经批准上市，也不保证最终获批。临床开发细节以公司稿为准，本期不把未打开的试验全文或未披露的样本量写成确定事实。证据置信度：一级新闻稿与发布时间可核对，高；NeuroNews 为二级转载；FDA 决定日未在本期从药品数据库独立核出。</p>
+<p>为何不作为本期主事件：首次公开早于本期窗口，且品类超出本刊范围。</p>
+<p>原始来源：
+- 公司 PR Newswire 稿（标注 Dec 01, 2026, 08:00 ET；机器可读时间 2026-12-01T13:00:00Z）：<a href="https://www.prnewswire.com/news-releases/basking-biosciences-receives-fda-fast-track-designation-for-bb-031-gidaptivon-injection-for-the-treatment-of-acute-ischemic-stroke-in-adults-302953149.html">https://www.prnewswire.com/news-releases/basking-biosciences-receives-fda-fast-track-designation-for-bb-031-gidaptivon-injection-for-the-treatment-of-acute-ischemic-stroke-in-adults-302953149.html</a>
+- NeuroNews 转载（2026-12-03 07:08:42 +0000）：<a href="https://neuronewsinternational.com/basking-receives-us-fda-fast-track-designation-for-bb-031-in-acute-ischaemic-stroke-treatment/">https://neuronewsinternational.com/basking-receives-us-fda-fast-track-designation-for-bb-031-in-acute-ischaemic-stroke-treatment/</a></p>
+<h3>背景（不计入本期新事件）：GE HealthCare / icometrix 就 Icobrain MR 扩展功能提交两份 510(k)，公司公告在 2026-11-29，且不是卒中或神经介入适应证</h3>
+<p>事件时间：GE HealthCare 官网新闻稿标题下标注 <strong>November 29, 2026</strong>，电头发给为 “CHICAGO – (Nov. 29, 2026)”。稿件未披露精确到时分的发布时间，具体时间未披露。NeuroNews 于 <strong>2026-12-02 09:21:04 +0000</strong>（04:21:04 EST）报道同一进展，该时点早于本期窗口起始（07:54 EST）。首次公开日期按公司稿为 2026-11-29。</p>
+<p>事件类型：监管申报（510(k) submission / 510(k)-pending）。这不是 510(k) clearance，更不是 PMA approval。</p>
+<p>公司及产品：GE HealthCare 及其子公司 icometrix。产品为 Icobrain MR 的扩展功能：icobrain ms（可选基于磁敏感加权成像的顺磁性边缘病灶评估，用于监测慢性活动性多发性硬化炎症）和 icobrain tm（脑肿瘤分割与体积定量，用于治疗监测）。公司稿写明上述能力在美国为 510(k)-pending，尚不可销售。这不属于本刊的卒中影像 AI、CTA/CTP/LVO 或动脉瘤检测范围。</p>
+<p>核心事件：公司宣布已就上述两项能力向 FDA 提交 510(k)。提交不等于审评完成，也不等于已经 substantially equivalent。证据置信度：公司一级新闻稿日期与“待审评、尚不可销售”表述可核对，高；NeuroNews 为窗口前的二级报道。</p>
+<p>为何不作为本期主事件：首次公开早于本期，且适应证超出监测范围；即便计入，也只是申报而非批准。</p>
+<p>原始来源：
+- GE HealthCare 新闻稿（标注 November 29, 2026）：<a href="https://www.gehealthcare.com/en-us/about/newsroom/press-releases/ge-healthcare-s-icometrix-aims-to-advance-multiple-sclerosis-assessment-and-tumor-segmentation-with-u-s-fda-510-k-submission-of-expanded-icobrain-capabilities">https://www.gehealthcare.com/en-us/about/newsroom/press-releases/ge-healthcare-s-icometrix-aims-to-advance-multiple-sclerosis-assessment-and-tumor-segmentation-with-u-s-fda-510-k-submission-of-expanded-icobrain-capabilities</a>
+- NeuroNews 报道（2026-12-02 09:21:04 +0000，早于本期窗口）：<a href="https://neuronewsinternational.com/ge-healthcare-looks-to-expand-icobrain-mrs-capabilities-across-ms-and-brain-tumour-evaluation-with-new-us-fda-510k-submissions/">https://neuronewsinternational.com/ge-healthcare-looks-to-expand-icobrain-mrs-capabilities-across-ms-and-brain-tumour-evaluation-with-new-us-fda-510k-submissions/</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k)/De Novo/PMA：本期成功下载并解析了官方可下载摘录。三个压缩包的 HTTP Last-Modified 仍为 2026-11-30 10:13 GMT 左右（pmnlstmn.zip 为 10:13:12 GMT，pmn96cur.zip 为 10:13:11 GMT，pma.zip 为 10:13:06 GMT），与 2026-11-30 及 2026-12-02 日报所见相同，未见新的官方摘录更新。现行 510(k)/De Novo 摘录与全量 510(k) 文件的最大决定日仍为 <strong>2026-11-29</strong>，PMA 文件最大决定日仍为 <strong>2026-11-27</strong>。在已写入摘录、决定日不早于 2026-11-20 的记录中，未核实到符合本刊范围的新的原 PMA、Panel Track 适应证扩大，或神经介入 / 卒中影像 AI 相关 510(k)/De Novo；相邻但不属于本刊主范围的条目，如 Contego Neuroguard 的 30-Day Notice 补充 P240009/S010（决定日 2026-11-20，理由为生产/灭菌/包装变更）已在此前作为非主事件出现，本期无新的重大补充。openFDA 的 510(k)/PMA last_updated 为 2026-11-23，明显滞后于官方摘录；对决定日 2026-11-30 至 2026-12-03 的 openFDA 查询返回无结果（HTTP 404），不能据此写成“这几天确认没有批准”。因此：<strong>已查官方摘录，其中没有晚于 2026-11-29/11-27 的新决定；未能核验这些日期之后是否已有尚未写入摘录的决定，不能把未写入摘录写成已确认无新增。</strong></li>
+<li>突破性器械认定：本期未完成 FDA Breakthrough Device 公开数据库的专项检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页。Aidoc 页面可见的最近公司新闻为 2026-11-30 的一项阅片质量研究，以及 2026-11-24 的欧洲部署消息，均早于本期窗口。Viz.ai 与 RapidAI 静态页面未能解析出带日期的新条目；结合关键词检索，本期未核验到窗口内这两家公司的一级新公告。Avicenna.AI 新闻路径返回 404。GE/icometrix 的 Icobrain 申报见上，不属卒中适应证，且首次公开在窗口前。</li>
+<li>机械取栓 / 导管 / 血流导向装置等神经血管器械：已打开 Penumbra 新闻室（最近可见条目为 2026-11-30 的 THUNDER M2 分析，早于本期）、Medtronic 新闻室（最近可见为 2026-11-30 的 Symplicity Spyral+ 径向入路肾动脉去神经批准，属心血管、非神经介入）、Route 92 Medical 新闻页、Imperative Care 新闻页（最近可见为 2026-11-10 董事会任命）和 Terumo Neuro 站点。Endovascular Today 在 2026-12-02 刊登了 Vantis Vascular 完成 2000 万美元 C 轮的消息，标的是 CrossFAST 微导管输送系统，属外周/心脏通路而非神经介入，不计入本刊主事件。Terumo PHIL 美国有限上市已在 2026-12-01 日报作为主事件报告，本期仅见既有转载，无新的重大进展。波士顿科学于 <strong>2026-12-02 18:11 ET</strong>（2026-12-02T23:11:00Z）宣布 SEISMIQ 4CE 冠状动脉血管内碎石导管获得 FDA 批准，落在本期时间窗内，但适应证为严重钙化冠心病，<strong>已查到但超出本刊监测范围</strong>，不作为主事件。</li>
+<li>神经介入机器人：窗口内无新的公司一级 IDE、上市或融资公告。NAVIGANTIS VASCO 的 IDE 已在昨日日报报告，本期去重，不重复作为新事件。XCath、Robocath 页面未见窗口内新稿；Robocath 站点仍展示 2026-07-09 Stereotaxis 完成收购的旧闻。Remedy Robotics 的 2026-11-16 融资已在既有日报中报告。FDA 研讨会见上，只作背景。</li>
+<li>关键临床试验：已查询 ClinicalTrials.gov。以 LastUpdatePostDate / StudyFirstPostDate / ResultsFirstPostDate 在 2026-12-01 至 2026-12-03 且与卒中、取栓、动脉瘤、神经血管等关键词相匹配的记录中，ResultsFirstPostDate 命中的 1 条为肝移植试验，与本刊无关。窗口内新登记里，与脑血管相关的主要是学术观察性或康复/药物研究，例如首登日为 2026-12-02 的 moyamoya 观察性登记 NCT07968324、NCT07968363，以及昨日已作为非主条目记录的 EASY-TREAT LATE（NCT07965698，首登 2026-12-01）。上述均不是监测范围内公司产品的关键性试验终点首次披露，不作为主事件。查询时刻约 2026-12-03 12:57 UTC（07:57 EST）时，日期为 2026-12-03 的三类过账计数均为 0；由于本期窗口在 07:54 EST 结束，窗口外的当日后续过账不在本期范围内。</li>
+<li>融资并购：波士顿科学 2026-12-01 的优先票据交割 8-K 已在昨日日报报告（该 8-K 的 EDGAR 更新时间为 2026-12-01 16:18:57-05:00）。本期用 EDGAR 的 8-K Atom 源核验：Penumbra 最近一条仍为 2026-10-29，Stryker 最近为 2026-11-09，Medtronic 最近为 2026-11-24，InspireMD 最近为 2026-11-20，波士顿科学在票据交割 8-K 之后至本期窗口结束未见更新的 8-K。因此，Penumbra 收购与美敦力拟收购 Contego 在本期仍只能写为尚未见到交割 8-K，不能写成已经完成。SEC 的 submissions JSON 接口本期返回 403，未能做全表单类型的穷尽检索；Stereotaxis 的 8-K Atom 返回 0 条，Microbot 的 8-K Atom 可见条目停在 2024 年，这两家不能据此写成“已确认无新 8-K”。InspireMD 投资者新闻页本期 HTTP 403，未能打开一级新闻列表。</li>
+<li>召回：openFDA 器械召回接口 last_updated 为 2026-11-28。对 event_date_posted 在 2026-11-25 至 2026-12-03 的记录做了检索，可见条目主要是 Arrow 外周/中心静脉导管及导丝亲水涂层问题（过账日 2026-11-25），不属于本刊神经血管器械范围；由于数据库更新日停在 2026-11-28，<strong>不能声称 2026-11-29 至本期窗口结束已确认无新的神经介入相关召回</strong>。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断（不是确定收益承诺）：过去24小时更像一个“需要把日期和品类边界看仔细”的空窗，而不是神经介入赛道本身突然停摆。对投资和临床跟踪更有用的，是把三条平行的时间线继续分开看：一是尚未交割的大型交易——波士顿科学收购 Penumbra、美敦力拟收购 Contego，本期没有新的交割 8-K，下一步仍应盯交割条件、时间表和任何补充申报，而不是把已完成的票据发行再读成并购完成。二是神经介入机器人的证据与政策——昨日是 NAVIGANTIS 的造影 IDE，今日是 FDA 就自主/远程遥控机器人召开研讨会；政策沟通可以降低长期监管不确定性，但本身不改变当前“研究用、不可销售”的商业状态，后续应看讨论文件如何转化、以及 CATALYST 是否按公司所说在 2027 年一季度真正开始入组。三是不要被 RSNA 期间和行业媒体的延迟转载带着走：提交 510(k)、药品 Fast Track、冠脉器械获批，都可以出现在同一周的信息流里，但只有落在适应证范围内、且首次公开落在监测窗口内的重大进展，才值得改写投资假设。若官方 510(k)/PMA 摘录在未来一两天补到 11 月底或 12 月初的决定，应回头核对是否出现被本窗口漏掉的神经介入批件。</p>
+<h2>读完可自问</h2>
+<p>FDA 今天在开自主/远程遥控机器人研讨会，这是否意味着远程取栓系统已经在美国获准上市？如果不是，昨天 NAVIGANTIS 获得的 IDE 和今天这场研讨会，分别回答的是哪一层问题？</p>
+<h2>质量控制与限制说明</h2>
+<ul>
+<li>时间窗、时区和实际执行日期已按 2026-12-03T12:54:06.842Z（即 07:54 EST / 20:54 CST）重新计算，未沿用上期日期。</li>
+<li>已查阅并去重 2026-11-26 至 2026-12-02 的本系列日报（满 7 日）。昨日主事件 NAVIGANTIS IDE、波士顿科学优先票据交割，以及 2026-12-01 的 Terumo PHIL 有限上市、更早的 Medtronic–Contego 意向、InspireMD CGuard TCAR、Remedy Robotics 融资等，均不作为本期新事件重复。</li>
+<li>术语已核对：Fast Track ≠ 药品获批，更 ≠ 器械 Breakthrough 或上市许可；510(k) 提交 / 510(k)-pending ≠ 510(k) clearance；公开研讨会与讨论文件征求意见 ≠ 上市许可或已生效的新法规；IDE ≠ 上市许可；优先票据已交割 ≠ 并购已交割；媒体转载日期 ≠ 一级首次公开日期。</li>
+<li>数字与链接均来自已打开的一级或已标明的二级来源。未披露的 FDA 决定日、IDE 编号、评论截止日和融资估值未编造。</li>
+<li>检索限制：MedTech Dive、MassDevice、Fierce Medtech 首页本期 HTTP 403，未能逐篇打开；InspireMD 投资者新闻页 403；部分公司站点 404 或 TLS 失败（含 Stereotaxis 投资者页证书不匹配、navigantis.com 连接失败）；Viz.ai、RapidAI、Route 92 静态新闻页未能解析出带日期条目。Breakthrough Device 公开库未做专项检索。SEC submissions JSON 为 403，8-K 结论仅基于已成功获取的公司 8-K Atom。官方 FDA 摘录未覆盖 2026-11-30 及之后的决定日，openFDA 更滞后。不能把上述未完成的检索写成“已确认无新增”。</li>
+</ul>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-02）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-02</link>
