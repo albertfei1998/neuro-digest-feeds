@@ -5,9 +5,47 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 05 Dec 2026 21:05:21 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:04:21 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-06）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-06</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天覆盖的是美东周六上午到周日上午的窗口。最值得先看的，不是一条新的批准、交割或关键试验结果，而是确认：在已检索的一级来源和已打开的公司、行业页面里，没有出现应计入本期的新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露，或重大上市与产业变化。欧盟对波士顿科学收购 Penumbra 的官方案件页 M.12355 与昨日相比没有变化，仍处第一阶段，暂定截止日仍为 2026-12-18。今天日期下能看到的几条内容，主要是对更早论文的转载，或属于本刊监测范围之外的报道，不能用来凑成今日新事件。
+
+建议先读：下面的空窗结论，以及“周末出现的报道日期，不等于今天发生了新的产业事件”。不必为了凑条数去重读 NAVIGANTIS 的 IDE、Terumo PHIL 的美国有限上市，或尚未交割的两笔收购。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-06<br>
+执行时间：2026-12-06 07:57（America/New_York，EST，UTC-5）；对应 2026-12-06 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-05 07:56 至 2026-12-06 07:57（America/New_York，EST，UTC-5）；对应 2026-12-05 20:56 至 2026-12-06 20:57（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天覆盖的是美东周六上午到周日上午的窗口。最值得先看的，不是一条新的批准、交割或关键试验结果，而是确认：在已检索的一级来源和已打开的公司、行业页面里，没有出现应计入本期的新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露，或重大上市与产业变化。欧盟对波士顿科学收购 Penumbra 的官方案件页 M.12355 与昨日相比没有变化，仍处第一阶段，暂定截止日仍为 2026-12-18。今天日期下能看到的几条内容，主要是对更早论文的转载，或属于本刊监测范围之外的报道，不能用来凑成今日新事件。</p>
+<p>建议先读：下面的空窗结论，以及“周末出现的报道日期，不等于今天发生了新的产业事件”。不必为了凑条数去重读 NAVIGANTIS 的 IDE、Terumo PHIL 的美国有限上市，或尚未交割的两笔收购。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>检索窗口落在周末，并不等于检索失败；一篇标着“今天”的媒体或科普稿，也不等于今天才首次出现的监管决定、融资交割或关键试验结果。</strong> 同样，FDA 官方摘录压缩包如果没有更新，只能说明“已写入摘录的决定没有比上次更新”，不能据此写成“11 月 29 日或 27 日之后已经确认没有任何批准”。本期窗口是周六到周日上午，公司新闻稿、EDGAR 申报和行业媒体本来就较少；因此空日报来自已完成的检索，而不是把打不开的页面写成“确认无新闻”。对出现在 12 月 6 日日期下的学术转载，仍要先核对原文首次发表日期，再决定是否属于本期新事件。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。</p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：官方可下载摘录压缩包的 HTTP Last-Modified 仍为 <strong>2026-11-30 10:13 GMT</strong>（pmn96cur 10:13:11 GMT，pmnlstmn 10:13:12 GMT，pma 10:13:06 GMT），与 11-30 以来各期相同；本期下载的三个压缩包校验和与 2026-12-05 日报所用文件完全一致。用已验证方法解析后，当前 510(k) 摘录最大决定日仍为 <strong>2026-11-29</strong>，PMA 文件最大决定日仍为 <strong>2026-11-27</strong>。已写入摘录的近期记录中，未见窗口内新的决定。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-23</strong>，明显滞后于官方摘录；对决定日 2026-11-23 至 2026-12-06、以及 2026-11-21 至 2026-12-06 的 openFDA 日期范围查询返回 HTTP 404，不能据此写成“这几天确认没有批准”。denovo.zip、res.zip、pmadec.zip 仍然 404。因此：<strong>已查官方摘录，其中没有晚于 2026-11-29/11-27 的新决定；未能核验这些日期之后是否已有尚未写入摘录的决定，不能把未写入摘录写成已确认无新增。</strong> 本期也未完成对 FDA 在线数据库的可用日期范围穷尽检索。</li>
+<li>突破性器械认定：本期打开了 Breakthrough Devices Program 介绍页，但未完成公开认定名单的专项逐条检索，不能写成“已确认无新认定”。</li>
+<li>卒中影像AI：已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页，页面中未见可解析出的 2026-12-05 或 2026-12-06 一级新公告。Avicenna.AI 新闻路径本期返回 404。EMJ 有一篇标注 6 Dec 2026 的稿件，介绍一项用多模态深度学习预测难治性大血管闭塞再通失败的回顾性单中心研究（Gonzalez 等，Eur J Radiol，DOI: 10.1016/j.ejrad.2025.112254）；这不是公司产品的 FDA 决定、上市或融资公告，也不属于关键性试验终点的首次产业披露，不作为本期主事件。Scienmag 在 2026-12-06 转载的中国 SANE 登记研究二次分析，原文发表于 <em>Frontiers in Neurology</em>，页面标注 02 December 2026，早于本期窗口，按去重规则只作转载，不计入今日新事件。</li>
+<li>机械取栓 / 导管 / 血流导向装置等神经血管器械：已打开 Penumbra、Medtronic、Stryker、Route 92 Medical、波士顿科学、Imperative Care 和 Contego 新闻页。窗口内未见这些页面上的神经介入一级新产品、监管或交割公告。Endovascular Today 新闻列表的最近条目仍为 12 月 3 日及更早内容，未见 12 月 5 日或 6 日新稿。PR Newswire 医疗设备列表页顶部可见条目仍止于 2026-12-04，未见 12 月 5 日或 6 日的相关公司稿。Terumo Neuro、MicroVention 新闻路径本期返回 404，Balt 站点 SSL 失败，InspireMD 投资者新闻页超时，另一次对该列表页的请求返回 404，故这几家本期不能写成“已确认无新公告”，只能写成相应页面未能打开。InspireMD 窗口内未见新的 EDGAR 申报；昨日已报告的 2026-12-04 CEO 雇佣协议 8-K，本期去重后不重复作为新事件。MassDevice、MedTech Dive、Fierce Medtech 和 BusinessWire 行业页的直接请求返回 403，改由检索打开：未见窗口内符合本刊范围的新稿。Fierce 有一篇标注 Dec 6, 2026 4:29am 的报道，内容是 Medicare 对连续血糖监测覆盖建议，不属于本刊监测范围。</li>
+<li>神经介入机器人：窗口内无新的公司一级 IDE、上市或融资公告。NAVIGANTIS VASCO 的 IDE 已在 12-02 日报报告，本期去重。已打开的 XCath、Robocath、Remedy Robotics 页面未见窗口内新稿。Stereotaxis 的 investors.stereotaxis.com 因证书主机名不匹配未能打开；经检索打开的 ir.stereotaxis.com 新闻列表中，可见的最近稿件日期为 <strong>2026-11-10</strong>，不是本期新公告。Navigantis 主站 SSL 失败。Microbot 新闻页超时；其 2026-12-04 的 ATM 协议终止 8-K 已在昨日日报作为范围外背景记录，本期 EDGAR 中未见更新的申报。FDA 自主/远程遥控机器人研讨会官方页面本期再次成功打开（HTTP 200），未见据此发布的新上市许可或正式指导原则，不再作为新事件重复展开。</li>
+<li>关键临床试验：已查询 ClinicalTrials.gov。以 LastUpdatePostDate / StudyFirstPostDate / ResultsFirstPostDate 计，在查询时刻，日期为 2026-12-05 和 2026-12-06 的三类计数均为 0。因此，窗口内未见监测范围内公司产品的关键性试验终点首次披露，也未见这两日的新登记或结果首发。关键词检索的日期范围包含 2026-12-04，该日更新已在昨日日报处理，不作为本期新事件。</li>
+<li>融资并购：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot 的 EDGAR submissions。窗口内（接受时间 2026-12-05T12:56:00Z 至 2026-12-06T12:57:30Z）这七家公司均无新的申报。Penumbra 自 2026-11-20 以来仍未见新的 submissions 记录；波士顿科学最近的 8-K 仍为 2026-12-01 的优先票据交割，已在 12-02 日报报告。因此，波士顿科学拟收购 Penumbra、美敦力拟收购 Contego，本期仍只能写为尚未见到交割 8-K 或完成公告，不能写成已经完成。欧盟官方案件页 M.12355 仍显示第一阶段、通知日 2026-10-29、暂定截止日 2026-12-18（因 2026-11-27 提交承诺而变更），最近决定仍为 2026-05-07 的 Art. 4(5) 移送决定；与昨日核验相比没有新的 Art. 6 决定或官方新闻稿，不再作为新事件展开。</li>
+<li>召回：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-03</strong>。对 event_date_posted 在 2026-11-20 至 2026-12-06 的记录总数仍为 104，与昨日截至 2026-12-05 的计数相同，提示 12-05 和 12-06 没有新增过账。接口列出的最近过账仍为 2026-12-02，涉及 Compact Medical 复苏囊、Rayner 人工晶状体和 BioFire 检测板，均不属于本刊监测范围，且过账日早于本期窗口。FDA 早期预警/召回专题页本期仍返回 500，因此不能把 openFDA 已查写成对 FDA 全部召回渠道的完整实时核验。CDRH 新闻页本期可见的最近条目为 2026-12-04 的 READI-Home Innovation Challenge 更新，不是神经介入器械召回或批准。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断是周末空窗，而不是“交易已经出结果但没人报道”。两笔尚未交割的收购里，更值得继续盯的仍是 M.12355 在 12 月 18 日暂定截止日前会否公布第一阶段结论，以及 Penumbra、Contego 会否出现交割 8-K。FDA 官方摘录仍停在 11 月 30 日，下一步仍应看摘录是否更新，而不是把今天的学术转载或范围外医保报道写成投资触发点。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>如果有人转发一篇标注“12 月 6 日”的动脉瘤或取栓研究综述，并说“今天有新的关键试验结果”，你会先核对哪两件事：原文的首次发表日期是否落在本期 24 小时窗口内，以及它是不是针对某一监测范围内产品的关键性试验终点首次披露？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-05）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-05</link>
