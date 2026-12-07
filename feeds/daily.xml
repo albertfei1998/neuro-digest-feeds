@@ -5,7 +5,7 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:13:36 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:14:55 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
     <item>
@@ -55,7 +55,7 @@
 <li>召回：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-03</strong>。对 event_date_posted 在 2026-11-20 至 2026-12-07 的记录总数仍为 104，与昨日截至 2026-12-06 的计数相同，提示 12-06 和 12-07 没有新增过账。接口列出的最近过账仍为 2026-12-02，涉及 Compact Medical 复苏囊、Rayner 人工晶状体和 BioFire 检测板等，均不属于本刊监测范围，且过账日早于本期窗口。FDA 早期预警/召回专题页本期仍返回 500，因此不能把 openFDA 已查写成对 FDA 全部召回渠道的完整实时核验。</li>
 </ul>
 <h2>今日投资观察</h2>
-<p>本期判断是：Penumbra 交易仍未交割，但与反垄断审查相关的资产剥离已经从“提交承诺”走到了“与指定买方签署最终协议并公开对价”。后续应优先看欧盟 M.12355 在 12 月 18 日暂定截止日前会否公布第一阶段结论、该剥离是否被写进官方决定，以及 Penumbra 和 Contego 会否出现交割 8-K。今日协议给出了 7.50 亿美元现金和约 2.40 亿美元的 2026 年收入基数，但交割、收入留存和中国区表现都还不是既成事实。以上为分析判断，不构成确定的收益承诺。</p>
+<p>本期判断是：Penumbra 交易仍未交割，但与反垄断审查相关的剥离已从提交承诺走到与指定买方签署最终协议并公开对价。后续应优先看 M.12355 在 12 月 18 日暂定截止日前会否公布第一阶段结论，以及 Penumbra、Contego 会否出现交割 8-K。今日给出了 7.50 亿美元现金和约 2.40 亿美元的 2026 年收入基数，但交割与收入留存都还不是既成事实。以上为分析判断，不构成确定的收益承诺。</p>
 <h2>读完可以停在这里的一个问题</h2>
 <p>如果有人说“波士顿科学把神经介入弹簧圈卖了，而且收购 Penumbra 已经获批”，你会先核对哪三件事：卖的是不是外周而不是颅内产品、协议是已经交割还是仅仅签署，以及欧盟或其他反垄断机构有没有公布批准决定、或把该剥离写进官方决定？</p>
 ]]></content:encoded>
