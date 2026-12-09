@@ -5,9 +5,114 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 21:14:55 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:08:25 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-09）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-09</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 20:58:00 +0800</pubDate>
+      <description>今天最值得先看的，是一家专注脑静脉疾病的小型神经介入器械公司 Serenity Medical 在 2026-12-08 宣布：FDA 已批准其 Shepherd SOUND 试验的研究用器械豁免（IDE），允许公司启动这项关键性随机对照试验，评估 Serenity Shepherd™ 支架系统治疗“静脉窦狭窄所致重度搏动性耳鸣”。它与你的关系在于：这是近几日少见的、落在神经介入血管内支架方向的 FDA 监管节点，但要注意三个边界——它针对的是脑静脉窦而不是动脉取栓或动脉瘤；IDE 只是允许开展试验，不是上市许可；该支架今年 6 月获得的突破性器械认定同样不是上市许可。本期未见新的重大融资并购交割，也未见卒中影像 AI 或神经介入机器人的新监管或资本事件。
+
+建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。Endovascular Today 新闻列表中标为 12 月 8 日的 Navigantis 机器人 IDE，是 12 月 1 日已公开、12 月 2 日日报已报告的事件，本期去重。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-09<br>
+执行时间：2026-12-09 07:58（America/New_York，EST，UTC-5）；对应 2026-12-09 20:58（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-08 07:58 至 2026-12-09 07:58（America/New_York，EST，UTC-5）；对应 2026-12-08 20:58 至 2026-12-09 20:58（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>今天最值得先看的，是一家专注脑静脉疾病的小型神经介入器械公司 Serenity Medical 在 <strong>2026-12-08</strong> 宣布：FDA 已批准其 Shepherd SOUND 试验的研究用器械豁免（IDE），允许公司启动这项关键性随机对照试验，评估 Serenity Shepherd™ 支架系统治疗“静脉窦狭窄所致重度搏动性耳鸣”。它与你的关系在于：这是近几日少见的、落在神经介入血管内支架方向的 FDA 监管节点，但要注意三个边界——它针对的是<strong>脑静脉窦</strong>而不是动脉取栓或动脉瘤；IDE 只是允许开展试验，<strong>不是上市许可</strong>；该支架今年 6 月获得的突破性器械认定同样<strong>不是上市许可</strong>。本期未见新的重大融资并购交割，也未见卒中影像 AI 或神经介入机器人的新监管或资本事件。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。Endovascular Today 新闻列表中标为 12 月 8 日的 Navigantis 机器人 IDE，是 12 月 1 日已公开、12 月 2 日日报已报告的事件，本期去重。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>IDE 批准是 FDA 允许在人体中开展器械临床研究的许可，不等于上市许可；突破性器械认定是加快审评互动的通道，也不等于上市许可。</strong> 今天这条新闻里同时出现了三个 FDA 相关节点，需要分开：第一，Serenity 的 River™ 支架在 2026 年 3 月获得人道主义器械豁免（HDE）批准，用于药物难治的重度特发性颅内高压（IIH）——HDE 是针对罕见病的上市许可路径，但它有使用数量和机构审查等方面的限制，且适应证是 IIH，不是搏动性耳鸣。第二，Shepherd 支架系统在 2026 年 6 月获得 FDA 突破性器械认定，针对重度搏动性耳鸣。第三，本期事件是 Shepherd SOUND 关键性随机对照试验获得 IDE 批准，允许试验开始。只有将来试验完成、公司提交上市申请并获批，Shepherd 支架才能在美国用于这一适应证的商业销售。此外，公司称 Shepherd SOUND 是“美国首个针对搏动性耳鸣的静脉窦支架置入随机对照试验”，这是公司主张，本期未独立穷尽核实。</p>
+<h2>重要动态</h2>
+<h3>1. [Serenity Medical]：FDA 批准 Shepherd SOUND 关键性随机对照试验的 IDE，评估 Shepherd 支架系统治疗静脉窦狭窄所致重度搏动性耳鸣；IDE 不是上市许可</h3>
+<p>事件时间：公司新闻稿落款为 <strong>December 8, 2026</strong>，正文未披露具体时分。公司官网该新闻页的结构化发布时间 datePublished 为 <strong>2026-12-08T14:23:43+00:00</strong>，即 <strong>2026-12-08 09:23:43（America/New_York，EST，UTC-5）</strong>，落在本期监测区间内。首次公开日期为 <strong>2026-12-08</strong>。NeuroNews International 转载稿的发布时间为 2026-12-08 22:18:20 UTC（17:18:20 EST）。<strong>FDA 作出 IDE 决定的具体日期未单独披露</strong>，不能把公告日期直接写成 FDA 决定日期；IDE 编号未披露。</p>
+<p>事件类型：FDA 监管（研究用器械豁免 IDE，允许启动关键性临床试验）。不是 510(k) clearance、De Novo authorization、PMA approval 或 HDE 批准，也不是上市或融资事件。</p>
+<p>公司及产品：Serenity Medical，总部位于明尼苏达州 Maple Grove，是 NeuroTechnology Investors（NTI）投资组合公司。产品为 Serenity Shepherd™ 支架系统，新闻稿描述其为专门针对狭窄脑静脉窦解剖设计的支架，特点包括可变径向支撑力和直径、柔性结构，以及旨在降低血栓风险的较小金属表面积。适应证：由静脉窦狭窄引起的单侧重度搏动性耳鸣。当前阶段：研究用器械（新闻稿标注“Limited by United States law to investigational use”），已获突破性器械认定（2026 年 6 月），现获 IDE 以启动关键性 RCT。公司另一产品 River™ 支架已于 2026 年 3 月获得 HDE 批准，用于药物难治的重度 IIH，并由 NTI 旗下 Radical Catheter Technologies 合作商业化。</p>
+<p>核心事件：Serenity 宣布获得 FDA IDE 批准，可开始 Shepherd SOUND 试验。新闻稿将该试验描述为前瞻性、多中心、关键性随机对照试验，拟评估静脉窦支架置入在单侧重度搏动性耳鸣（由静脉窦狭窄引起）患者中的安全性和有效性，主要研究者为华盛顿大学医学中心（UW Medicine, Seattle）神经外科教授 Michael Levitt。公司创始人 Y. Pierre Gobin（Weill Cornell Medicine）称这是公司今年第三个 FDA 里程碑，前两个分别是 River 支架 HDE 批准和 Shepherd 支架系统突破性器械认定。<strong>样本量、随机分组与对照方案、主要终点及其评估时点、试验启动和预计完成时间均未在新闻稿中披露。</strong> 本期在 ClinicalTrials.gov 按申办方 Serenity Medical、干预名称 Shepherd 及“pulsatile tinnitus venous sinus stent”检索，未找到 Shepherd SOUND 的登记记录；检索到的 Serenity Medical, Inc. 记录为 2018 年登记的 River 支架 IIH 研究（NCT03556085），与本试验无关。因此试验设计细节目前只能依赖公司新闻稿。证据置信度：IDE 获批与试验为前瞻性多中心 RCT 的描述来自公司一级新闻稿，并有 NeuroNews、Endovascular Today、MPO 等二级媒体同日转述，较高；“美国首个”的说法为公司主张，中等。</p>
+<p>临床意义：搏动性耳鸣的特点是患者持续听到自己的心跳声，新闻稿称其可造成显著困扰，包括抑郁和自杀风险。目前对静脉窦狭窄相关搏动性耳鸣的支架治疗，缺乏随机对照的高等级证据；如果 Shepherd SOUND 成功完成并达到终点，可能为这一适应证提供一级证据，推动静脉窦支架置入从经验性使用走向规范化。但这是<strong>理论价值</strong>：本期没有任何试验结果，不能写成支架已被证实有效。对急性缺血性卒中取栓、颅内动脉瘤治疗或医院卒中流程，本期事件没有直接影响。</p>
+<p>商业及 VC/PE 投资意义：这体现了神经介入器械向“脑静脉疾病”细分领域延伸的趋势。Serenity 以 River 支架（HDE，IIH）建立了首个获批的脑静脉窦专用支架，再用 Shepherd 支架向搏动性耳鸣扩展，形成同一技术平台覆盖两个适应证的路径。对公司而言，IDE 获批降低了进入关键性试验的监管不确定性，但商业化仍取决于试验结果、上市申请和支付覆盖。新闻稿没有披露融资金额、估值或收入；本期也不引用无来源的市场规模数字，只做定性判断：搏动性耳鸣是专科化、相对小众的适应证，患者筛选依赖影像评估静脉窦狭窄，医院采购和报销路径尚未建立公开证据。竞争方面，MPO 报道提到 VS3 Medical 于 2026 年 9 月获得针对静脉窦狭窄的研究用植入物的 FDA 突破性器械认定；ClinicalTrials.gov 上还可见 Sonorous NV 的 BosSTENT（NCT07070089，RECRUITING）和 Acandis 的 SILANCE 支架（NCT07561268，NOT_YET_RECRUITING）等静脉窦狭窄相关登记，说明这一细分已有多家在研者。对 VC/PE 而言，值得跟踪的是 NTI 这类专注神经技术的投资组合能否通过专科合作商业化模式（如 River 与 Radical 的合作）实现退出，但本期没有新的融资或交易信息。</p>
+<p>主要风险：临床证据风险——关键性 RCT 尚未开始，样本量和终点未披露，结果存在不确定性；IDE 也可能附带试验方案修改要求，但本期未见披露。监管风险——即便试验成功，上市申请仍需 FDA 审评，突破性认定只加快互动。商业化风险——适应证相对小众，支付路径不明。资金风险——私营公司现金状况未披露，不能推断其资金充足或紧张。竞争风险——上述其他静脉窦支架在研项目可能形成竞争。</p>
+<p>原始来源：
+- Serenity Medical 官网新闻稿（落款 2026-12-08；页面 datePublished 2026-12-08T14:23:43+00:00）：<a href="https://serenity-medical.com/news/serenity-medical-receives-fda-ide-approval-for-shepherd-sound-a-pivotal-randomized-controlled-trial-in-severe-pulsatile-tinnitus/">https://serenity-medical.com/news/serenity-medical-receives-fda-ide-approval-for-shepherd-sound-a-pivotal-randomized-controlled-trial-in-severe-pulsatile-tinnitus/</a>
+- Serenity Medical 新闻列表（含 2026-03-31 River 支架 HDE、2026-06-30 Shepherd 突破性器械认定条目）：<a href="https://serenity-medical.com/news/">https://serenity-medical.com/news/</a>
+- NeuroNews International（2026-12-08 22:18:20 UTC，二级媒体）：<a href="https://neuronewsinternational.com/serenity-receives-us-fda-ide-approval-for-shepherd-sound-randomised-controlled-trial/">https://neuronewsinternational.com/serenity-receives-us-fda-ide-approval-for-shepherd-sound-randomised-controlled-trial/</a>
+- Endovascular Today（2026-12-08，二级媒体）：<a href="https://evtoday.com/news/serenity-medical-receives-fda-ide-approval-for-pivotal-trial-of-shepherd-stent-system-in-pulsatile-tinnitus">https://evtoday.com/news/serenity-medical-receives-fda-ide-approval-for-pivotal-trial-of-shepherd-stent-system-in-pulsatile-tinnitus</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：本期下载 FDA 官方可下载摘录时，accessdata.fda.gov 返回 FDA “excessive requests”致歉页（pmn96cur、pmnlstmn、pma、denovo、res、pmadec 均未取得有效压缩包），因此<strong>本期未能用官方摘录核验新增决定</strong>。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-30</strong>，其最新记录的决定日仍止于 2026-11-29（510(k)）和 2026-11-27（PMA）；上期日报记录的官方摘录补档后最大决定日为 510(k) 2026-12-05、PMA 2026-12-06。FDA 新闻与 CDRH 页面本期返回 404。结论：已查 openFDA，未见晚于上述日期的记录；官方摘录本期未能核验，不能写成“已确认无新增”。</li>
+<li>突破性器械认定：FDA Breakthrough Devices Program 页面本期返回 404，未完成认定名单检索，不能写成“已确认无新认定”。Serenity Shepherd 的突破性认定是 2026 年 6 月的既有事项。</li>
+<li>卒中影像AI：已打开 Viz.ai、RapidAI（新闻与博客）、Aidoc 新闻页，与 2026-12-08 日报所用页面相比可解析文本没有新增条目。Brainomix 新闻页新增一条列表日期为 2026-12-07 的“In the Press”条目，内容为 CHARM 三期试验的 AI 影像分析；打开该条目后正文标注日期为 <strong>2026-10-28</strong>，数据在 2026 年世界卒中大会（10 月 21–23 日，首尔）公布，属于旧内容重新列入，不是本期新事件。Avicenna.AI 新闻路径本期返回 404。检索中见到标注 2026-12-09 的 Aidoc First Read 突破性认定相关稿件，该认定为 2026 年年中既有事项，近 7 日去重记录已列为旧闻重爬。窗口内未核实到新的卒中影像 AI 监管决定、融资或关键临床结果首次披露。</li>
+<li>机械取栓 / 导管 / 血流导向装置等神经血管器械：已打开 Stryker、Medtronic、Penumbra 投资者页、波士顿科学、Route 92 Medical 新闻页，与上期相比没有新增条目。Penumbra 官网博客有一篇 2026-12-08 的总裁访谈，回顾 STORM-PE、THUNDER、BOLT-DVT 等既有试验结果，不是新的监管、融资或结果首次披露。Penumbra 新闻页、Imperative Care、Contego 新闻页本期返回 403（人机验证页）；Terumo Neuro、MicroVention 返回 404；Balt SSL 失败；InspireMD 投资者新闻页超时。Endovascular Today 新闻列表中 12 月 8 日条目包括：Navigantis CATALYST IDE（12 月 1 日已公开，12 月 2 日日报已报告，去重）、Serenity Shepherd SOUND IDE（本期主事件）、Stryker 外周血管业务负责人访谈（外周，范围外）、Carestream Fusion 床旁 X 射线/透视系统 510(k)（范围外）。</li>
+<li>神经介入机器人：窗口内无新的公司一级 IDE、上市或融资公告。Navigantis VASCO 的 IDE 已在 12-02 日报报告，Endovascular Today 于 12 月 8 日再次列出，属转载，去重。已打开 XCath、Robocath、Remedy Robotics 页面，与上期相比无新增条目。Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败，Microbot 新闻页超时，这几家本期不能写成“已确认无新公告”。</li>
+<li>关键临床试验：已查询 ClinicalTrials.gov。按日期字段统计，LastUpdatePostDate 为 2026-12-08 的记录共 1,156 条，StudyFirstPostDate 为 2026-12-08 的共 192 条，ResultsFirstPostDate 为 2026-12-08 的共 24 条；2026-12-09 三个字段计数均为 0。加入本刊关键词后，更新日期在 2026-12-07 至 12-09 的共 159 条，本期全部读取；其中更新日期为 12-08 的 89 条。关键词结果中首次发布结果的 2 条为 BMT CTN 1704（血液肿瘤移植）和一项卒中后康复 tDCS 研究（NCT05248178，已终止），均不属于神经介入器械或卒中影像 AI。与监测公司相关的更新包括 Medtronic Endovascular 申办的 Concerto Versa 弹簧圈医护人员调查（NCT07639853，COMPLETED，无结果发布）和 Penumbra 申办的 Indigo 肺栓塞长期安全性研究（NCT04798261，无结果发布），均非关键性终点首次披露。Shepherd SOUND 未检索到登记记录。</li>
+<li>融资并购：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions。本期窗口内（2026-12-08 12:58 UTC 至 2026-12-09 12:58 UTC）新增申报只有 Stryker 的 Form 4 与 4/A（受理 2026-12-08 21:22:24 UTC、21:29:06 UTC，即 16:22、16:29 EST）和 Medtronic 的两份 Form 4（受理 2026-12-08 21:15 UTC，即 16:15 EST），均为内部人持股变动报告，不是公司融资或并购事件。Penumbra 自 2026-11-20 以来仍无新的 submissions，波士顿科学收购 Penumbra 不能写成已交割；美敦力拟收购 Contego 同样未见交割 8-K。波士顿科学与 Merit 的外周栓塞弹簧圈资产出售已在 12-07 日报作为主事件报告，本期检索见到的 MedTech Dive 等 12 月 8 日跟进稿属转载，去重。本期下载的欧盟案件页 M.12355 与 2026-12-08 保存的文件逐字节相同，但该页面为前端渲染，静态 HTML 中没有阶段文字，本期未能重新读取阶段字段；沿用昨日已读取的结果：第一阶段，暂定截止日 2026-12-18。</li>
+<li>召回：openFDA 器械召回接口 last_updated 为 <strong>2026-12-05</strong>，列出的最近过账日仍为 2026-12-02，与上期相同。FDA 器械召回专题页本期返回 404，不能把 openFDA 已查写成对全部召回渠道的完整核验。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：窗口内唯一符合筛选标准的新增事件是 Serenity Shepherd SOUND 的 IDE，属于小型专科公司的临床开发节点，而非改变竞争格局的商业事件。它提示脑静脉疾病（IIH、静脉窦狭窄相关搏动性耳鸣）正在成为神经介入器械的一个细分赛道，但 IDE 只是试验许可，商业价值要看试验结果和支付路径。更大的结构性变量仍是波士顿科学收购 Penumbra：后续关注 M.12355 在 12 月 18 日暂定截止日前是否公布第一阶段结论，以及是否出现交割 8-K。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>看到“FDA 批准 Shepherd SOUND 试验的 IDE”时，你会怎样区分它与 Shepherd 支架 6 月获得的突破性器械认定、以及 River 支架 3 月获得的 HDE 批准？哪一个才意味着产品可以在美国商业销售，而且对应的是哪个适应证？</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-08）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-08</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 20:59:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或关键试验结果，而是一个数据层面的变化：FDA 官方可下载的 510(k) 与 PMA 摘录，在上期之后完成了一次补档（服务器文件更新时间为 2026-12-07 10:14 GMT，即 05:14 EST，早于本期窗口起点）。补进来的决定，决定日期集中在 2026-11-30 至 2026-12-05（510(k)）和 2026-11-30 至 2026-12-06（PMA）；其中与神经介入相关的几条，是血流导向装置、颈动脉支架的制造工艺变更类补充，以及液体栓塞剂的上市后研究方案补充，不是新的适应证或新的上市许可。波士顿科学与 Merit Medical 的外周栓塞弹簧圈资产出售，昨日日报已作为主事件报告，本期去重。欧盟对波士顿科学收购 Penumbra 的案件 M.12355 仍处第一阶段，暂定截止日仍为 2026-12-18。
+
+建议先读：下面“今日需要分清的一个概念”这一小节，再看“其他领域监测结果”里 FDA 一条的逐条清单。不必把 NeuroNews 今天转述的 SEACOAST 初步麻醉数据，或 Microbot 的 ATM 协议 8-K，读成神经介入产业的新主事件。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-08<br>
+执行时间：2026-12-08 07:59（America/New_York，EST，UTC-5）；对应 2026-12-08 20:59（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-07 07:59 至 2026-12-08 07:59（America/New_York，EST，UTC-5）；对应 2026-12-07 20:59 至 2026-12-08 20:59（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。今天最值得先看的，不是一条新的批准、交割或关键试验结果，而是一个数据层面的变化：FDA 官方可下载的 510(k) 与 PMA 摘录，在上期之后完成了一次补档（服务器文件更新时间为 <strong>2026-12-07 10:14 GMT</strong>，即 05:14 EST，早于本期窗口起点）。补进来的决定，决定日期集中在 <strong>2026-11-30 至 2026-12-05</strong>（510(k)）和 <strong>2026-11-30 至 2026-12-06</strong>（PMA）；其中与神经介入相关的几条，是血流导向装置、颈动脉支架的制造工艺变更类补充，以及液体栓塞剂的上市后研究方案补充，不是新的适应证或新的上市许可。波士顿科学与 Merit Medical 的外周栓塞弹簧圈资产出售，昨日日报已作为主事件报告，本期去重。欧盟对波士顿科学收购 Penumbra 的案件 M.12355 仍处第一阶段，暂定截止日仍为 2026-12-18。</p>
+<p>建议先读：下面“今日需要分清的一个概念”这一小节，再看“其他领域监测结果”里 FDA 一条的逐条清单。不必把 NeuroNews 今天转述的 SEACOAST 初步麻醉数据，或 Microbot 的 ATM 协议 8-K，读成神经介入产业的新主事件。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>FDA 摘录文件更新了，不等于本期窗口内出现了新的 FDA 决定；摘录里新出现的补充申请，也不等于新的适应证或新的上市许可。</strong> 要把三个时间分开：第一，决定日期，即 FDA 作出决定的日期，本期新补入的记录最晚为 510(k) 的 2026-12-05 与 PMA 的 2026-12-06；第二，摘录文件的更新时间，服务器 Last-Modified 为 2026-12-07 10:14 GMT（05:14 EST），压缩包内文件时间戳为 2026-12-07 00:28 / 00:41（压缩包内时间戳不带时区）；第三，本期监测窗口，2026-12-07 07:59 至 2026-12-08 07:59 EST。前两个时间都早于窗口起点，所以这些记录属于“此前尚未写入摘录、本期首次在摘录中看到”的背景，不是本期新事件。另外，PMA 补充里的“30-Day Notice / Process Change - Manufacturer”是制造、灭菌、包装或供应商变更的通知类补充，“Postapproval Study Protocol”是上市后研究方案的补充，都不改变已批准的适应证。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且应作为本期新事件的主条目。</p>
+<h3>背景（不计入本期新事件）：FDA 官方摘录补档，新增决定日期为 2026-11-30 至 2026-12-06 的记录；其中神经介入相关条目均为补充申请</h3>
+<ul>
+<li>文件变化：与 2026-12-07 日报所用文件相比，本期下载的 pmn96cur.zip、pmnlstmn.zip 和 pma.zip 内容均已变化。pmn96cur 新增 52 条、未删除记录；pma 新增 50 条、未删除记录；pmnlstmn（月度列表）新增 52 条、移除 295 条 10 月份记录，符合月度滚动。</li>
+<li>新增记录的决定日期：510(k) 为 2026-11-30 至 2026-12-05；PMA 为 2026-11-30 至 2026-12-06。没有决定日期为 2026-12-07 或 2026-12-08 的记录。</li>
+<li>神经介入相关的新增记录（均为补充申请，决定日期早于本期窗口）：</li>
+<li>P170024/S028，Stryker Neurovascular，Surpass Elite Flow Diverter System（颅内动脉瘤血流导向装置），决定日期 <strong>2026-12-04</strong>，补充类型 30-Day Notice，补充原因 Process Change - Manufacturer/Sterilizer/Packager/Supplier。</li>
+<li>P240009/S014，Contego Medical，Neuroguard IEP Direct 3-in-1 Carotid Stent and Post-Dilatation Balloon System with Integrated Embolic Protection（颈动脉支架），决定日期 <strong>2026-12-04</strong>，30-Day Notice，制造/灭菌/包装/供应商工艺变更。</li>
+<li>P250009/S003，Balt USA, LLC，SQUID Liquid Embolic Agent（神经血管液体栓塞剂），决定日期 <strong>2026-12-02</strong>，Normal 180 Day Track No User Fee，补充原因 Postapproval Study Protocol。</li>
+<li>P990040/S039，Cerenovus, Inc.，TRUFILL n-BCA Liquid Embolic System，决定日期 <strong>2026-12-03</strong>，Normal 180 Day Track No User Fee，补充原因 Postapproval Study Protocol。</li>
+<li>K262771，A2z Radiology Ai, Inc.，a2z-Head-Triage，产品代码 QAS（放射计算机辅助分诊与通知软件），决定日期 <strong>2026-12-04</strong>，SESE（实质等同）。本期未能取得该 510(k) 的摘要或决定函（对应 PDF 路径返回 404），因此不能确认其具体适应证是否包括卒中相关的头部 CT 征象，不作为卒中影像 AI 新事件。</li>
+<li>其余新增记录涉及骨科、牙科、心血管、眼科等，不属于本刊范围；例如 P240014/S004 Stereotaxis MAGiC Ablation Catheter（2026-12-01）为心脏电生理消融导管，不是神经介入机器人。</li>
+<li>原始来源：FDA 510(k) 可下载摘录 <a href="https://www.accessdata.fda.gov/premarket/ftparea/pmn96cur.zip">https://www.accessdata.fda.gov/premarket/ftparea/pmn96cur.zip</a> ；FDA PMA 可下载摘录 <a href="https://www.accessdata.fda.gov/premarket/ftparea/pma.zip">https://www.accessdata.fda.gov/premarket/ftparea/pma.zip</a> （服务器 Last-Modified 2026-12-07 10:14 GMT）。</li>
+</ul>
+<h3>背景（不计入本期新事件）：NeuroNews 转述 SEACOAST 1 初步结果，结果首次在 SVIN 2026（2026-11-18 至 11-20）公布</h3>
+<p>NeuroNews International 于 <strong>2026-12-08 11:46:38 UTC</strong>（06:46 EST，落在本期窗口内）发布稿件，转述 SEACOAST 1 的初步结果。SEACOAST 1 是一项 2b 期、前瞻性、随机、终点盲法试验，在两个美国卒中中心纳入 <strong>90 例</strong>前循环 LVO 患者，比较全身麻醉下轻度高碳酸血症（目标 PaCO₂ 50 mmHg）与正常碳酸血症（目标 PaCO₂ 40 mmHg）。稿件写明，这些初步结果是在 SVIN 2026 年会（2026-11-18 至 11-20，拉斯维加斯）上首次公布的；研究者称，主要终点（影像侧支评分与 24 小时梗死增长）及符合方案分析将在 ISC 2027（2027-02-10 至 02-12）公布。稿件中的院内死亡率（正常碳酸血症 24% 对高碳酸血症 7%）和出院时 mRS 0–2（20% 对 44%）等差异，均来自次要终点和意向性治疗分析，研究者本人也说明这些次要终点未针对临床差异进行把握度设计。这是麻醉策略研究的媒体转述，不是器械、AI 或机器人公司的监管、融资或商业化事件，且首次公布早于本期窗口，故只作背景。</p>
+<p>原始来源：NeuroNews International，2026-12-08：<a href="https://neuronewsinternational.com/preliminary-data-indicate-potential-therapeutic-benefit-with-hypercarbic-general-anaesthesia-during-stroke-thrombectomy/">https://neuronewsinternational.com/preliminary-data-indicate-potential-therapeutic-benefit-with-hypercarbic-general-anaesthesia-during-stroke-thrombectomy/</a> （二级媒体；本期未见同期同行评审全文或试验登记结果发布）。</p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li>FDA 510(k) / De Novo / PMA：本期下载官方可下载摘录。pmn96cur.zip、pmnlstmn.zip、pma.zip 的 HTTP Last-Modified 分别为 <strong>2026-12-07 10:14:53 GMT、2026-12-07 10:14:53 GMT、2026-12-07 10:14:48 GMT</strong>（05:14 EST），三个文件内容均与 2026-12-07 日报所用文件不同，属于上期之后可见的补档。解析后，510(k) 摘录最大决定日为 <strong>2026-12-05</strong>，PMA 文件最大决定日为 <strong>2026-12-06</strong>；上期分别为 2026-11-29 和 2026-11-27。新增记录中与神经介入相关的条目见上文背景，均为补充申请。denovo.zip、res.zip、pmadec.zip 仍返回 404，因此 De Novo 决定本期未能通过官方摘录核验。openFDA 的 510(k)/PMA last_updated 为 <strong>2026-11-30</strong>，滞后于官方摘录；其日期范围查询本期返回结果（510(k) 决定日 2026-11-23 至 2026-12-08 共 72 条，PMA 2026-11-21 至 2026-12-08 共 32 条），但最新记录仍止于 11 月末。因此：<strong>已查官方摘录，其中没有决定日期为 2026-12-07 或 2026-12-08 的记录；未能核验 12 月 6 日之后是否已有尚未写入摘录的决定，也不能把 De Novo 写成已确认无新增。</strong></li>
+<li>突破性器械认定：本期打开了 Breakthrough Devices Program 页面，页面标注“Content current as of 08/31/2026”，列出的是部分已上市器械，不是认定名单；未完成公开认定名单的专项逐条检索，不能写成“已确认无新认定”。检索中见到的 XCath Iris 突破性器械认定相关报道，公司一级公告为 2026-09-10，早于本期。</li>
+<li>卒中影像AI：已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页，与 2026-12-07 日报所用页面相比，可解析文本没有新增条目；Aidoc 页面可见的最近日期为 2026-11-30，Viz.ai 为 2026-11-16。Avicenna.AI 新闻路径本期返回 404。窗口内未核实到新的卒中影像 AI 监管决定、融资或关键临床结果首次披露。上述 K262771 a2z-Head-Triage 适应证未核实。</li>
+<li>机械取栓 / 导管 / 血流导向装置等神经血管器械：已打开 Penumbra、Medtronic、Stryker、Route 92 Medical、波士顿科学、Imperative Care 和 Contego 新闻页，与上期相比可解析文本没有新增条目。波士顿科学新闻室可见的最近新闻稿为 2026-12-02 的 SEISMIQ 冠状动脉 IVL 导管 FDA 批准，属冠脉介入，不在本刊范围。Endovascular Today 新闻列表中，12 月 7 日条目仍为 Merit 收购波士顿科学外周栓塞弹簧圈组合，已在昨日日报报告。Terumo Neuro、MicroVention 新闻路径本期返回 404，Balt 站点 SSL 失败，InspireMD 投资者新闻页超时，这几家本期不能写成“已确认无新公告”。MassDevice、Fierce Medtech 和 BusinessWire 行业页直接请求返回 403；MedTech Dive 新闻 RSS 本期可读取，最新条目为 2026-12-07 11:12 EST 的波士顿科学/Merit 报道，属昨日主事件的媒体跟进。另有印度媒体 Express Healthcare 标注 2026-12-08 的稿件，内容为马哈拉施特拉邦政府与 Medtronic 的卒中救治谅解备忘录，该备忘录已在 12-07 日报的其他监测中记录，本期去重。</li>
+<li>神经介入机器人：窗口内无新的公司一级 IDE、上市或融资公告。NAVIGANTIS VASCO 的 IDE 已在 12-02 日报报告，本期去重。已打开的 XCath、Robocath、Remedy Robotics 页面与上期相比无可解析的新增条目；XCath 页面可见的最近稿件为 2026-10-08 的 TAP 试点，Robocath 页面为 2026-07-09 的 Stereotaxis 完成收购。Stereotaxis 的 investors.stereotaxis.com 因证书主机名不匹配未能打开；Navigantis 主站 SSL 失败；Microbot 新闻页超时。Stereotaxis 本期 EDGAR 未见新申报。Microbot Medical 于 <strong>2026-12-07 17:25:18 EST</strong>（EDGAR 受理 2026-12-07T22:25:18Z）提交 8-K（事项 1.01、9.01）：公司于 <strong>2026-12-01</strong> 与 B. Riley Securities 签订 ATM（按市价发行）销售协议，可出售总发行价最高 <strong>3,000 万美元</strong>的普通股；相关 S-3 注册声明（File No. 333-300359）于 2026-12-01 提交但尚未生效，生效前不得出售。这是可出售额度的协议，不是已完成的融资，金额是否实际售出未披露；Microbot 主线为外周介入机器人，且协议签署日早于本期窗口，故只作范围外背景记录。
+  原始来源：Microbot Medical 8-K（登录号 0001493152-26-055704）：<a href="https://www.sec.gov/Archives/edgar/data/883975/000149315226055704/form8-k.htm">https://www.sec.gov/Archives/edgar/data/883975/000149315226055704/form8-k.htm</a></li>
+<li>关键临床试验：已查询 ClinicalTrials.gov。按日期字段统计，LastUpdatePostDate 为 2026-12-07 的记录共 1,243 条，StudyFirstPostDate 为 2026-12-07 的共 150 条，ResultsFirstPostDate 为 2026-12-07 的共 23 条；三个字段在 2026-12-06 和 2026-12-08 的计数均为 0（上期查询时 12-07 也为 0，说明 12-07 的记录是在上期查询之后过账的）。加入本刊关键词后，更新日期为 2026-12-06 至 12-08 的共 81 条（本期读取前 50 条，后续分页请求返回 HTTP 400，未读完），首次登记 9 条，结果首次发布 0 条。已读取部分中，没有监测范围内公司产品的关键性试验终点首次披露；可见的是学术登记或更新，例如 Medtronic Neurovascular 申办的 INSPIRE Pipeline Shield 上市后研究（NCT05071963）有记录更新但无结果发布，以及一项冠脉 STEMI 抽吸取栓导管比较研究的新登记（NCT07977684，非神经介入）。由于 12-07 更新日期没有时分，且分页未读完，不能把这些计数写成“12-07 全天确认没有相关结果首次披露”。</li>
+<li>融资并购：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot 的 EDGAR submissions，并查 Merit Medical。本期窗口内（2026-12-07 12:59 UTC 至 2026-12-08 12:59 UTC）唯一新申报是上述 Microbot 的 ATM 协议 8-K。波士顿科学与 Merit 的 8-K 受理时间分别为 2026-12-07 07:09:31 EST 和 07:06:38 EST，早于本期窗口起点，已在昨日日报作为主事件报告。Penumbra 自 2026-11-20 以来仍未见新的 submissions 记录，因此波士顿科学拟收购 Penumbra 仍不能写成已经交割；美敦力拟收购 Contego 本期同样未见交割 8-K。欧盟官方案件页 M.12355 本期经网页读取核验：仍为第一阶段，通知日 2026-10-29，暂定截止日 2026-12-18（注明 2026-11-27 提交承诺后变更截止日），最近决定仍为 2026-05-07 的 Art. 4(5) 移送决定；与昨日相比没有新的第一阶段决定。
+  原始来源：欧盟竞争案件页 M.12355：<a href="https://competition-cases.ec.europa.eu/cases/M.12355">https://competition-cases.ec.europa.eu/cases/M.12355</a></li>
+<li>召回：openFDA 器械召回接口 last_updated 为 <strong>2026-12-05</strong>。对 event_date_posted 在 2026-11-20 至 2026-12-08 的记录总数仍为 104，最近过账日仍为 2026-12-02，与上期相同，提示 12-03 至 12-08 没有新增过账。FDA 早期预警/召回专题页本期仍返回 500，因此不能把 openFDA 已查写成对 FDA 全部召回渠道的完整实时核验。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断是工作日空窗，而不是有新事件被漏报。值得留意的是 FDA 摘录补档：它把 11 月 30 日至 12 月 6 日的决定补进了公开文件，但神经介入相关条目只是制造工艺和上市后研究方案类补充，不改变竞争格局。后续关键指标仍是 M.12355 在 12 月 18 日暂定截止日前是否公布第一阶段结论，波士顿科学/Merit 外周弹簧圈交易及 Penumbra 收购是否出现交割文件，以及 SEACOAST 主要影像终点在 ISC 2027 的结果。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>如果看到“FDA 数据库今天更新了，里面有 Stryker 血流导向装置的记录”，你会先核对哪两件事：这条记录的 FDA 决定日期是哪一天、是否落在本期 24 小时窗口内，以及它是新的适应证批准，还是制造工艺变更之类的补充申请？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-07）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-07</link>
