@@ -5,9 +5,77 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 21:08:25 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:09:52 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-10）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-10</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 20:58:00 +0800</pubDate>
+      <description>今天最值得先看的，是 Terumo Neuro 与中国赛诺医疗（SINOMED）旗下赛诺神畅（SINOMED NEUROVITA）的 EMEA（欧洲、中东及非洲）独家经销合作：Terumo Neuro 在落款 2026-12-09 的新闻稿中宣布，已与赛诺神畅签署独家经销协议，将在 EMEA 引进 COMETIU® 自膨式颅内药物涂层（药物洗脱）支架系统和 COMEX™ 输送型球囊扩张导管，用于颅内动脉粥样硬化性狭窄（ICAD）。赛诺医疗随后发布的公告（公告编号 2026-092，落款 2026-12-11）补充了一个关键事实：COMEX™ 的欧盟 MDR 认证证书签批时间为 2026-12-09；由于 COMETIU® 已在 2026 年 8 月获得欧盟 MDR 认证，两项产品都已取得 CE 标志，这份独家经销协议因此正式生效，公司称两款产品的“海外商业化正式启动”。
+
+它与你的关系在于：ICAD 正是大血管狭窄—慢性低灌注这条研究线中的颅内部分，而药物涂层支架是 ICAD 介入治疗里一直有争议的器械路径；这次是一家全球神经介入公司通过独家经销进入这一细分领域，而不是自己研发获批。需要分清三件事：这是经销合作，不是并购；欧盟 MDR 认证只适用于欧盟及欧洲经济区；两款产品 2025 年 8 月获得的美国 FDA 突破性器械认定不是美国上市许可。本期未见新的卒中影像 AI 监管或资本事件，也未见神经介入机器人新的监管或融资事件。
+
+建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-10<br>
+执行时间：2026-12-10 07:58（America/New_York，EST，UTC-5）；对应 2026-12-10 20:58（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-09 07:58 至 2026-12-10 07:58（America/New_York，EST，UTC-5）；对应 2026-12-09 20:58 至 2026-12-10 20:58（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>今天最值得先看的，是 <strong>Terumo Neuro 与中国赛诺医疗（SINOMED）旗下赛诺神畅（SINOMED NEUROVITA）的 EMEA（欧洲、中东及非洲）独家经销合作</strong>：Terumo Neuro 在落款 <strong>2026-12-09</strong> 的新闻稿中宣布，已与赛诺神畅签署独家经销协议，将在 EMEA 引进 COMETIU® 自膨式颅内药物涂层（药物洗脱）支架系统和 COMEX™ 输送型球囊扩张导管，用于颅内动脉粥样硬化性狭窄（ICAD）。赛诺医疗随后发布的公告（公告编号 2026-092，落款 2026-12-11）补充了一个关键事实：<strong>COMEX™ 的欧盟 MDR 认证证书签批时间为 2026-12-09</strong>；由于 COMETIU® 已在 2026 年 8 月获得欧盟 MDR 认证，两项产品都已取得 CE 标志，这份独家经销协议因此<strong>正式生效</strong>，公司称两款产品的“海外商业化正式启动”。</p>
+<p>它与你的关系在于：ICAD 正是大血管狭窄—慢性低灌注这条研究线中的颅内部分，而药物涂层支架是 ICAD 介入治疗里一直有争议的器械路径；这次是一家全球神经介入公司通过独家经销进入这一细分领域，而不是自己研发获批。需要分清三件事：这是<strong>经销合作，不是并购</strong>；欧盟 MDR 认证<strong>只适用于欧盟及欧洲经济区</strong>；两款产品 2025 年 8 月获得的美国 FDA 突破性器械认定<strong>不是美国上市许可</strong>。本期未见新的卒中影像 AI 监管或资本事件，也未见神经介入机器人新的监管或融资事件。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>“签署协议”“协议生效”“实际销售”是三个不同阶段；欧盟 MDR 认证和美国 FDA 突破性器械认定也属于不同监管体系。</strong></p>
+<ul>
+<li><strong>签署</strong>：Terumo Neuro 新闻稿落款 2026-12-09，称“已签署”独家经销协议。协议本身的签署日期没有单独披露。</li>
+<li><strong>生效</strong>：赛诺医疗公告称，协议“自两项产品均获得欧盟 CE 标志之日起正式生效”。COMETIU® 于 2026 年 8 月获得欧盟 MDR 认证；COMEX™ 的证书签批时间为 2026-12-09。因此，按赛诺医疗的说法，生效条件在 2026-12-09 满足。</li>
+<li><strong>实际销售</strong>：赛诺医疗公告同时提示，产品在欧盟上市后，“尚需在各国完成上市后登记、经销渠道建设、医院及支付准入等工作”，并称无法预测对业绩的具体影响。Terumo Neuro 新闻稿也写明，各国层面的注册、经销渠道建设、医院准入和报销“可能仍需完成”。所以“海外商业化正式启动”是公司对协议生效后进入市场导入阶段的表述，<strong>不等于已经产生销售或收入</strong>。</li>
+<li><strong>欧盟 MDR 认证</strong>：由欧盟公告机构（本例为 DEKRA Certification B.V.，编号 0344）按欧盟医疗器械法规（EU）2017/745 签发，适用于欧盟及欧洲经济区。</li>
+<li><strong>美国 FDA 突破性器械认定</strong>：2025 年 8 月，COMETIU® 与 COMEX™ 作为一体化解决方案共同获得。双方公告都明确说明，这不代表已获得美国 FDA 上市批准；Terumo Neuro 新闻稿写明两款产品“not available for sale in the United States”。</li>
+</ul>
+<h2>重要动态</h2>
+<h3>1. [Terumo Neuro / 赛诺神畅（SINOMED NEUROVITA）]：签署 EMEA 独家经销协议，引进 COMETIU® 颅内药物涂层支架与 COMEX™ 输送型球囊导管；COMEX™ 于 2026-12-09 获欧盟 MDR 认证，协议随之生效</h3>
+<p>事件时间：
+- Terumo Neuro 新闻稿落款：<strong>Aliso Viejo, Calif. – December 9, 2026</strong>，具体时分未披露。页面内结构化字段 publishDate 为 2026-12-09T00:00:00.000Z，只精确到日期，不能当作 00:00 UTC 的发布时间。
+- COMEX™ 欧盟 MDR 证书签批时间：<strong>2026 年 12 月 9 日</strong>（赛诺医疗公告载明），具体时分未披露。
+- 赛诺医疗公告（公告编号 2026-092）：董事会落款 <strong>2026 年 12 月 11 日</strong>；巨潮资讯网列表中的 announcementTime 对应 2026-12-11 00:00（Asia/Shanghai），仅日期精度；该 PDF 在巨潮服务器上的 HTTP Last-Modified 为 <strong>2026-12-10 11:32:38 GMT</strong>，即 <strong>2026-12-10 06:32（America/New_York，EST）</strong>，落在本期监测区间内；PDF 内部 CreationDate 为 2026-12-10 19:21:31（Asia/Shanghai）。
+- 首次公开日期：Terumo Neuro 新闻稿为 <strong>2026-12-09</strong>；赛诺医疗公告的公告日期为 <strong>2026-12-11</strong>，但文件在本期执行前已可从巨潮下载。
+- 时间窗判断：Terumo Neuro 新闻稿只有日期、没有时分，无法确认它发布于 2026-12-09 07:58 EST 之前还是之后；上期（2026-12-09）日报记录 Terumo Neuro 新闻路径返回 404，因此未覆盖该新闻稿。赛诺医疗公告文件的服务器时间在本期窗口内。综合来看，本期是近 7 日日报中首次报告这一事件。</p>
+<p>事件类型：商业化（EMEA 独家经销协议）+ 欧盟监管（COMEX™ 欧盟 MDR 认证）。不是并购、股权融资，也不是美国 FDA 510(k) clearance、De Novo authorization 或 PMA approval。</p>
+<p>公司及产品：
+- <strong>Terumo Neuro</strong>：总部位于美国加州 Aliso Viejo，前身为 1997 年成立的 MicroVention，2006 年被 Terumo Corporation 收购；公告称产品销往 70 多个国家。
+- <strong>赛诺神畅医疗科技有限公司（SINOMED NEUROVITA Technology Inc.）</strong>：赛诺医疗科学技术股份有限公司（Sino Medical Sciences Technology Inc.，上交所科创板 688108）的控股子公司。
+- <strong>COMETIU®</strong>：镍钛合金自膨式颅内药物涂层支架系统，采用电接枝 PBMA 基层和载西罗莫司的可降解 PLGA 聚合物，设计目标是控制颅内血管内的药物释放、促进内皮愈合、减少支架内再狭窄；适用靶血管直径 2.0–4.5 mm，病变长度最长 34 mm（Terumo Neuro 新闻稿）。2026 年 8 月获得欧盟 MDR 认证（赛诺医疗公告）。
+- <strong>COMEX™</strong>：一体化双腔、复合材料球囊微导管，用于颅内动脉狭窄的球囊扩张并输送支架，设计目标是减少器械交换；提供 0.017″ 与 0.021″ 两种内径，有效工作长度分别为 160 cm / 155 cm（赛诺医疗公告）。
+- 适应证：颅内动脉粥样硬化性狭窄的血管内血运重建。
+- 当前阶段：欧盟及欧洲经济区已获 MDR 认证；EMEA 独家经销协议已生效，进入市场导入阶段；美国未获上市许可，未在美国销售。</p>
+<p>核心事件：Terumo Neuro 宣布与赛诺神畅签署 EMEA 独家经销协议，覆盖 COMETIU® 和 COMEX™，并称这标志着 Terumo Neuro 进入 ICAD 治疗领域。赛诺医疗公告称，COMEX™ 于近日收到欧盟公告机构通知，获得欧盟 MDR 认证并取得 CE 标志，证书包括 EU Quality Management System Certificate 和 EU Technical Documentation Assessment Certificate，证书编号 <strong>2291466CE03、2291466TD03</strong>，公告机构 DEKRA Certification B.V.（0344），证书签批时间 2026 年 12 月 9 日。两项产品均获 CE 标志后，独家经销协议正式生效。<strong>协议金额、期限、最低采购量、收入分成等商业条款均未披露。</strong> 证据置信度：协议签署与生效、COMEX™ MDR 证书信息分别来自 Terumo Neuro 官网新闻稿和巨潮资讯网披露的赛诺医疗公告，均为一级来源，较高；本期读取的 NeuroNews International RSS（lastBuild 2026-12-08 22:18 UTC）和 Endovascular Today RSS 中未见该事件；由于 NeuroNews RSS 的最后构建时间早于本期窗口，不能据此断言行业媒体完全没有报道。</p>
+<p>临床意义：ICAD 是缺血性卒中的重要病因之一。颅内支架治疗 ICAD 的价值长期存在争议，本期两份公告都<strong>没有提供新的临床研究结果</strong>，因此不能把“药物涂层减少支架内再狭窄”写成已被证实的临床获益；新闻稿中“促进内皮愈合”“减少支架内再狭窄”属于产品设计目标。COMEX™ “无需交换”是否缩短手术时间、降低操作风险，同样是设计层面的公司主张，本期未见对应的临床数据。对急性大血管闭塞取栓或颅内动脉瘤治疗，本期事件没有直接影响。</p>
+<p>商业及 VC/PE 投资意义：这是“研发方 + 渠道方”的跨境合作模式：中国神经介入企业负责产品，全球神经介入公司提供 EMEA 的商业渠道和医生网络。对 Terumo Neuro 而言，它以经销方式补上 ICAD 这一产品线，而不承担前期研发；对赛诺医疗而言，它借助 Terumo Neuro 的海外渠道推进全球化。由于协议金额和条款未披露，无法量化对任何一方收入的影响。双方公告均提示各国注册、渠道、医院和支付准入仍需完成，因此商业化节奏存在不确定性。本期不引用无来源的市场规模数字。与近期波士顿科学拟收购 Penumbra、波士顿科学向 Merit 出售外周栓塞弹簧圈等交易相比，这是合作而非资产或股权交易，不能与并购等同看待。</p>
+<p>主要风险：临床证据风险——本期无新的 ICAD 支架临床结果，药物涂层支架在 ICAD 中的长期有效性和安全性仍需证据支持；监管风险——欧盟 MDR 认证不延伸至美国或其他地区，美国 FDA 突破性认定不是上市许可；商业化风险——各国准入、渠道和报销不确定，赛诺医疗公告也提示合作方资源投入不及预期或协议被调整、终止的可能；财务风险——协议条款未披露，不能推断收入贡献。</p>
+<p>原始来源：
+- Terumo Neuro 官网新闻稿（落款 2026-12-09，具体时分未披露）：<a href="https://www.terumoneuro.com/newsroom/press-releases/terumo-neuro-to-introduce-first-eu-mdr-certified-intracranial-self-expanding-drug-eluting-stent-in-emea">https://www.terumoneuro.com/newsroom/press-releases/terumo-neuro-to-introduce-first-eu-mdr-certified-intracranial-self-expanding-drug-eluting-stent-in-emea</a>
+- 赛诺医疗公告 2026-092（巨潮资讯网，公告日期 2026-12-11；PDF Last-Modified 2026-12-10 11:32:38 GMT）：<a href="https://static.cninfo.com.cn/finalpage/2026-12-11/1225719442.PDF">https://static.cninfo.com.cn/finalpage/2026-12-11/1225719442.PDF</a></p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：本期下载的 FDA 官方可下载摘录 pmn96cur.zip、pmnlstmn.zip、pma.zip，与 2026-12-08 保存的文件 MD5 一致（HTTP Last-Modified 仍为 2026-12-07 10:14 GMT）；解析后 510(k) 最大决定日为 <strong>2026-12-05</strong>，PMA 最大决定日为 <strong>2026-12-06</strong>，其中没有决定日期落在本期窗口内的神经介入相关记录。denovo.zip、res.zip、pmadec.zip 仍返回 404 页面，De Novo 决定本期未能通过官方摘录核验。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-30</strong>。结论：已查官方摘录，未见窗口内新增决定；De Novo 不能写成已确认无新增。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面本期可打开，但页面标注“Content current as of 08/31/2026”，列出的是部分已上市器械，不是认定名单。COMETIU® 与 COMEX™ 的突破性认定是 2025 年 8 月的既有事项。本期未完成新认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai、RapidAI（新闻与博客）、Aidoc、Brainomix 新闻页，与 2026-12-09 日报所用页面相比没有新增条目。Avicenna.AI 新闻路径仍返回 404。检索中见到 2026-12-09 加拿大本地媒体报道：Ridge Meadows Hospital（不列颠哥伦比亚省）在医院基金会资助下启用 RapidAI 卒中影像平台，报道称 Fraser Health 已有另外五家医院使用。这是单一医院的部署，不是新的监管、融资或关键临床结果，不列入重要动态。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：本期主事件即 Terumo Neuro 与赛诺神畅的 ICAD 药物涂层支架及球囊导管独家经销合作。已打开 Stryker、Medtronic、Penumbra 投资者页与新闻页、波士顿科学、Route 92 Medical 新闻页，与上期相比没有其他新增条目。Terumo Neuro 新闻稿列表本期可通过 newsroom 路径打开。Balt、InspireMD 投资者新闻页仍未取得有效内容（上期分别为 SSL 失败和超时），这两家本期不能写成“已确认无新公告”。</li>
+<li><strong>神经介入机器人</strong>：窗口内无新的神经介入机器人监管、上市或融资公告。Navigantis VASCO 的 IDE 已在 12-02 日报报告。Microbot Medical 于 2026-12-09 提交 8-K（EDGAR 受理 2026-12-09 08:30 EST，落在本期窗口内），内容为其 LIBERTY 系统在印度获得首项专利、在日本获得第五项相关专利，截至当日全球已授权专利 47 项；Endovascular Today 于 2026-12-09 09:28 EST 报道了 LIBERTY 的单中心回顾性研究（20 例连续门诊手术）。LIBERTY 为外周血管内介入机器人，且专利授权不是监管、融资或商业化里程碑，列为范围外背景。已打开 XCath、Robocath、Remedy Robotics 页面，与上期相比无新增条目；Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败。</li>
+<li><strong>关键临床试验</strong>：已查询 ClinicalTrials.gov。按日期字段统计，LastUpdatePostDate 为 2026-12-09 的记录共 1,054 条，StudyFirstPostDate 为 2026-12-09 的共 214 条，ResultsFirstPostDate 为 2026-12-09 的共 18 条。加入本刊关键词并读取全部分页后，ResultsFirstPostDate 在 2026-12-09 至 12-10 的关键词结果仅 1 条：Penumbra 申办的 BOLT-DVT（NCT05003843，深静脉血栓），结果首次发布日期 2026-12-10，属外周静脉，不在本刊范围。新登记中与本刊相关的学术研究包括 LVO 血管内治疗患者的血糖管理比较（NCT07983144）和全身麻醉下机械取栓的二氧化碳水平与结局（NCT07982806），均为登记而非结果披露。未核实到监测范围内公司产品的关键性试验终点首次披露。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions。本期窗口内（2026-12-09 12:58 UTC 至 2026-12-10 12:58 UTC）新增申报只有上述 Microbot 的专利 8-K。Penumbra 自 2026-11-20 以来仍无新的 submissions，波士顿科学拟收购 Penumbra 不能写成已交割。欧盟官方案件页 M.12355 本期下载内容与 2026-12-08、2026-12-09 保存的文件逐字节相同，但页面为前端渲染，静态 HTML 中没有阶段文字；沿用此前已读取的结果：第一阶段，暂定截止日 2026-12-18，本期未能重新读取阶段字段。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-05</strong>，列出的最近过账日仍为 2026-12-02。FDA 器械召回专题页本期返回 500，不能把 openFDA 已查写成对全部召回渠道的完整核验。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：窗口内最值得关注的是 Terumo Neuro 与赛诺神畅的 EMEA 独家经销合作，它把 ICAD 药物涂层支架和配套球囊导管推入欧洲市场导入阶段，体现了中国神经介入企业借助全球渠道出海的路径。但它是经销合作而非并购，协议条款未披露，欧盟 MDR 认证也不延伸至美国，商业价值取决于各国准入和临床证据积累。更大的结构性变量仍是波士顿科学拟收购 Penumbra：后续关注 M.12355 在 12 月 18 日暂定截止日前是否公布第一阶段结论，以及是否出现交割文件。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>看到“Terumo Neuro 与赛诺神畅的独家经销协议正式生效、海外商业化正式启动”时，你会怎样区分三件事：协议是否已签署、生效条件是否已满足、产品是否已在各国医院实际销售并产生收入？另外，两款产品 2025 年 8 月获得的美国 FDA 突破性器械认定，是否意味着它们可以在美国销售？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-09）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-09</link>
