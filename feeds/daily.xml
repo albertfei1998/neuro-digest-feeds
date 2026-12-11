@@ -5,9 +5,75 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:09:52 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:11:10 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-11）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-11</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 21:02:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看的，不是一条新的批准、融资或关键试验结果，而是确认窗口内出现的几条“新报道”都不是新事件。窗口内行业媒体继续报道 Terumo Neuro 与赛诺神畅（SINOMED NEUROVITA）的 EMEA 独家经销合作：NeuroNews International 于 2026-12-11 05:55（EST）发布报道，Endovascular Today 新闻列表将该条目标为 2026-12-10。这一事件已在 2026-12-10 日报作为主事件报告，本期按去重规则不重复计入。另有几篇标注 12 月 10 日或 11 日的学术研究转述，原文首次发表或研究完成时间更早，或属于单中心早期评估，不构成监测范围内产品的关键性试验终点首次披露。
+
+它与你的关系在于：ICAD（颅内动脉粥样硬化性狭窄）仍是近期最活跃的话题，但今天没有新的监管、资本或商业化进展改变上期判断。欧盟对波士顿科学收购 Penumbra 的官方案件页 M.12355 与昨日下载内容逐字节相同，此前记录为第一阶段、暂定截止日 2026-12-18，尚未到截止日。
+
+建议先读：下面“今日需要分清的一个概念”，再看“其他领域监测结果”中的检索覆盖与限制。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-11<br>
+执行时间：2026-12-11 08:02（America/New_York，EST，UTC-5）；对应 2026-12-11 21:02（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-10 08:02 至 2026-12-11 08:02（America/New_York，EST，UTC-5）；对应 2026-12-10 21:02 至 2026-12-11 21:02（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看的，不是一条新的批准、融资或关键试验结果，而是确认窗口内出现的几条“新报道”都不是新事件。窗口内行业媒体继续报道 Terumo Neuro 与赛诺神畅（SINOMED NEUROVITA）的 EMEA 独家经销合作：NeuroNews International 于 2026-12-11 05:55（EST）发布报道，Endovascular Today 新闻列表将该条目标为 2026-12-10。这一事件已在 2026-12-10 日报作为主事件报告，本期按去重规则不重复计入。另有几篇标注 12 月 10 日或 11 日的学术研究转述，原文首次发表或研究完成时间更早，或属于单中心早期评估，不构成监测范围内产品的关键性试验终点首次披露。</p>
+<p>它与你的关系在于：ICAD（颅内动脉粥样硬化性狭窄）仍是近期最活跃的话题，但今天没有新的监管、资本或商业化进展改变上期判断。欧盟对波士顿科学收购 Penumbra 的官方案件页 M.12355 与昨日下载内容逐字节相同，此前记录为第一阶段、暂定截止日 2026-12-18，尚未到截止日。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看“其他领域监测结果”中的检索覆盖与限制。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>媒体报道日期不等于事件首次公开日期；论文或研究结果的媒体转述日期，也不等于结果首次披露日期。</strong></p>
+<ul>
+<li>Terumo Neuro 新闻稿落款 2026-12-09，赛诺医疗公告文件在 2026-12-10 日报执行前已可下载；NeuroNews、Endovascular Today、MassDevice 等在 12 月 10–11 日的报道属于后续转述，没有带来新的监管决定、交易条款或交割信息，因此不是本期新事件。</li>
+<li>BASIS 试验预设 3 年随访的二次分析，Medscape 报道日期为 2026-12-10，但报道本身写明该研究信函于 2026 年 12 月 3 日在线发表于 JAMA，早于本期窗口。这是学术研究结果，不是产业事件。</li>
+<li>Neuro-Vascular Assist 术中器械追踪 AI 的美国首次评估，Bioengineer.org 标注 2026-12-11，但 Springer 页面显示原文发表于 2026-09-21；研究为单中心 21 例，原文层面不构成新的监管或商业化事件。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且此前 7 日日报未报告的主条目。</p>
+<h3>背景（不计入本期新事件）：Terumo Neuro 与赛诺神畅 EMEA 独家经销合作的行业媒体后续报道</h3>
+<ul>
+<li>事件本身：Terumo Neuro 新闻稿落款 2026-12-09，宣布与赛诺神畅签署 EMEA 独家经销协议，引进 COMETIU® 颅内药物涂层支架系统和 COMEX™ 输送型球囊扩张导管；赛诺医疗公告载明 COMEX™ 欧盟 MDR 证书签批时间为 2026-12-09，协议随之生效。已在 2026-12-10 日报报告。</li>
+<li>本期窗口内的后续报道：NeuroNews International，2026-12-11 05:55（EST）；Endovascular Today 新闻列表，标注 December 10, 2026，具体时分未披露。新闻检索结果中还出现 MassDevice（2026-12-10 17:19 GMT，即 12:19 EST）、BioSpace（2026-12-10 14:21 GMT，即 09:21 EST）和 Medical Device Network（2026-12-11 11:49 GMT，即 06:49 EST）的同事件标题，均落在本期窗口内，但未逐篇打开全文核对。</li>
+<li>判断：未见新的协议条款、监管决定或销售数据披露，按去重规则不重复列为新事件。</li>
+<li>来源：<a href="https://neuronewsinternational.com/terumo-neuro-enters-icad-treatment-market-via-sinomed-distribution-agreement/">https://neuronewsinternational.com/terumo-neuro-enters-icad-treatment-market-via-sinomed-distribution-agreement/</a> ；<a href="https://evtoday.com/news">https://evtoday.com/news</a> ；原始公告见 2026-12-10 日报所列 Terumo Neuro 新闻稿与赛诺医疗公告。</li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内的学术研究转述与范围外动态</h3>
+<ul>
+<li>BASIS 试验 3 年随访二次分析（症状性重度颅内动脉粥样硬化性狭窄，球囊成形术联合强化药物 vs 单纯强化药物）：Medscape 2026-12-10 报道，报道称研究信函 2026-12-03 在线发表于 JAMA；报道给出的 3 年责任动脉区域死亡或卒中风险为联合治疗组 4.4%、单纯药物组 12.3%，475 例（94.8%）完成 3 年随访。首次发表早于窗口，且为学术研究，不作本期产业事件。<a href="https://www.medscape.com/viewarticle/balloon-angioplasty-cuts-long-term-stroke-risk-2026a1001btp">https://www.medscape.com/viewarticle/balloon-angioplasty-cuts-long-term-stroke-risk-2026a1001btp</a></li>
+<li>Neuro-Vascular Assist 术中器械追踪 AI 美国首次评估：Bioengineer.org 标注 2026-12-11；原文 Clinical Neuroradiology，Springer 页面标注 Published: 21 September 2026。单中心 21 例神经介入手术。<a href="https://link.springer.com/article/10.1007/s00062-026-01723-8">https://link.springer.com/article/10.1007/s00062-026-01723-8</a></li>
+<li>MMA 栓塞液体栓塞剂用量与慢性硬膜下血肿结局的回顾性多中心队列（MESH 登记，313 例）：Bioengineer.org 标注 2026-12-10，学术研究，不是产品监管或商业事件。<a href="https://bioengineer.org/liquid-embolic-volume-was-not-linked-to-mmae-outcomes/">https://bioengineer.org/liquid-embolic-volume-was-not-linked-to-mmae-outcomes/</a></li>
+<li>Stryker Amplified IVL（Pulse Peripheral Intravascular Lithotripsy System）获 FDA 510(k) clearance：Stryker 新闻页标注 10-Dec-2026，属外周血管钙化病变，不在神经介入监测范围。<a href="https://www.stryker.com/us/en/about/news.html">https://www.stryker.com/us/en/about/news.html</a></li>
+<li>FDA 更新 AI 医疗器械授权清单（The Imaging Wire 页面标注 December 10, 2026）：覆盖截至 2026 年 9 月底的授权，累计 1,709 项，属于汇总清单更新，不是新的单项监管决定。<a href="https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/">https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/</a></li>
+<li>赛诺医疗在巨潮资讯网出现公告日期为 2026-12-12 的 5 份公告（独立董事辞任与补选、董事会决议、临时股东会通知等），PDF 服务器 Last-Modified 为 2026-12-11 08:36:30 GMT，即 2026-12-11 03:36（EST），在本期窗口内；按标题属于公司治理事项，与 Terumo 合作无新的披露，不作产业事件。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：本期下载的 FDA 官方可下载摘录 pmn96cur.zip、pmnlstmn.zip、pma.zip 与 2026-12-10 保存的文件 MD5 一致，HTTP Last-Modified 仍为 2026-12-07 10:14 GMT；解析后 510(k) 最大决定日为 <strong>2026-12-05</strong>，PMA 最大决定日为 <strong>2026-12-06</strong>，其中没有决定日落在本期窗口内的神经介入相关记录。denovo.zip、res.zip、pmadec.zip 仍返回 404，De Novo 决定未能通过官方摘录核验。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-30</strong>，最新记录决定日分别为 2026-11-29 和 2026-11-27。FDA 在线 510(k)/PMA 数据库按决定日期检索时返回反爬验证页，未能使用。Stryker 新闻页公布的 Amplified IVL 510(k)（2026-12-10，外周）说明摘录滞后于公司公告。结论：已查官方摘录，未见窗口内新增决定；摘录之后是否已有尚未写入的决定，以及 De Novo，均不能写成已确认无新增。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面本期可打开，但该页不是认定名单。本期未完成新认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai 新闻页（最近一条 2026-11-16）、RapidAI 新闻与博客页（博客最近一条 2026-11-19）、Aidoc 新闻页（最近一条 2026-11-30）、Brainomix 新闻页（最近一条 2026-12-07，已在此前日报处理），与上期相比均无窗口内新公告。Avicenna.AI 新闻路径仍返回 404；检索到的 Bracco/Avicenna.AI UPTUNITY™ Aneurysm 510(k) 为 2026-11-13 的既有事项。窗口内检索到的 ChatGPT 识别卒中症状个案报道属于通用聊天机器人轶事，不是医疗器械产品事件。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：已打开 Stryker、Medtronic、Penumbra、波士顿科学、Route 92 Medical、Imperative Care、Contego 新闻或投资者页，除上述 Stryker 外周 IVL 外，未见窗口内神经介入新公告。Terumo Neuro newsroom 本期可打开，最新一条为 2026-12-10 标注的 Terumo Neuro 与赛诺神畅新闻稿（上期已报告），无更新条目。MicroVention 旧路径返回 404。Balt 站点 SSL 失败，InspireMD 投资者新闻页超时，这两家本期不能写成“已确认无新公告”；InspireMD 的 EDGAR 申报与上期一致，无新文件。</li>
+<li><strong>神经介入机器人</strong>：窗口内无新的神经介入机器人监管、上市或融资公告。已打开 XCath（最近一条 2026-10-08）、Robocath（最近一条 2026-07-09）、Remedy Robotics 页面，与上期相比无新增。Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败，这两家官网本期未能核验；Stereotaxis 的 EDGAR 申报与上期一致，无新文件。Navigantis VASCO 的 IDE 已在此前日报报告。</li>
+<li><strong>关键临床试验</strong>：已查询 ClinicalTrials.gov。查询时 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-11 的记录均为 0；为 2026-12-10 的分别为 1,346、211、22 条。加入本刊关键词并读取全部分页后，2026-12-10 至 12-11 的结果首次发布仅 1 条：Penumbra 申办的 BOLT-DVT（NCT05003843，深静脉血栓），结果首次发布日期 2026-12-10，属外周静脉，且上期已记录。新登记中未见监测范围内公司产品的关键性试验；ACT-LATE（NCT07985978，急性缺血性卒中晚期溶栓，University of Calgary）等为学术药物研究登记。未核实到监测范围内的关键性试验终点首次披露。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions，均与 2026-12-10 保存的文件逐字节相同，窗口内无新申报。Penumbra 自 2026-11-20 以来仍无新的 submissions，波士顿科学拟收购 Penumbra 不能写成已交割。SEC 当前 8-K 列表和全文检索接口分别返回 403 和 500，未能用于交叉核验。欧盟官方案件页 M.12355 与 2026-12-10 保存文件逐字节相同，页面为前端渲染，本期未重新读取阶段字段；沿用此前记录：第一阶段，暂定截止日 2026-12-18。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-05</strong>，列出的最近过账日仍为 2026-12-02，未见其后的神经介入相关召回过账。FDA 器械召回专题页本期连接被远端关闭，不能把 openFDA 已查写成对全部召回渠道的完整核验。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS（lastBuild 2026-12-11 10:55 UTC）和 Vascular News RSS（lastBuild 2026-12-11 10:20 UTC）本期已更新；Endovascular Today 首页与新闻列表可打开，其 RSS 返回 403。MedTech Dive、MassDevice、Fierce Medtech、BusinessWire 直接请求返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内未见本刊范围的相关公司稿。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：窗口内没有新的监管决定、融资并购或关键临床结果改变近期格局。ICAD 仍是话题中心，但今天的报道是对 Terumo Neuro 与赛诺神畅 EMEA 独家经销合作的后续转述，以及 BASIS 试验 3 年随访等学术结果的媒体报道，均不构成新的商业化节点。结构性变量仍是波士顿科学拟收购 Penumbra：后续关注 M.12355 在 12 月 18 日暂定截止日前是否公布第一阶段结论，以及是否出现交割文件；同时关注 FDA 官方摘录是否更新到 12 月上旬之后的决定。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>如果今天看到 NeuroNews 在 12 月 11 日报道“Terumo Neuro 进入 ICAD 治疗领域”，你会怎样判断它是不是本期的新事件？可以先核对原始公告的落款日期，以及过去 7 日日报是否已经报告过同一事件。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-10）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-10</link>
