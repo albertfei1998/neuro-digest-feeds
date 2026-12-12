@@ -5,9 +5,89 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 21:11:10 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:12:11 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-12）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-12</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看的，是窗口内出现的一组关于波士顿科学拟收购 Penumbra 的媒体报道。Seeking Alpha 于 2026-12-11 12:12（ET）报道，援引交易人士转述的 Capitol Forum 报告，称欧盟委员会将在第一阶段审查后对该交易给予附条件批准；GuruFocus 等同日报道延续了这一说法。本期核对了一级来源：欧盟官方案件页 M.12355 与昨日下载内容逐字节相同；该页面背后的官方案件数据仍显示案件处于第一阶段，暂定截止日为 2026-12-18，最近一项决定仍是 2026-05-07 的移送决定；欧盟委员会 12 月 10 日、11 日的每日新闻中列出的并购批准也不涉及本案。因此，这些报道属于对审查结果的预期性转述，不是欧盟已经公布的决定。
+
+它与你的关系在于：这笔收购是近期神经介入领域最大的结构性变量，任何关于欧盟审查结果的信号都值得关注，但在官方案件页出现第一阶段决定之前，不能写成“已获欧盟附条件批准”，更不能写成交易已交割。波士顿科学与 Penumbra 的 SEC 申报记录与上期逐字节相同，也未见交割相关 8-K。
+
+建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的背景条目和“其他领域监测结果”。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-12<br>
+执行时间：2026-12-12 07:57（America/New_York，EST，UTC-5）；对应 2026-12-12 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-11 07:57 至 2026-12-12 07:57（America/New_York，EST，UTC-5）；对应 2026-12-11 20:57 至 2026-12-12 20:57（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看的，是窗口内出现的一组关于波士顿科学拟收购 Penumbra 的媒体报道。Seeking Alpha 于 2026-12-11 12:12（ET）报道，援引交易人士转述的 Capitol Forum 报告，称欧盟委员会将在第一阶段审查后对该交易给予附条件批准；GuruFocus 等同日报道延续了这一说法。本期核对了一级来源：欧盟官方案件页 M.12355 与昨日下载内容逐字节相同；该页面背后的官方案件数据仍显示案件处于第一阶段，暂定截止日为 2026-12-18，最近一项决定仍是 2026-05-07 的移送决定；欧盟委员会 12 月 10 日、11 日的每日新闻中列出的并购批准也不涉及本案。因此，这些报道属于对审查结果的预期性转述，不是欧盟已经公布的决定。</p>
+<p>它与你的关系在于：这笔收购是近期神经介入领域最大的结构性变量，任何关于欧盟审查结果的信号都值得关注，但在官方案件页出现第一阶段决定之前，不能写成“已获欧盟附条件批准”，更不能写成交易已交割。波士顿科学与 Penumbra 的 SEC 申报记录与上期逐字节相同，也未见交割相关 8-K。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的背景条目和“其他领域监测结果”。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>媒体援引的“报告”或市场传闻，不等于监管机构已经作出并公布的决定。</strong></p>
+<ul>
+<li>媒体层面：Seeking Alpha 的标题本身带有“- report”，正文写的是“according to traders, who cited a Capitol Forum report”，即交易人士转述第三方研究报告的预期，不是欧盟委员会的公告。</li>
+<li>官方层面：欧盟并购审查的第一阶段结论以欧盟委员会作出的决定为准，并会反映在官方案件页的决定记录中。本期读取的官方案件数据显示，M.12355 仍为第一阶段，暂定截止日 2026-12-18，最近决定仍为 2026-05-07 的 Art. 4(5) 移送决定，没有新的第一阶段决定，也没有进入第二阶段的记录。</li>
+<li>交易层面：即使欧盟作出附条件批准，交易仍需满足其他司法辖区的审查（报道提到美国 FTC 的审查尚未结束）和交割条件；“预期获批”“获批”“交割”是三个不同阶段。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、且此前 7 日日报未报告的主条目。</p>
+<h3>背景（不计入本期新事件）：媒体报道称欧盟委员会将对波士顿科学收购 Penumbra 给予附条件批准，官方案件数据尚未显示决定</h3>
+<ul>
+<li>事件时间：媒体报道日期 2026-12-11。Seeking Alpha 页面标注 2026-12-11 12:12 PM ET；goldesel 发布于 2026-12-11 17:15:11 UTC（12:15 EST）；GuruFocus 报道分别为 2026-12-11 18:16 GMT（13:16 EST）和 20:51 GMT（15:51 EST）。均在本期窗口内。欧盟委员会的决定日期：尚无。</li>
+<li>事件类型：并购反垄断审查的媒体预期性报道，不是监管决定。</li>
+<li>公司及产品：Boston Scientific Corporation 拟收购 Penumbra, Inc.（报道沿用约 145 亿美元的交易规模）。</li>
+<li>核心事件：Seeking Alpha 称，据交易人士援引的 Capitol Forum 报告，欧盟委员会将在第一阶段审查后附条件批准该交易，并称监管机构认为 11 月 27 日提出的补救措施足以批准交易；报道同时称延长后的第一阶段审查将于“下周五”到期，交易仍在等待美国 FTC 批准。GuruFocus 的报道内容与此一致。以上均为媒体转述，Capitol Forum 原文未能获取。</li>
+<li>一级来源核对：欧盟官方案件页 M.12355 与 2026-12-11 保存的文件逐字节相同。本期进一步读取该页面所用的官方案件数据：审查阶段为第一阶段（FormalInvestigationPhase1Merger），暂定截止日 2026-12-18，时间线事件仅有“2026-11-27 提交承诺后变更截止日”，最近决定为 2026-05-07 的决定，决定记录仅 1 条。欧盟委员会新闻列表中，12 月 10 日、11 日的每日新闻分别报道了其他并购案的批准，未见 M.12355。</li>
+<li>临床意义：无直接临床意义；若最终附条件批准并涉及剥离，可能影响相关产品线的归属，但目前没有任何官方条件内容可供判断。</li>
+<li>商业及VC/PE投资意义：报道称当日波士顿科学股价上涨 4.8%、Penumbra 上涨 0.8%（Seeking Alpha 说法；GuruFocus 页面显示的涨幅不同）。市场对审查结果的预期会影响交易完成概率的定价，但预期不等于决定。</li>
+<li>主要风险：把预期性报道写成已获批；把欧盟审查进展写成交易已交割；报道中的补救措施内容未经官方确认。</li>
+<li>原始来源：</li>
+<li>欧盟竞争案件页 M.12355：<a href="https://competition-cases.ec.europa.eu/cases/M.12355">https://competition-cases.ec.europa.eu/cases/M.12355</a></li>
+<li>欧盟委员会每日新闻 2026-12-11：<a href="https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814">https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814</a></li>
+<li>Seeking Alpha，2026-12-11 12:12 PM ET：<a href="https://seekingalpha.com/news/4681744-penumbraboston-scientific-set-to-get-ec-approval---report">https://seekingalpha.com/news/4681744-penumbraboston-scientific-set-to-get-ec-approval---report</a></li>
+<li>goldesel，2026-12-11：<a href="https://goldesel.de/aktien/news/boston-scientific-aktie-eu-freigabe-fur-penumbra-ubernahme-erwartet">https://goldesel.de/aktien/news/boston-scientific-aktie-eu-freigabe-fur-penumbra-ubernahme-erwartet</a></li>
+<li>GuruFocus，2026-12-11：<a href="https://www.gurufocus.com/news/9253012/boston-scientific-bsx-nears-eu-antitrust-clearance-for-145b-penumbra-deal">https://www.gurufocus.com/news/9253012/boston-scientific-bsx-nears-eu-antitrust-clearance-for-145b-penumbra-deal</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内的登记更新、召回、公司例行公告与学术转述</h3>
+<ul>
+<li>Stryker Neurovascular 的 DELIVER 上市后登记 DELIVER-I 队列（颅内囊内治疗器械 Contour、Neqstent、Trenza）在 ClinicalTrials.gov 首次发布，首次发布日期 2026-12-11；记录显示首次提交日期 2026-11-23，实际开始日期 2026-11-19，预计入组 300 例。这是上市后观察性登记的登记信息公开，不是新的监管决定或临床结果。<a href="https://clinicaltrials.gov/study/NCT07989787">https://clinicaltrials.gov/study/NCT07989787</a></li>
+<li>FDA 器械召回数据库显示，Heraeus Medical Components 的 Navilyst、Spectrum 血管导丝及部分散装非无菌导丝因亲水涂层可能脱落、颗粒进入血流而启动召回，FDA 列为 I 类，FDA 召回发布日期 2026-12-11；召回记录中的通知信日期为 2026-11-04。产品分类为导管导丝（DQX），未见神经血管专用标注，不作为神经介入召回事件。<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223934">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfRES/res.cfm?id=223934</a></li>
+<li>InspireMD 于 2026-12-11 16:05 ET 公告，向一名新入职非高管员工授予 18,000 股限制性股票作为入职激励，授予日 2026-12-07。属于员工股权激励，不是融资或并购。<a href="https://www.globenewswire.com/news-release/2026/12/11/3420253/0/en/inspiremd-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html">https://www.globenewswire.com/news-release/2026/12/11/3420253/0/en/inspiremd-announces-inducement-grants-under-nasdaq-listing-rule-5635-c-4.html</a></li>
+<li>华脉泰科（北京华脉泰科医疗器械股份有限公司）北交所 IPO“过会”：上海证券报经新浪财经转载（2026-12-12 12:41，按北京时间理解）报道，北京证券交易所上市委员会于 2026-12-11 召开 2026 年第 89 次审议会议，审议结果显示华脉泰科符合发行条件、上市条件和信息披露要求；北交所曾于 12 月 4 日公示该会议定于 2026-12-11 上午 9 时（北京时间）召开。按北京时间 12 月 11 日白天计算，结果披露早于本期窗口起点（北京时间 2026-12-11 20:57），属于窗口前事件，上期日报未收录，本期首次记录为背景。金融界转述每日经济新闻称，公司 2025 年三类主动脉产品收入占主营业务收入 86.24%；上海证券报称其主营主动脉、外周及冠脉、神经介入及通路领域医疗器械。拟募资约 2.51 亿元（媒体报道）。上市委审议通过不等于完成发行上市或完成融资，后续仍需提交注册并取得注册结果。北交所项目页本期返回跳转页，未能直接打开核对；本期未见提交注册或注册结果的披露。<a href="https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvyhr4457530.shtml">https://finance.sina.com.cn/roll/2026-12-12/doc-inkcvyhr4457530.shtml</a> ；<a href="https://m.jrj.com.cn/madapter/finance/2026/12/11225459473065.shtml">https://m.jrj.com.cn/madapter/finance/2026/12/11225459473065.shtml</a></li>
+<li>Terumo Neuro 与赛诺神畅 EMEA 独家经销合作：证券之星 2026-12-12 04:40（EST）仍有后续报道；赛诺医疗在巨潮资讯网没有新增公告。该合作已在 2026-12-10 日报报告，去重。</li>
+<li>取栓术中靶向脑降温试验 CHILL-ART 与 FOCUS：MedPage Today 2026-12-11 报道；同类结果此前已有 2026 年 5 月的会议报道（TCTMD 页面日期 2026-05-08）。学术研究结果，且非首次披露。<a href="https://www.medpagetoday.com/cardiology/interventionalcardiology/124243">https://www.medpagetoday.com/cardiology/interventionalcardiology/124243</a></li>
+<li>涂层血流导向装置与非涂层装置比较的 21 例随机试验：Bioengineer.org 标注 2026-12-12，学术小样本研究转述，不是监管或商业事件。<a href="https://bioengineer.org/small-randomized-trial-finds-no-stenosis-advantage-for-coated-stent/">https://bioengineer.org/small-randomized-trial-finds-no-stenosis-advantage-for-coated-stent/</a></li>
+<li>XCath Iris 突破性器械认定：BioWorld 页面日期显示 2026-12-11，但文章本身日期为 2026-09-16，XCath 官网列出的相关新闻为 2026-09-10，属于旧内容重新出现。</li>
+<li>enVVeno TAVVE 关键性试验首例患者（Endovascular Today RSS 2026-12-11 17:17 GMT，即 12:17 EST）：静脉瓣膜，不在神经介入范围。Stryker Amplified IVL 510(k)（外周）已在此前日报记录为范围外。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：本期下载的 FDA 官方可下载摘录 pmn96cur.zip、pmnlstmn.zip、pma.zip 与 2026-12-11 保存的文件 MD5 一致，HTTP Last-Modified 仍为 2026-12-07 10:14 GMT；解析后 510(k) 最大决定日为 <strong>2026-12-05</strong>，PMA 最大决定日为 <strong>2026-12-06</strong>，没有决定日落在本期窗口内的记录。denovo.zip、res.zip、pmadec.zip 仍返回 404。FDA 在线 De Novo 数据库本期可检索，决定日期 2026-11-01 至 2026-12-12 共 3 条，最新决定日为 2026-11-10，均为体外诊断或非血管外科器械。FDA 在线 510(k)/PMA 数据库提交检索时返回验证页，未能使用。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-30</strong>。结论：已查官方摘录和 De Novo 在线库，未见窗口内新增决定；摘录之后是否已有尚未写入的 510(k)/PMA 决定，不能写成已确认无新增。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面本期可打开，页面标注内容更新至 08/31/2026，列出的是已获上市授权的突破性器械，不是认定名单。本期未完成新认定名单的专项检索；检索到的 XCath 相关页面为旧文章。不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai 新闻页（最近一条 2026-11-16）、RapidAI 新闻与博客页（博客最近一条 2026-11-19）、Aidoc 新闻页（最近一条 2026-11-30）、Brainomix 新闻页（最近一条 2026-12-07，已在此前日报处理），可见文字与上期相比均无变化。Avicenna.AI 新闻路径仍返回 404，未能通过官网核验。窗口内检索到的 ChatGPT 识别卒中症状个案报道属于通用聊天机器人轶事，不是医疗器械产品事件。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：已打开 Stryker、Medtronic、Penumbra、波士顿科学、Route 92 Medical、Imperative Care、Contego 新闻或投资者页，可见文字与上期相比无变化。Terumo Neuro newsroom 本期可打开，最新一条仍为标注 2026-12-10 的赛诺神畅合作新闻稿，可见文字与上期一致。MicroVention 旧路径返回 404。Balt 站点 SSL 失败，InspireMD 投资者新闻页超时或返回 403，这两家官网本期未能核验；InspireMD 的 EDGAR 申报与上期一致，其 12 月 11 日公告见上文背景条目。</li>
+<li><strong>神经介入机器人</strong>：窗口内无新的神经介入机器人监管、上市或融资公告。已打开 XCath（最近一条 2026-10-08）、Robocath（最近一条 2026-07-09）、Remedy Robotics 页面（仍展示 2026-11-16 已报道的 B 轮融资），与上期相比无新增。Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败，这两家官网本期未能核验；Stereotaxis 的 EDGAR 申报与上期一致。</li>
+<li><strong>关键临床试验</strong>：已查询 ClinicalTrials.gov。查询时 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-12 的记录均为 0；为 2026-12-11 的分别为 1,190、223、15 条。加入本刊关键词并读取全部分页后，结果首次发布共 2 条：BOLT-DVT（NCT05003843，外周静脉，上期已记录）和一项 TAVR 相关研究（NCT05093764，非神经介入）。新登记中与监测范围相关的是上述 Stryker DELIVER-I 上市后登记队列；其余为学术研究登记。Imperative Care CLEAR-IT（NCT07350499）和 MicroVention 复杂动脉瘤登记（NCT06215105）在 12 月 11 日有记录更新，前者为外周/肺血管研究，后者未见结果发布。未核实到监测范围内的关键性试验终点首次披露。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions，均与 2026-12-11 保存的文件逐字节相同，窗口内无新申报。Penumbra 最近一份 8-K 仍为 2026-10-29，Medtronic 最近一份 8-K 仍为 2026-11-24，波士顿科学拟收购 Penumbra 与美敦力拟收购 Contego 均不能写成已交割。SEC 当前 8-K 列表本期可打开，所列条目时间范围为 2026-12-11 16:15 至 17:30（EST），其中没有上述公司；SEC 全文检索本期可访问，以 Penumbra 为关键词检索 12 月 10–12 日，仅有基金持仓类文件。欧盟 M.12355 见上文背景条目。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-11</strong>，最近过账日为 2026-12-09，12 月 8–9 日过账的召回中未见神经介入相关产品。FDA 器械召回数据库本期可按发布日期检索，发布日期 2026-12-11 的记录共 19 条，其中血管导丝召回见上文背景条目，其余为影像软件、输液港、透析设备等；没有 12 月 10 日或 12 日发布的记录。FDA 器械召回专题页本期连接被远端关闭。</li>
+<li><strong>中国资本市场相关</strong>：本期新闻检索中出现华脉泰科北交所上市委审议通过的报道，见上文背景条目；该事件早于本期窗口，且公司收入以主动脉产品为主。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS 未更新（lastBuild 仍为 2026-12-11 10:55 UTC），首页最新仍为 Terumo Neuro 与赛诺神畅的报道；Vascular News RSS 已更新（lastBuild 2026-12-11 17:27 UTC），最新条目为 Xeltis 与 Stryker 外周 IVL，均不在范围内；Endovascular Today 首页与 RSS（/rss）可打开，新闻列表页本期返回 403。MassDevice 本期可打开，MedTech Dive、Fierce Medtech、BusinessWire 返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内未见本刊范围的相关公司稿。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：窗口内没有新的官方监管决定、融资并购或关键临床结果改变近期格局。最需要辨别的是关于 M.12355 的媒体报道：它来自交易人士援引的第三方报告，官方案件数据仍显示第一阶段、暂定截止日 12 月 18 日，因此只能视为市场预期。后续关注官方案件页是否在截止日前公布第一阶段决定及其条件，以及波士顿科学、Penumbra 是否出现交割文件；同时关注 FDA 官方摘录是否更新到 12 月上旬之后的决定。以上为分析判断，不构成确定的收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>如果今天看到“欧盟委员会将对波士顿科学收购 Penumbra 给予附条件批准”的报道，你会先核对哪三个信息，来判断它是预期、决定还是交割？可以依次看报道是否标明消息来自第三方报告、官方案件页是否已记录第一阶段决定，以及 SEC 是否出现交割相关 8-K。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-11）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-11</link>
