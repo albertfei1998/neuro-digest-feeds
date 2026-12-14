@@ -5,9 +5,92 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:11:59 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 21:09:51 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-14）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-14</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 21:02:00 +0800</pubDate>
+      <description>今天最值得先看的，是 美敦力（Medtronic）宣布完成对 Contego Medical 的收购。美敦力新闻稿日期为 2026-12-14，PR Newswire 标注 06:45 ET，落在本期监测区间内。此前（2026-11-16）美敦力宣布拟以 3.80 亿美元收购这家颈动脉器械公司，当时交易尚未完成；今天的公告写明“acquisition now closed”，交易状态由“已宣布、待交割”变为“已交割”。
+
+它与你的关系在于：颈动脉狭窄是缺血性卒中的重要病因之一，Contego 的 Neuroguard IEP 系列把颈动脉支架与栓塞保护整合在一起；交易完成后，美敦力称将“很快”开始商业化新获 FDA 批准的 Neuroguard IEP Direct（经颈动脉血运重建，TCAR-IEP）。这是一家大型器械公司把颈动脉防卒中产品线纳入自身体系的实际落地，对颈动脉介入的竞争格局和医院采购选择有参考意义。需要注意：完成收购公告本身没有带来新的临床数据，也没有披露或有付款金额。
+
+另一件值得留意的背景：FDA 官方 510(k) 可下载摘录今天更新（上次更新为 2026-12-07），补入了 12 月 7 日至 13 日的决定，其中有 iSchemaView（RapidAI）的 Rapid ICHq，FDA 决定日为 2026-12-08，属于 510(k) 实质等同（SESE）。它的决定日早于本期窗口，且 510(k) 摘要文件尚未公开，因此作为背景记录，不计入本期新事件。
+
+建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-14<br>
+执行时间：2026-12-14 08:02（America/New_York，EST，UTC-5）；对应 2026-12-14 21:02（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-13 08:02 至 2026-12-14 08:02（America/New_York，EST，UTC-5）；对应 2026-12-13 21:02 至 2026-12-14 21:02（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>今天最值得先看的，是 <strong>美敦力（Medtronic）宣布完成对 Contego Medical 的收购</strong>。美敦力新闻稿日期为 2026-12-14，PR Newswire 标注 06:45 ET，落在本期监测区间内。此前（2026-11-16）美敦力宣布拟以 3.80 亿美元收购这家颈动脉器械公司，当时交易尚未完成；今天的公告写明“acquisition now closed”，交易状态由“已宣布、待交割”变为“已交割”。</p>
+<p>它与你的关系在于：颈动脉狭窄是缺血性卒中的重要病因之一，Contego 的 Neuroguard IEP 系列把颈动脉支架与栓塞保护整合在一起；交易完成后，美敦力称将“很快”开始商业化新获 FDA 批准的 Neuroguard IEP Direct（经颈动脉血运重建，TCAR-IEP）。这是一家大型器械公司把颈动脉防卒中产品线纳入自身体系的实际落地，对颈动脉介入的竞争格局和医院采购选择有参考意义。需要注意：完成收购公告本身没有带来新的临床数据，也没有披露或有付款金额。</p>
+<p>另一件值得留意的背景：FDA 官方 510(k) 可下载摘录今天更新（上次更新为 2026-12-07），补入了 12 月 7 日至 13 日的决定，其中有 iSchemaView（RapidAI）的 <strong>Rapid ICHq</strong>，FDA 决定日为 2026-12-08，属于 510(k) 实质等同（SESE）。它的决定日早于本期窗口，且 510(k) 摘要文件尚未公开，因此作为背景记录，不计入本期新事件。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看第 1 条的核心事件与风险。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>“宣布拟收购”和“完成收购（交割）”是两个不同阶段；完成收购也不等于新产品已经开始销售。</strong></p>
+<ul>
+<li><strong>宣布拟收购</strong>：2026-11-16 06:45 ET，美敦力宣布拟以 3.80 亿美元（另有未披露的收购后付款）收购 Contego Medical，当时公司称预计在其财年第三季度交割，须满足惯常交割条件。</li>
+<li><strong>完成收购</strong>：2026-12-14 06:45 ET，美敦力公告称已完成收购，原文为“today announced it has completed its acquisition of Contego Medical”，并写明“With the acquisition now closed”。这才是交割。</li>
+<li><strong>开始商业化</strong>：同一份公告称，交易完成后美敦力“will soon move into commercialization”Neuroguard IEP Direct。这是对未来商业化的表述，不是已经开始销售的确认。</li>
+<li>另外，Neuroguard IEP Direct 的 FDA 批准发生在 2026-11-04（PMA 补充申请 P240009/S006），早于本次交割；今天的公告没有新的 FDA 决定。</li>
+</ul>
+<h2>重要动态</h2>
+<h3>1. [Medtronic / Contego Medical]：美敦力宣布完成对 Contego Medical 的收购，交易估值 3.80 亿美元，另有潜在收购后付款</h3>
+<ul>
+<li>事件时间：美敦力新闻稿日期 2026-12-14；PR Newswire 页面标注 <strong>Dec 14, 2026, 06:45 ET</strong>（America/New_York，EST），即 2026-12-14 19:45（Asia/Shanghai）。NeuroNews International 报道时间为 2026-12-14 12:10 UTC（07:10 EST）。交割本身发生的具体时分未披露。</li>
+<li>事件类型：并购交割（已宣布的并购完成交割）。不是 FDA 决定，也不是融资。</li>
+<li>公司及产品：收购方 Medtronic plc（NYSE: MDT）。标的 Contego Medical, Inc.，私营公司，产品包括 Neuroguard IEP 系统（经股、经桡颈动脉支架置入）、Neuroguard IEP Direct 系统（经颈动脉入路的 TCAR-IEP）和 Excipio 血栓清除装置（外周）。美敦力称自 2025 年起经销 Contego 产品。</li>
+<li>核心事件：美敦力宣布已完成对 Contego Medical 的收购。公告称交易估值 3.80 亿美元，另有“potential payments post-acquisition”，或有付款金额未披露；公司预计该交易对美敦力调整后 EPS 在 FY27 和 FY28 为轻微稀释，此后为中性至增厚（公司前瞻表述）。公告称交易完成后，美敦力将很快开始商业化新获 FDA 批准的 Neuroguard IEP Direct。美敦力新闻列表新增该稿，原先位于列表上的 2026-11-30 肾动脉去神经导管新闻稿被替换下去。截至本期复核，美敦力在 SEC EDGAR 的申报记录与上期保存的文件相同，最近一份 8-K 仍为 2026-11-24；SEC 当前 8-K 列表中也未见美敦力 8-K。</li>
+<li>临床意义：颈动脉血运重建（CEA、CAS、TCAR）的目标是降低卒中风险，术中栓塞保护用于减少操作相关栓塞。本期公告没有提供新的临床结果；公告脚注引用的 PERFORMANCE 系列等研究是既有数据，不是本期新披露。完成收购改变的是产品归属和商业化主体，不改变现有临床证据的强度。</li>
+<li>商业及 VC/PE 投资意义：【分析判断】这是 11 月 16 日宣布的交易按计划完成，说明美敦力把颈动脉血运重建作为重点布局方向，并把 TCAR-IEP 这一新适应证产品纳入自身商业化体系。对 Contego 的既有投资方（公告列出 Hatteras Venture Partners、U.S. Venture Partners、Lightstone Ventures、Amzak Health）而言，交割意味着退出实现，但因或有付款未披露，最终回报金额无法确定。对颈动脉支架领域的其他公司（如 InspireMD）而言，大型公司完成整合后，渠道和培训资源的竞争可能加强，但这是判断，不是已观察到的市场份额变化。</li>
+<li>主要风险：或有付款金额和条件未披露，实际总对价可能高于 3.80 亿美元；新产品商业化“很快开始”没有给出具体时间；整合、培训和医院准入存在执行风险；本期未见美敦力就交割提交 8-K，交易细节的公开披露仍以新闻稿为限。</li>
+<li>原始来源：</li>
+<li>美敦力官网新闻稿，2026-12-14：<a href="https://news.medtronic.com/2026-12-14-Medtronic-completes-acquisition-of-Contego-Medical,-expanding-leadership-in-next-generation-carotid-therapies">https://news.medtronic.com/2026-12-14-Medtronic-completes-acquisition-of-Contego-Medical,-expanding-leadership-in-next-generation-carotid-therapies</a></li>
+<li>PR Newswire 同稿，Dec 14, 2026, 06:45 ET：<a href="https://www.prnewswire.com/news-releases/medtronic-completes-acquisition-of-contego-medical-expanding-leadership-in-next-generation-carotid-therapies-302966280.html">https://www.prnewswire.com/news-releases/medtronic-completes-acquisition-of-contego-medical-expanding-leadership-in-next-generation-carotid-therapies-302966280.html</a></li>
+<li>NeuroNews International，2026-12-14：<a href="https://neuronewsinternational.com/medtronic-completes-acquisition-of-contego-medical/">https://neuronewsinternational.com/medtronic-completes-acquisition-of-contego-medical/</a></li>
+<li>拟收购公告（背景），美敦力，2026-11-16：<a href="https://news.medtronic.com/2026-11-16-Medtronic-to-acquire-Contego-Medical,-expanding-access-to-next-generation-carotid-therapies">https://news.medtronic.com/2026-11-16-Medtronic-to-acquire-Contego-Medical,-expanding-access-to-next-generation-carotid-therapies</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：FDA 510(k) 摘录更新，补入 iSchemaView（RapidAI）Rapid ICHq 的 510(k) 实质等同决定（决定日 2026-12-08）</h3>
+<ul>
+<li>事件时间：FDA 决定日期 <strong>2026-12-08</strong>，具体时分未披露，早于本期窗口。首次在官方可下载摘录中出现：本期下载的摘录 HTTP Last-Modified 为 2026-12-14 10:28 GMT（05:28 EST），在本期窗口内；上期摘录的最新决定日为 2026-12-05。</li>
+<li>事件类型：FDA 510(k) clearance（决定为实质等同 SESE）。不是 PMA approval，也不是 De Novo authorization。</li>
+<li>公司及产品：申请人 iSchemaView（RapidAI），器械名称 Rapid ICHq，510(k) 编号 K262930，受理日期 2026-08-21，传统 510(k)。FDA 在线记录显示分类名称为“Automated Radiological Image Processing Software”，产品代码 QIH（法规 892.2050），并标注“Predetermined Change Control Plan Authorized: Yes”。</li>
+<li>核心事件：本期与上期摘录逐条比对，新增 78 条记录，其中包含 K262930。作为对照，同一申请人的 Rapid ICH (v4.0)（K262301，决定日 2026-10-09）分类为“Radiological Computer-Assisted Triage And Notification Software”，产品代码 QAS。K262930 的 510(k) 摘要 PDF 本期返回 404，因此其具体预期用途、是否输出出血量化结果，本期无法从 FDA 文件核实；名称中的“q”含义也不能据此推定。RapidAI 新闻页和博客页与上期相比无变化，新闻检索未见公司就 Rapid ICHq 发布的公告。</li>
+<li>判断：卒中影像 AI 相关的 FDA 510(k) 决定，但决定日在窗口之前，且首次出现于本期更新的摘录，按背景记录。</li>
+<li>来源：FDA 510(k) 在线记录 K262930：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262930</a> ；FDA 510(k) 在线记录 K262301：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262301">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262301</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内首次披露的境外注册、注册临床研究和会议数据</h3>
+<ul>
+<li><strong>赛诺医疗 AUCURA™ 血流导向密网支架获哥伦比亚 INVIMA 注册证</strong>：赛诺医疗自愿性披露公告（公告编号 2026-096）董事会落款 2026 年 12 月 15 日，PDF 内部创建时间为 2026-12-14 18:25:55（北京时间），新浪财经快讯时间为 2026-12-14 18:27:44（北京时间），即约 05:27（EST），在本期窗口内。公告载明：赛诺神畅于 2026 年 5 月递交申报，注册证编号 INVIMA 2026DM-0034146，<strong>证书批准时间为 2026 年 12 月 9 日</strong>，有效期 10 年；公司称这是该产品首次在海外取得注册证。批准日早于窗口，属窗口内首次披露，作为背景记录。哥伦比亚注册证只适用于哥伦比亚，不代表美国或欧盟上市许可。<a href="https://static.cninfo.com.cn/finalpage/2026-12-15/1225725394.PDF">https://static.cninfo.com.cn/finalpage/2026-12-15/1225725394.PDF</a></li>
+<li><strong>鑫云生科 Neuro-IVUS 脑血管介入超声影像系统启动注册临床研究</strong>：动脉网文章（新浪财经转载，2026-12-14 14:12 北京时间，即 01:12 EST）称，2026 年 12 月 9 日该系统注册临床研究首次专家会在中国医学科学院北京协和医学院举行，项目由中国医学科学院生物医学工程研究所与鑫云生科共同推进。事件发生在 12 月 9 日，报道在窗口内。这是注册临床研究启动，不是注册获批，也不是研究结果。<a href="https://cj.sina.com.cn/articles/view/5334569296/13df71150001029rku">https://cj.sina.com.cn/articles/view/5334569296/13df71150001029rku</a></li>
+<li><strong>EESIS-FR 一年随访影像分析</strong>：NeuroNews International 2026-12-14 04:15（EST）报道，eCLIPs 装置（Evasc Neurovascular）治疗未破裂宽颈分叉部动脉瘤的 EESIS-FR 研究 12 个月完全闭塞率为 78.2%，数据在 2026 BRAIN 会议（12 月 7–9 日，伦敦）首次报告。属于会议报告的学术研究结果，不是监管或商业事件。<a href="https://neuronewsinternational.com/one-year-eesis-fr-analysis-reveals-78-2-complete-occlusion-rate-with-dedicated-wide-neck-bifurcation-aneurysm-device/">https://neuronewsinternational.com/one-year-eesis-fr-analysis-reveals-78-2-complete-occlusion-rate-with-dedicated-wide-neck-bifurcation-aneurysm-device/</a></li>
+<li><strong>欧盟 M.12355（波士顿科学拟收购 Penumbra）</strong>：欧盟官方案件页 HTML 与上期保存文件逐字节相同；本期读取的官方案件数据中，M.12355 的 3 条记录与上期逐字段一致：仍为第一阶段，暂定截止日 2026-12-18，最近一项决定仍为 2026-05-07。欧盟委员会新闻列表 12 月 14 日的新文件均与本案无关。波士顿科学、Penumbra 的 SEC 申报记录与上期相同，未见交割 8-K。</li>
+<li>其他：Maple Ridge News 2026-12-14 07:00（EST）的 Ridge Meadows Hospital 卒中 AI 报道，对应 2026-12-09 启用 RapidAI，已在 2026-12-10 日报记录；华脉泰科北交所过会的后续报道再次出现，已在 2026-12-12 日报作为背景记录；LIBREXIA 卒中三期试验结果为药物研究，不在本刊范围；波士顿科学空气栓塞相关召回讨论涉及的是血管内超声导管，本期 FDA 召回数据库中没有新的相关发布。</li>
+<li>上期窗口止于 2026-12-13 08:00（EST），本期窗口始于 08:02（EST），中间 2 分钟间隔内，新闻检索未见相关条目。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：<strong>存在动态。</strong> 本期下载的 pmn96cur.zip 与 pmnlstmn.zip 与 2026-12-13 保存的文件 MD5 不同，HTTP Last-Modified 为 2026-12-14 10:28 GMT；pmn96cur 新增 78 条，决定日分布为 12 月 7 日 15 条、8 日 8 条、9 日 13 条、10 日 16 条、11 日 23 条、12 日 2 条、13 日 1 条，另有 26 条旧记录仅咨询委员会代码等字段变化，没有删除记录。新增记录中，与本刊范围相关的是上述 Rapid ICHq（K262930）；Rebrain Software Suite (v1)（K262577，决定日 2026-12-09，QIH）所属公司公开资料显示其产品用于功能神经外科靶点定位，不属神经介入；ClearPoint Neuro 的 IRRAflow（K260853，决定日 2026-12-09）分类为中枢神经系统分流装置，属神经外科，不属血管内神经介入。pma.zip 与上期 MD5 一致，PMA 最大决定日仍为 <strong>2026-12-06</strong>。denovo.zip、res.zip、pmadec.zip 仍返回 404。FDA 在线 De Novo 数据库本期可检索，决定日期 2026-11-01 至 2026-12-14 共 4 条，新增的是 DEN260005 乳腺癌定位系统（决定日 2026-12-10），不在本刊范围。FDA 在线 510(k) 检索被重定向、PMA 检索返回验证或处理页面，但单个 510(k) 记录页可以打开。openFDA 的 510(k)/PMA last_updated 仍为 <strong>2026-11-30</strong>。12 月 14 日当天的决定是否已写入摘录，不能确认。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面可打开，标注内容更新至 08/31/2026，列出的是已获上市授权的突破性器械，不是认定名单。本期未完成新认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai 新闻页、RapidAI 新闻与博客页、Aidoc 新闻页、Brainomix 新闻页，可见文字与上期相比均无变化。Avicenna.AI 新闻路径仍返回 404，其首页可打开，首页所列最新新闻仍为 2026-11-13。Rapid ICHq 见上文背景。Google News 对“Avicenna AI”的检索首次返回 429，重试后可打开但没有相关条目。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：<strong>存在动态</strong>，即美敦力完成收购 Contego（第 1 条）。已打开 Stryker、Medtronic、Penumbra、波士顿科学、Route 92 Medical、Imperative Care、Contego 新闻或投资者页；除美敦力外，可见文字与上期相比无变化。Terumo Neuro 的 /news/ 路径返回 404，改开 newsroom，最新一条仍为 2026-12-10 的赛诺神畅合作新闻稿。MicroVention 旧路径返回 404。Balt 站点 SSL 失败；InspireMD 投资者新闻页超时，这两家官网本期未能核验，但 InspireMD 的 EDGAR 申报与上期一致。赛诺医疗 AUCURA 哥伦比亚注册证见上文背景。</li>
+<li><strong>神经介入机器人</strong>：窗口内无新的神经介入机器人监管、上市或融资公告。已打开 XCath、Robocath、Remedy Robotics 页面，与上期相比无新增。Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败，Microbot 投资者新闻页超时，这三家官网未能核验；Stereotaxis 与 Microbot 的 EDGAR 申报与上期一致。新闻检索中出现 Stereotaxis 被移出罗素指数的报道，属于指数调整，不是公司经营事件。</li>
+<li><strong>关键临床试验</strong>：已查询 ClinicalTrials.gov。查询时 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-12、2026-12-13 和 2026-12-14 的记录均为 0；为 2026-12-11 的分别为 1,190、223、15 条，与上期相同。截至本期查询，ClinicalTrials.gov 尚未出现周末及周一的更新记录。加入本刊关键词检索，结果与上期核对范围一致，未核实到监测范围内的关键性试验终点首次披露。</li>
+<li><strong>融资并购</strong>：<strong>存在动态</strong>，即美敦力完成收购 Contego（第 1 条）。已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions，均与 2026-12-13 保存的文件逐字节相同；执行后再次复核美敦力、Penumbra、波士顿科学、Merit Medical，仍相同。波士顿科学—Merit 外周弹簧圈 7.50 亿美元资产购买协议（2026-12-06 签署）未见交割信息；波士顿科学拟收购 Penumbra 未见交割 8-K。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-11</strong>。FDA 器械召回数据库本期可按发布日期检索，发布日期 2026-12-12 至 2026-12-14 的记录共 6 条，全部为上期已记录的 Brainlab 颅脑电磁导航软件 I 类召回（范围外），没有 12 月 13 日或 14 日新发布的记录。FDA 器械召回专题页本期连接被远端关闭。</li>
+<li><strong>中国资本市场相关</strong>：<strong>存在动态</strong>，即赛诺医疗公告 AUCURA 血流导向密网支架获哥伦比亚注册证（见背景）。巨潮资讯网赛诺医疗公告列表已出现该公告。华脉泰科北交所过会仅见后续报道。未见范围内公司的新 IPO、融资或并购披露。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS 已更新（lastBuild 2026-12-14 12:27 UTC），新增美敦力完成收购 Contego 和 EESIS-FR 两条；Vascular News RSS 已更新（lastBuild 2026-12-14 12:10 UTC），新增美敦力完成收购 Contego。Endovascular Today RSS 与新闻列表本期可打开，最新条目仍为 2026-12-11。MedTech Dive 首页返回 403，其 RSS 可打开，最新一条仍为 2026-12-11。MassDevice、Fierce Medtech、BusinessWire 返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内本刊范围的稿件为美敦力完成收购 Contego（06:45 ET）；另有 E2 静脉血栓清除平台 ENGULF 研究结果（08:00 ET），属静脉，不在范围。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：美敦力完成收购 Contego，颈动脉器械整合由“待交割”变为“已交割”，后续看 Neuroguard IEP Direct 商业化启动时间和或有付款披露；美敦力截至本期未见相关 8-K。FDA 510(k) 摘录更新后补入的 Rapid ICHq 决定于 12 月 8 日，预期用途待摘要公开后判断。欧盟 M.12355 仍处第一阶段，暂定截止日 12 月 18 日，是本周重点监管节点。以上为分析判断，不构成收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>如果一家公司今天宣布“完成收购”，而几周前宣布的是“拟收购”，你会分别用哪些信息确认交易已经交割、以及被收购产品是否已经开始销售？可以看公司公告中是否写明“completed”或“closed”，以及之后是否有关于商业化启动的单独公告。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-13）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-13</link>
