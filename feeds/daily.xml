@@ -5,9 +5,101 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:09:51 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:10:39 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-15）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-15</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 20:58:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看的背景，是 赛诺医疗公告其控股子公司赛诺神畅的 AUCURA™ 血流导向密网支架获得欧盟 MDR 认证、取得 CE 标志。公告（编号 2026-097）的 PDF 在 2026-12-15 18:14（北京时间，即 05:14 EST）生成，在本期监测区间内首次公开；但公告载明的证书签批时间是 2026 年 12 月 14 日，具体时分未披露。昨天（2026-12-14）的日报对同一产品的哥伦比亚注册证采用了同样的处理：批准日早于窗口、窗口内首次披露的，作为背景记录。本期沿用这一口径，因此今天是空日报，这条认证放在背景中说明。
+
+它与你的关系在于：血流导向密网支架是颅内动脉瘤血管内治疗的核心器械之一。欧盟 MDR 认证意味着一款中国自主研发的密网支架通过了欧盟公告机构对技术文件和质量管理体系的审查，欧洲市场可能多一个竞争者。但认证是市场准入，不等于已经开始在欧盟销售；公告本身也写明，上市后仍需完成登记、经销渠道建设和医院及支付准入。本期没有新的临床数据。
+
+其他背景：FDA 的 PMA 可下载摘录本期内容有更新，补入了决定日为 12 月 7 日至 11 日的 47 条记录，其中与本刊相关的只有波士顿科学 Carotid Wallstent 的一项 30 天通知类制造工艺变更（决定日 12 月 9 日）；德国神经介入公司 Acandis 宣布将在意大利和澳大利亚设立直营，官网页面发布于 12 月 14 日 03:56 EST，早于本期窗口，列为背景。欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化。
+
+建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的背景条目。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-15<br>
+执行时间：2026-12-15 07:58（America/New_York，EST，UTC-5）；对应 2026-12-15 20:58（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-14 07:58 至 2026-12-15 07:58（America/New_York，EST，UTC-5）；对应 2026-12-14 20:58 至 2026-12-15 20:58（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看的背景，是 <strong>赛诺医疗公告其控股子公司赛诺神畅的 AUCURA™ 血流导向密网支架获得欧盟 MDR 认证、取得 CE 标志</strong>。公告（编号 2026-097）的 PDF 在 2026-12-15 18:14（北京时间，即 05:14 EST）生成，在本期监测区间内首次公开；但公告载明的证书签批时间是 <strong>2026 年 12 月 14 日</strong>，具体时分未披露。昨天（2026-12-14）的日报对同一产品的哥伦比亚注册证采用了同样的处理：批准日早于窗口、窗口内首次披露的，作为背景记录。本期沿用这一口径，因此今天是空日报，这条认证放在背景中说明。</p>
+<p>它与你的关系在于：血流导向密网支架是颅内动脉瘤血管内治疗的核心器械之一。欧盟 MDR 认证意味着一款中国自主研发的密网支架通过了欧盟公告机构对技术文件和质量管理体系的审查，欧洲市场可能多一个竞争者。但认证是市场准入，不等于已经开始在欧盟销售；公告本身也写明，上市后仍需完成登记、经销渠道建设和医院及支付准入。本期没有新的临床数据。</p>
+<p>其他背景：FDA 的 PMA 可下载摘录本期内容有更新，补入了决定日为 12 月 7 日至 11 日的 47 条记录，其中与本刊相关的只有波士顿科学 Carotid Wallstent 的一项 30 天通知类制造工艺变更（决定日 12 月 9 日）；德国神经介入公司 Acandis 宣布将在意大利和澳大利亚设立直营，官网页面发布于 12 月 14 日 03:56 EST，早于本期窗口，列为背景。欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的背景条目。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>欧盟 MDR 认证（CE 标志）是市场准入，不等于已经开始销售；“事件发生日期”和“首次公开日期”也要分开看。</strong></p>
+<ul>
+<li><strong>认证本身</strong>：赛诺医疗公告载明，AUCURA™ 获得由公告机构 DEKRA Certification B.V.（编号 0344）按 MDR（EU）2017/745 签发的 EU Quality Management System Certificate 和 EU Technical Documentation Assessment Certificate，证书编号 2291466TD04、2291466CE04，证书签批时间 2026 年 12 月 14 日。这是欧盟体系下的合格评定，不是美国 FDA 的 510(k) clearance、De Novo authorization 或 PMA approval。</li>
+<li><strong>商业化</strong>：公告在风险提示中写明，产品在欧盟上市后“尚需完成上市后登记、经销渠道建设、医院及支付准入等工作”，市场开发“具有极大的不确定性”。因此不能把获得 CE 标志写成已经在欧洲开始销售。</li>
+<li><strong>日期</strong>：事件发生日期是证书签批的 2026 年 12 月 14 日（具体时分未披露）。首次公开日期按文件生成时间判断，约为 2026-12-15 05:14 EST；公告董事会落款为 2026 年 12 月 16 日，晚于文件实际生成时间，不能作为公开时间。</li>
+<li>另外，公告称本次认证“仅在欧盟及欧洲经济区范围内适用”，不构成其他国家或地区注册进展的依据。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、发生在监测区间内、且此前 7 日日报未报告的主条目。</p>
+<h3>背景（不计入本期新事件）：赛诺医疗 / 赛诺神畅 AUCURA™ 血流导向密网支架获得欧盟 MDR 认证，取得 CE 标志；证书签批时间 2026-12-14</h3>
+<ul>
+<li>事件时间：</li>
+<li>证书签批时间（事件发生日期）：<strong>2026 年 12 月 14 日</strong>（公告载明），具体时分未披露。</li>
+<li>首次公开：赛诺医疗自愿性披露公告（公告编号 2026-097），董事会落款 <strong>2026 年 12 月 16 日</strong>；PDF 内部 CreationDate 为 <strong>2026-12-15 18:14:14（北京时间）</strong>，巨潮服务器 Last-Modified 为 <strong>2026-12-15 18:22:21（北京时间）</strong>；证券之星转述标注 2026-12-15 18:20:57，每日经济新闻（凤凰网转载）标注 2026-12-15 18:31，新浪财经转述标注 2026-12-15 19:02。按文件生成时间，首次公开约为 <strong>2026-12-15 05:14（EST）</strong>，在本期监测区间内。</li>
+<li>归类判断：证书签批日的具体时分未披露，无法确认其落在本期窗口起点（12 月 14 日 07:58 EST，即北京时间 20:58）之后；首次公开在本期窗口内。按“早于 24 小时发生、本期首次公开的事件原则上不计入本期新事件”的口径，并与 2026-12-14 日报对同一产品哥伦比亚注册证的处理一致，本期作为背景记录。</li>
+<li>事件类型：欧盟监管（欧盟 MDR 认证 / CE 标志）。不是美国 FDA 决定，不是融资或并购，也不是商业上市公告。</li>
+<li>公司及产品：赛诺医疗科学技术股份有限公司（上交所科创板 688108）的控股子公司赛诺神畅医疗科技有限公司。产品为 AUCURA™ 血流导向密网支架，公告称由支架、输送导丝和导入鞘管组成，支架由钴铬镍-铂合金丝编织而成、表面有高分子涂层；预期用途为自膨胀管状血管植入物，可改变载瘤动脉内的血流方向，减少动脉瘤内的血流流入，并促进动脉瘤闭塞。证书到期时间为 2031 年 2 月 1 日 / 2031 年 12 月 1 日（公告原文如此列出两个日期）。</li>
+<li>核心事件：公司公告称，赛诺神畅“于近日收到欧盟公告机构通知”，AUCURA™ 获得按 MDR 签发的认证证书并取得 CE 标志。公司称该认证表明产品符合 MDR 要求，“有望增强公司在海外神经介入市场的竞争力”。公告未披露欧盟上市时间、经销安排或销售数据。昨天日报记录的哥伦比亚 INVIMA 注册证（批准时间 2026-12-09）是另一司法辖区的注册，两者相互独立。2026-12-10 日报报告的 Terumo Neuro 与赛诺神畅 EMEA 独家经销协议涉及的是 COMETIU® 和 COMEX™，本期公告没有提到 AUCURA 的欧洲经销安排，不能推定 AUCURA 也在该协议范围内。</li>
+<li>临床意义：血流导向密网支架通过改变载瘤动脉血流、促进瘤内血栓形成来治疗颅内动脉瘤，是宽颈、梭形等复杂动脉瘤的重要治疗方式之一。本期公告没有提供新的临床结果；公告中的预期用途描述的是产品用途，不是疗效证据。对临床而言，认证增加的是欧洲可用产品的潜在选择，实际使用还取决于上市后的准入和证据积累。</li>
+<li>商业及 VC/PE 投资意义：【分析判断】同一产品在一周内先后披露哥伦比亚注册证和欧盟 MDR 认证，显示赛诺神畅在推进出血类产品的海外注册。对欧洲血流导向装置市场而言，新增一个获得 CE 标志的竞争者可能影响长期竞争格局，但这是判断，不是已观察到的市场份额变化。欧盟准入之后的实际收入取决于登记、渠道和支付准入，公告明确表示无法预测对业绩的具体影响，本期不推断收入或市场规模。</li>
+<li>主要风险：认证不等于销售，欧盟上市后的登记、渠道、医院和支付准入存在不确定性；公告未披露欧洲经销合作方；公告未提供欧盟临床评价所依据的研究细节；搜狐等平台同期发布的评论性文章包含“溯及生效”“与柏林夏里特医学院合作”等说法，本期公告原文中没有这些内容，不予采信。</li>
+<li>原始来源：</li>
+<li>赛诺医疗公告 2026-097（巨潮资讯网 PDF）：<a href="https://static.cninfo.com.cn/finalpage/2026-12-16/1225728238.PDF">https://static.cninfo.com.cn/finalpage/2026-12-16/1225728238.PDF</a></li>
+<li>证券之星转述，2026-12-15 18:20:57（北京时间）：<a href="https://stock.stockstar.com/RB2026121500031219.shtml">https://stock.stockstar.com/RB2026121500031219.shtml</a></li>
+<li>新浪财经转述，2026-12-15 19:02（北京时间）：<a href="https://finance.sina.com.cn/stock/bxjj/2026-12-15/doc-inkefhin7454377.shtml">https://finance.sina.com.cn/stock/bxjj/2026-12-15/doc-inkefhin7454377.shtml</a></li>
+<li>哥伦比亚注册证公告 2026-096（背景），巨潮资讯网：<a href="https://static.cninfo.com.cn/finalpage/2026-12-15/1225725394.PDF">https://static.cninfo.com.cn/finalpage/2026-12-15/1225725394.PDF</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：FDA PMA 摘录内容更新，补入波士顿科学 Carotid Wallstent 的 30 天通知类工艺变更</h3>
+<ul>
+<li>事件时间：PMA 决定日期 <strong>2026-12-09</strong>，具体时分未披露，早于本期窗口。本期下载的 pma.zip 与上期 MD5 不同，压缩包内文件时间戳由 2026-12-07 00:41 变为 2026-12-14 00:40，但 HTTP Last-Modified 仍显示 2026-12-14 10:28 GMT。</li>
+<li>事件类型：PMA 补充申请中的 30-Day Notice（制造工艺变更），不是新的 PMA approval，也不涉及适应证变化。</li>
+<li>核心事件：与上期摘录逐条比对，新增 47 条，没有删除记录；决定日分布为 12 月 7 日 3 条、8 日 3 条、9 日 18 条、10 日 15 条、11 日 8 条。其中 P050019/S044 波士顿科学 CAROTID WALLSTENT MONORAIL ENDOPROSTHESIS，补充原因为“Process Change - Manufacturer/Sterilizer/Packager/Supplier”，决定日 2026-12-09。其余新增记录中，雅培 Deep Brain Stimulation 补充申请和 Mobia Medical Vivistim 配对迷走神经刺激系统属于神经调控或康复，不属血管内神经介入。</li>
+<li>判断：例行工艺变更，决定日在窗口之前，作为背景记录。</li>
+<li>来源：FDA PMA 可下载摘录：<a href="https://www.accessdata.fda.gov/premarket/ftparea/pma.zip">https://www.accessdata.fda.gov/premarket/ftparea/pma.zip</a> ；PMA 记录页 P050019/S044：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P050019S044">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P050019S044</a> （本期该记录页返回 400，未能打开核对）</li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内首次看到或再次出现的产业动态与后续报道</h3>
+<ul>
+<li><strong>Acandis 将在意大利和澳大利亚设立直营</strong>：Acandis 官网英文页面的 WordPress 发布时间为 2026-12-14 08:56:56 GMT（03:56 EST），德文页面为 07:33:51 GMT（02:33 EST），均早于本期窗口起点，也早于上期窗口截止时间 08:02 EST，但上期未记录；NeuroNews International 于 2026-12-15 09:55 UTC（04:55 EST）报道。公司称新子公司自 2027 年 1 月 4 日起运营，负责当地销售、临床和技术支持、医生培训等，澳大利亚子公司的业务也覆盖新西兰。属于商业布局调整，不是监管或融资事件；事件早于本期 24 小时窗口，作为背景记录。<a href="https://acandis.com/en/international-expansion-italy-australia/">https://acandis.com/en/international-expansion-italy-australia/</a> ；<a href="https://neuronewsinternational.com/acandis-to-establish-direct-operations-in-italy-and-australia/">https://neuronewsinternational.com/acandis-to-establish-direct-operations-in-italy-and-australia/</a></li>
+<li><strong>美敦力完成收购 Contego Medical 的后续报道</strong>：MedTech Dive（12 月 14 日 11:34 EST）、MassDevice（16:52 EST）、Endovascular Today 新闻列表（12 月 14 日）等在窗口内继续报道，已在 2026-12-14 日报作为主事件报告，去重。美敦力 EDGAR 本期新增 2 份 Form 4（2026-12-14 提交），为高管因税款代扣处置股份（交易代码 F），与收购无关；未见美敦力就交割提交 8-K。</li>
+<li><strong>Stereotaxis 董事增持</strong>：Stereotaxis 于 2026-12-14 提交 Form 4（受理时间 2026-12-15 00:38 UTC，即 12 月 14 日 19:38 EST），董事 Paul J. Isaac 于 12 月 11 日和 14 日分别买入 21,753 股和 50,000 股。属于内部人交易披露，不是公司经营、融资或监管事件。</li>
+<li><strong>欧盟 M.12355（波士顿科学拟收购 Penumbra）</strong>：欧盟官方案件页 HTML 与上期逐字节相同；官方案件数据中 M.12355 的 3 条记录与上期逐字段一致，仍为第一阶段，暂定截止日 2026-12-18，最近一项决定仍为 2026-05-07。窗口内出现“Boston Scientific Rises as Penumbra Deal Clearance Hopes Build”（Quiver Quantitative / Moomoo，12 月 14 日 12:37 EST）等市场评论，不是官方决定。波士顿科学、Penumbra 的 SEC 申报记录与上期相同。</li>
+<li><strong>卒中影像 AI 相关转述</strong>：台湾商传媒 2026-12-15 09:38（台北时间）转述印度新德里“Stroke &amp; AI 2026”研讨会的专家观点，属于会议报道，不是产品或监管事件。Brainomix 新闻页新增一条 2026 年 12 月 14 日的网络研讨会条目（关于 Net Water Uptake），属于学术推广内容。</li>
+<li><strong>ClinicalTrials.gov 登记更新</strong>：NCT06143488（低 NIHSS 大血管闭塞卒中血管内治疗对比最佳药物治疗）当前状态为 TERMINATED，终止原因写明数据与安全监查委员会建议提前终止，原因是 EVT 组症状性颅内出血过多；该记录最后更新提交日为 2026-12-07，发布日为 2026-12-14，本期无法获取版本历史，不能确认终止状态是何时首次登记的。这是研究者发起的临床试验登记信息，不是企业事件，作为背景记录。<a href="https://clinicaltrials.gov/study/NCT06143488">https://clinicaltrials.gov/study/NCT06143488</a></li>
+<li>范围外：LIBREXIA 卒中三期药物试验结果、E2 Hēlo 静脉血栓清除平台 ENGULF 研究结果、Bentley 覆膜支架获加拿大批准、美敦力 Hugo 手术机器人普外科 510(k)（2026-11-17 公告的旧闻重现）均不在本刊范围。</li>
+<li>上期窗口止于 2026-12-14 08:02（EST），本期窗口始于 07:58（EST），4 分钟重叠时段内，新闻检索未见上期未报的相关条目。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：<strong>已查，510(k) 无新增；PMA 摘录有更新。</strong> pmn96cur.zip 与 pmnlstmn.zip 与 2026-12-14 保存的文件逐字节相同，HTTP Last-Modified 仍为 2026-12-14 10:28 GMT，最新 510(k) 决定日仍为 <strong>2026-12-13</strong>；上期背景记录的 Rapid ICHq（K262930，决定日 2026-12-08）的 510(k) 摘要 PDF 本期仍返回 404。pma.zip 内容更新，新增 47 条（见上文背景），PMA 最大决定日为 <strong>2026-12-11</strong>。denovo.zip、res.zip、pmadec.zip 仍返回 404。FDA 在线 De Novo 数据库本期可检索，决定日期 2026-11-01 至 2026-12-15 共 4 条，与上期相同，最新为 DEN260005（决定日 2026-12-10，范围外）。FDA 在线 510(k) 和 PMA 检索及单个记录页本期返回 400，未能核验。openFDA 的 510(k)/PMA last_updated 为 <strong>2026-12-07</strong>（上期为 2026-11-30），最新决定日分别为 2026-12-05 和 2026-12-06。12 月 14 日及之后的 510(k) 决定是否已作出，不能确认。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面可打开，可见文字与上期相同，该页面列出的是已获上市授权的突破性器械，不是认定名单。本期未完成新认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：<strong>已查未发现</strong>新的监管、融资或商业化公告。已打开 Viz.ai 新闻页、RapidAI 新闻与博客页、Aidoc 新闻页、Brainomix 新闻页；除 Brainomix 新增网络研讨会条目外，可见文字与上期相比无变化。Avicenna.AI 新闻路径仍返回 404，其首页可见文字与上期相同，最新新闻仍为 13/11/2026。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：<strong>存在背景动态</strong>，即赛诺医疗 AUCURA 获欧盟 MDR 认证（见背景，不计入本期新事件）。已打开 Stryker、Medtronic、Penumbra、波士顿科学、Route 92 Medical、Imperative Care、Contego 新闻或投资者页，可见文字与上期相比无变化。Terumo Neuro 的 /news/ 路径返回 404，其 newsroom 可见文字与上期相同，最新一条仍为 2026-12-10。MicroVention 旧路径返回 404。Balt 站点 SSL 失败；InspireMD 投资者新闻页超时，这两家官网本期未能核验，但 InspireMD 的 EDGAR 申报与上期一致。Acandis 直营布局见背景。</li>
+<li><strong>神经介入机器人</strong>：<strong>已查未发现</strong>新的神经介入机器人监管、上市或融资公告。已打开 XCath、Robocath、Remedy Robotics 页面，与上期相比无新增。Stereotaxis 投资者页证书主机名不匹配，Navigantis 主站 SSL 失败，Microbot 投资者新闻页超时，这三家官网未能核验；Stereotaxis EDGAR 新增一份董事增持 Form 4（见背景），Microbot 的 EDGAR 申报与上期一致。</li>
+<li><strong>关键临床试验</strong>：<strong>已查未发现</strong>监测范围内的关键性试验终点首次披露。ClinicalTrials.gov 中 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-14 的记录分别为 1,199、251、33 条；为 2026-12-12、2026-12-13 和 2026-12-15 的均为 0。加入本刊关键词检索，LastUpdatePostDate 共 73 条、StudyFirstPostDate 共 16 条、ResultsFirstPostDate 共 3 条，已全部读取；ResultsFirstPostDate 中与卒中相关的是药物研究 Scp776（NCT05585606），范围外。NCT06143488 的提前终止登记见背景。</li>
+<li><strong>融资并购</strong>：<strong>已查未发现</strong>本期窗口内新宣布或完成的范围内融资并购。已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions；除美敦力和 Stereotaxis 新增 Form 4 外，其余与 2026-12-14 保存的文件相比没有新增申报。波士顿科学—Merit 外周弹簧圈资产购买协议未见交割信息；波士顿科学拟收购 Penumbra 未见交割 8-K。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-12</strong>（上期为 2026-12-11），发布日期 2026-12-10 至 2026-12-15 的召回记录共 19 条，最新发布日期仍为 <strong>2026-12-11</strong>，其中包括上期已记录的 Heraeus 血管导丝召回，未见神经介入相关新召回。FDA 器械召回数据库本期返回 400，未能按发布日期核验。FDA 器械召回专题页本期连接被远端关闭。</li>
+<li><strong>中国资本市场相关</strong>：<strong>存在背景动态</strong>，即赛诺医疗公告 2026-097（见背景，不计入本期新事件）。巨潮资讯网赛诺医疗公告列表新增该公告。华脉泰科北交所过会仅见后续报道，已在 2026-12-12 日报作为背景记录。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS 已更新（lastBuild 2026-12-15 09:55 UTC），新增 Acandis 一条；Vascular News RSS 已更新（lastBuild 2026-12-15 12:48 UTC），新增 Bentley 一条（范围外）。Endovascular Today 首页本期返回 403，新闻列表可打开，新增美敦力完成收购 Contego 和 E2 ENGULF 两条；其 RSS 返回 403。MedTech Dive 首页返回 403，其 RSS 可打开，窗口内本刊相关的只有美敦力完成收购 Contego 的后续报道。MassDevice、Fierce Medtech、BusinessWire 返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内未见本刊范围的新稿件。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：过去 24 小时没有符合筛选标准的重大新增事件。背景中的赛诺医疗 AUCURA 获欧盟 MDR 认证，是中国血流导向装置进入欧洲的准入节点，但公告写明上市后仍需登记、渠道和支付准入，不宜外推为收入贡献；后续关注其欧洲经销安排。FDA 510(k) 摘录未更新，12 月 14 日之后的决定待摘录更新后核对。欧盟 M.12355 仍处第一阶段，暂定截止日 12 月 18 日，是本周重点监管节点。以上为分析判断，不构成收益承诺。</p>
+<h2>读完可以停在这里的一个问题</h2>
+<p>一份上市公司公告的董事会落款是 12 月 16 日，但文件在 12 月 15 日傍晚已经可以下载，而其中的证书签批时间是 12 月 14 日。你会怎样分别确定“事件发生日期”和“首次公开日期”，又为什么它本期被放在背景而不是新事件？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-14）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-14</link>
