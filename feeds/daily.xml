@@ -5,9 +5,106 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:10:39 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:10:24 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-16）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-16</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 20:56:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天有两条窗口内首次公开、但不宜列为主条目的背景动态。第一条是 微创脑科学（港股 02172）在 2026-12-15 22:52（香港时间，即 09:52 EST）刊发公告，披露联交所 12 月 8 日发出的复牌指引，以及公司独立委员会 12 月 15 日委任富事高咨询（FTI Consulting）为独立法证调查员；公司股份自 2026 年 9 月 1 日起停牌，并将继续停牌。第二条是 波兰科沃布热格（Kołobrzeg）地区医院选定 Brainomix Europe Limited 为急性卒中影像 AI 系统的供应商，当地媒体 2026-12-16 11:30 UTC（06:30 EST）报道；报道写明选定供应商不等于已签合同。
+
+它与你的关系在于：微创脑科学是中国神经介入器械的主要厂商之一，停牌和法证调查属于公司治理与信息披露层面的事项，不涉及产品注册或临床结果，但会影响这家公司的资本市场状态；Brainomix 的波兰采购则是卒中影像 AI 在欧洲医院落地的一个小样本，金额不大，且尚未签约。本期 FDA 官方摘录没有更新，没有新的神经介入或卒中影像 AI 决定可见；欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化，暂定截止日仍为 12 月 18 日。
+
+建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的两条背景。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-16<br>
+执行时间：2026-12-16 07:56（America/New_York，EST，UTC-5）；对应 2026-12-16 20:56（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-15 07:56 至 2026-12-16 07:56（America/New_York，EST，UTC-5）；对应 2026-12-15 20:56 至 2026-12-16 20:56（Asia/Shanghai，CST，UTC+8）<br>
+检索完成时间说明：一级来源采集于 2026-12-16 20:57–21:01（北京时间），补充检索与核验持续至约 21:15（北京时间，即 08:15 EST）。监测区间仍按上述窗口执行；窗口结束后至检索完成之间，未见需补入的范围内新事件。</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天有两条窗口内首次公开、但不宜列为主条目的背景动态。第一条是 <strong>微创脑科学（港股 02172）在 2026-12-15 22:52（香港时间，即 09:52 EST）刊发公告</strong>，披露联交所 12 月 8 日发出的复牌指引，以及公司独立委员会 12 月 15 日委任富事高咨询（FTI Consulting）为独立法证调查员；公司股份自 2026 年 9 月 1 日起停牌，并将继续停牌。第二条是 <strong>波兰科沃布热格（Kołobrzeg）地区医院选定 Brainomix Europe Limited 为急性卒中影像 AI 系统的供应商</strong>，当地媒体 2026-12-16 11:30 UTC（06:30 EST）报道；报道写明选定供应商不等于已签合同。</p>
+<p>它与你的关系在于：微创脑科学是中国神经介入器械的主要厂商之一，停牌和法证调查属于公司治理与信息披露层面的事项，不涉及产品注册或临床结果，但会影响这家公司的资本市场状态；Brainomix 的波兰采购则是卒中影像 AI 在欧洲医院落地的一个小样本，金额不大，且尚未签约。本期 FDA 官方摘录没有更新，没有新的神经介入或卒中影像 AI 决定可见；欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化，暂定截止日仍为 12 月 18 日。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的两条背景。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>复牌指引、委任调查员和选定供应商，都是过程节点，不是最终结果。</strong></p>
+<ul>
+<li><strong>复牌指引</strong>：联交所列出的是公司恢复股份买卖前必须满足的条件，包括对相关租赁安排进行独立法证调查、复核内部控制、刊发尚未公布的财务业绩等。公告写明，公司须满足全部复牌指引、纠正导致停牌的事项并使联交所信纳，才会获准恢复买卖。因此复牌指引不是复牌。</li>
+<li><strong>独立法证调查</strong>：委任调查员意味着调查开始有了执行主体，调查结论尚未公布。公告没有给出调查结果，本期不能推断调查会发现什么。</li>
+<li><strong>选定供应商</strong>：科沃布热格医院的报道写明，“选择报价本身还不等于签订合同”，医院保留在签约前取消程序的权利。因此这是采购程序中的中标候选确定，不是已签约、已部署或已使用。</li>
+<li>与此类似，FDA 的 510(k) clearance、De Novo authorization、PMA approval 和 Breakthrough Device Designation 各有不同含义；本期没有出现需要用这些术语描述的新决定。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、发生在监测区间内、且此前 7 日日报未报告的主条目。</p>
+<h3>背景（不计入本期新事件）：微创脑科学披露联交所复牌指引，委任独立法证调查员，股份继续停牌</h3>
+<ul>
+<li>事件时间：</li>
+<li>公告刊发：披露易（HKEX News）列表时间为 <strong>2026-12-15 22:52（香港时间）</strong>，服务器 Last-Modified 为 2026-12-15 14:52:34 GMT，即 <strong>09:52（EST）</strong>，在本期监测区间内。PDF 内部 CreationDate 为 2026-12-15 22:35:01（北京时间）。公告落款“Hong Kong, 15 December 2026”。</li>
+<li>公告载明的相关日期：联交所复牌指引信日期为 <strong>2026-12-08</strong>；董事会于 <strong>2026-12-09</strong> 决议成立独立委员会；独立委员会于 <strong>2026-12-15</strong> 委任独立法证调查员，具体时分未披露。股份停牌始于 2026 年 9 月 1 日上午 9:00。</li>
+<li>归类判断：这是上市公司治理与停牌进程的公告，不是产品监管、融资并购或临床结果；此前 7 日日报未记录微创脑科学停牌事项。鉴于其不属于本刊优先关注的事件类型，且调查结论尚未公布，本期作为背景记录，不计入新事件。</li>
+<li>事件类型：上市公司信息披露 / 公司治理（停牌与复牌进程），不是监管决定，也不是融资或并购。</li>
+<li>公司及产品：微创脑科学有限公司（MicroPort NeuroScientific Corporation，港股 02172），中国神经介入器械厂商。本期公告不涉及具体产品。</li>
+<li>核心事件：公告称，公司于 2026 年 12 月 8 日收到联交所复牌指引，要求包括：对集团与上海汇擎城投资管理有限公司（原名上海微创投资管理有限公司）作为出租方签订的、涉及生产设施、仓库和办公楼的租赁协议，以及任何其他引起类似疑虑的交易或安排，进行独立法证调查，评估对公司业务运营和财务状况的影响，公布调查结果并采取适当补救措施；证明管理层的诚信、能力和品格不存在合理的监管疑虑；聘请独立内控顾问进行独立内控审查；刊发上市规则要求的所有尚未公布的财务业绩并处理审计保留意见等。公告称，2026 年 12 月 15 日独立委员会委任富事高咨询有限公司（FTI Consulting (Hong Kong) Limited）为独立法证调查员。公司股份自 2026 年 9 月 1 日起停牌，在满足复牌指引前将继续停牌。公告还提到，若连续停牌 18 个月，即至 2028 年 2 月 29 日仍未复牌，上市科将建议上市委员会取消其上市地位。此前公司于 2026 年 11 月 30 日公告延迟刊发 2026 年中期业绩。媒体方面，财闻网和每日经济新闻（搜狐转载）在 12 月 15 日报道了微创医疗的同类公告，并提到微创医疗、微创心通和微创脑科学分别委任同一家独立法证调查员。</li>
+<li>临床意义：无直接临床意义。公告不涉及产品安全性、注册状态或临床数据。</li>
+<li>商业及 VC/PE 投资意义：【分析判断】对关注中国神经介入上市公司的读者而言，这是一家主要厂商持续停牌、且需要完成法证调查和内控整改的进展披露。停牌影响的是股份交易，不等于业务停摆；公告没有披露调查结论，也没有说明对业务的具体影响，本期不做推断。</li>
+<li>主要风险：把复牌指引写成已复牌；把委任调查员写成调查已有结论；把母公司微创医疗的报道内容直接套用到微创脑科学。</li>
+<li>原始来源：</li>
+<li>微创脑科学公告（披露易 PDF，2026-12-15 刊发）：<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501569.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1215/2026121501569.pdf</a></li>
+<li>财闻网报道，新闻检索标注 2026-12-15 20:13（EST）：<a href="https://www.caiwennews.com/article/1751172.shtml">https://www.caiwennews.com/article/1751172.shtml</a></li>
+<li>每日经济新闻经搜狐转载，新闻检索标注 2026-12-15 16:23（EST）：<a href="https://www.sohu.com/a/1115740505_115362">https://www.sohu.com/a/1115740505_115362</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：波兰科沃布热格地区医院选定 Brainomix Europe 提供急性卒中影像 AI 系统</h3>
+<ul>
+<li>事件时间：当地媒体 OK! Kołobrzeg 文章发布时间为 <strong>2026-12-16 11:30:14 UTC</strong>，即 <strong>06:30（EST）</strong>，在本期监测区间内。医院选定供应商的具体日期和时分，报道未披露。</li>
+<li>事件类型：商业化（公共采购中的供应商选定），不是监管决定，也不是已签约合同。</li>
+<li>公司及产品：Brainomix Europe Limited（爱尔兰都柏林）。采购内容为交付、部署并启用用于辅助急性卒中影像诊断和治疗决策的 AI 软件，并与医院 PACS 集成。此前 11 月的报道称，该系统用于分析 CT、血管成像、灌注成像和 MRI，辅助识别缺血改变、大血管闭塞和可能不可逆损伤的脑组织，支持溶栓、机械取栓和转诊决策。本期选定结果的报道没有写明具体产品型号。</li>
+<li>核心事件：报道称，科沃布热格地区医院选定 Brainomix Europe Limited 为执行方，报价 80,400 兹罗提（净价），计入 8% 增值税后为 86,832 兹罗提（含税）；这是唯一一份报价。这是第二次采购尝试，11 月 20 日发布的前一次询价已被取消。报道写明，选定报价不等于已签合同，医院保留签约前取消程序的权利；交付期 7 天，部署期 14 天，并提供自最终验收起 12 个月的技术支持。</li>
+<li>临床意义：卒中影像 AI 的作用是辅助影像判读和治疗分流，最终诊断和治疗决定仍由医生作出，报道也强调了这一点。本期没有新的临床验证数据。</li>
+<li>商业及 VC/PE 投资意义：【分析判断】这是卒中影像 AI 在欧洲区域医院采购中的一个小额案例，可作为 Brainomix 在欧洲市场活动的背景信息。单笔金额较小，且尚未签约，不能据此推断公司收入或市场份额。</li>
+<li>主要风险：把供应商选定写成已签约或已部署；把当地媒体报道当作公司公告；报道未披露选定日期，无法确认采购决定本身是否落在窗口内。</li>
+<li>原始来源：</li>
+<li>OK! Kołobrzeg，2026-12-16 11:30 UTC：<a href="https://okkolobrzeg.pl/system-ai-dla-kolobrzeskiego-szpitala-dostarczy-firma-z-dublina-w-irlandii/">https://okkolobrzeg.pl/system-ai-dla-kolobrzeskiego-szpitala-dostarczy-firma-z-dublina-w-irlandii/</a></li>
+<li>同一媒体此前关于采购需求的报道，2026-11-26：<a href="https://okkolobrzeg.pl/sztuczna-inteligencja-w-kolobrzeskim-szpitalu-ma-pomagac-w-diagnozie/">https://okkolobrzeg.pl/sztuczna-inteligencja-w-kolobrzeskim-szpitalu-ma-pomagac-w-diagnozie/</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内首次看到或再次出现的其他动态与后续报道</h3>
+<ul>
+<li><strong>RapidAI 发布 RSNA 2026 展示回顾博客</strong>：RapidAI 博客页新增一篇标注“Dec 15, 2026”的文章，页面结构化数据中的发布时间为 2026-12-15 18:52:51 UTC（13:52 EST），在窗口内。内容回顾 RSNA 2026 上展示的下一代 Rapid Navigator Pro 和 Rapid Enterprise 平台，属于会议展示回顾和企业平台介绍，不是新的 FDA 决定、融资或卒中适应证变化。<a href="https://www.rapidai.com/blog/beyond-the-read-what-rapidai-showcased-at-rsna-2026">https://www.rapidai.com/blog/beyond-the-read-what-rapidai-showcased-at-rsna-2026</a></li>
+<li><strong>赛诺医疗 AUCURA 欧盟 MDR 认证的后续评论</strong>：中文新闻检索在 2026-12-15 08:04（EST）仍出现关于赛诺密网支架获欧盟认证的评论性文章。该认证已在 2026-12-15 日报作为背景记录，去重。</li>
+<li><strong>美敦力完成收购 Contego Medical 的后续报道</strong>：窗口内仍有中英文后续报道和评论，包括 Cardiovascular Business（12 月 15 日 14:17 EST）和中文评论（12 月 15 日 14:01 EST）。该收购已在 2026-12-14 日报作为主事件报告，去重。美敦力 EDGAR 新增一份 Form 144（2026-12-15 提交，受理时间 20:53 UTC，即 15:53 EST），为高管拟出售 6,015 股，属于内部人交易披露。</li>
+<li><strong>InspireMD 董事增持</strong>：InspireMD 于 2026-12-15 提交 Form 4（受理时间 22:24 UTC，即 17:24 EST），董事 Paul Stuka 于 12 月 11 日和 14 日分别买入 69,590 股和 61,759 股。属于内部人交易披露，不是经营、融资或监管事件。Merit Medical 新增一份 Form 144（受理时间 21:11 UTC，即 16:11 EST），同样属于拟出售披露。</li>
+<li><strong>心玮医疗股份回购</strong>：披露易于 2026-12-16 19:04（香港时间）刊发心玮医疗翌日披露报表，显示 12 月 16 日回购 6,300 股 H 股并作为库存股持有；12 月 15 日亦有回购披露。属于例行股份回购，不是融资、并购或产品事件。</li>
+<li><strong>欧盟 M.12355（波士顿科学拟收购 Penumbra）</strong>：欧盟官方案件页 HTML 与上期逐字节相同；官方案件数据中 M.12355 的 3 条记录与上期逐字段一致，仍为第一阶段，暂定截止日 2026-12-18，最近一项决定仍为 2026-05-07。本期新闻检索未见新的官方决定或交割 8-K。波士顿科学、Penumbra 的 SEC 申报记录与上期相同。</li>
+<li><strong>ClinicalTrials.gov 登记更新</strong>：本刊范围内、最近更新日期发布为 2026-12-15 的记录包括 Sim&amp;Cure 的 Sim&amp;Size 颅内动脉瘤植入器械模拟软件研究（NCT07433075，最后更新提交日 2026-12-14）、Imperative Care 的 Zoom 系统持续双重抽吸登记（NCT07491952）、Cerus Endovascular 的 Contour NEXT 持续准入 IDE 试验（NCT06693011）、StrokeNet 取栓平台试验 STEP（NCT06289985）和取栓后动脉内阿替普酶 NEWLINE 试验（NCT07727395）。这些记录均无结果首次发布。NCT07491952 与 2026-12-01 保存的记录相比，可见变化为研究中心及联系人信息，状态仍为 RECRUITING；其余记录本期无法获取版本历史（历史接口返回 403），不能确认具体变更内容。均不作为新事件。</li>
+<li><strong>NeuroNews International 技术文章</strong>：2026-12-16 08:00 UTC（03:00 EST）发布一篇关于成角动脉瘤中瘤内扰流装置“slide-and-roll”释放手法的技术文章，属于操作技术介绍，不是产业事件。</li>
+<li>范围外：Emboline Emboliner 获 CE 标志（2026-12-16 12:30 UTC，即 07:30 EST；用于 TAVI 等经导管心血管手术的脑及全身栓塞保护，美国适应证为 TAVR）、Elucid 将 D 轮融资扩大至 8,000 万美元（Business Wire 标注 2026-12-15 07:05 EST，早于窗口；心血管影像 AI）、Inquis Medical 肺栓塞取栓 IDE 研究完成入组、LIBREXIA 卒中三期药物试验结果后续报道、Nano4Imaging 获德国政府表彰（MRI 介入导航，非神经介入专用）均不在本刊范围或早于窗口。</li>
+<li>旧内容重现：36 氪“强联智创颅内动脉瘤手术计划软件获批三类证”一文的原文日期为 2022 年 10 月 12 日；36 氪“禾木公司完成数千万美元 B 轮融资”一文为 2020 年 10 月的融资。两者在本期新闻检索中以新的抓取时间出现，属于旧闻重现，不是新事件。</li>
+<li>上期窗口止于 2026-12-15 07:58（EST），本期窗口始于 07:56（EST），2 分钟重叠时段内，新闻检索未见上期未报的相关条目。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：<strong>已查，官方摘录无更新。</strong> pmn96cur.zip、pmnlstmn.zip 和 pma.zip 与 2026-12-15 保存的文件逐字节相同，HTTP Last-Modified 仍为 2026-12-14 10:28 GMT；510(k) 摘录最新决定日仍为 <strong>2026-12-13</strong>，PMA 摘录最新决定日仍为 <strong>2026-12-11</strong>。denovo.zip、res.zip、pmadec.zip 仍返回 404。FDA 在线 De Novo 数据库本期可检索，决定日期 2026-11-01 至 2026-12-16 的记录与上期相同，共 4 条，最新决定日仍为 2026-12-10（DEN260005，乳腺定位系统，范围外），未见神经介入相关 De Novo。FDA 在线 510(k) 检索本期返回挑战验证页或 400，PMA 在线检索返回 400，未能按决定日期直接核验 12 月 14 日之后的 510(k) 和 PMA 决定。openFDA 510(k) 和 PMA 接口 last_updated 仍为 <strong>2026-12-07</strong>。因此，12 月 14 日之后的 510(k) 和 PMA 决定目前无法通过上述来源确认，不能写成“已确认无新决定”。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面可打开，可见文字与上期相同；该页面不是认定名单。本期未完成新认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：<strong>存在背景动态</strong>，即科沃布热格医院选定 Brainomix Europe 和 RapidAI 的 RSNA 回顾博客（见背景，不计入本期新事件）。已打开 Viz.ai 新闻页、RapidAI 新闻页、Aidoc 新闻页，可见文字与上期相比无变化；Brainomix 新闻页仅新增导航栏文字。Avicenna.AI 新闻路径仍返回 404，其首页可见文字与上期相同，最新新闻仍为 13/11/2026。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：<strong>已查未发现</strong>新的监管、融资或上市公告。已打开 Stryker、Medtronic、Penumbra、波士顿科学、Imperative Care、Contego 新闻或投资者页，可见文字与上期相比无变化。Route 92 Medical 新闻页的可见条目有轮换，新增显示的是 2026 年 11 月 23 日任命总法律顾问的旧公告，不是新事件。Terumo Neuro 的 /news/ 路径返回 404，其 newsroom 与上期保存的页面逐字节相同，最新一条仍为 2026-12-10。MicroVention 旧路径跳转至 Terumo Neuro 首页。Balt 站点 SSL 失败；InspireMD 投资者新闻页超时或返回 403，这两家官网本期未能核验，改以新闻检索和 SEC 申报补充。</li>
+<li><strong>神经介入机器人</strong>：<strong>已查未发现</strong>新的神经介入机器人监管、上市或融资公告。XCath 首页与上期逐字节相同；Remedy Robotics 页面可见文字与上期相同。Robocath 的 /news/ 路径本期跳转至法语订阅页，未能看到新闻列表。Stereotaxis 投资者页证书主机名不匹配，其新闻分类页可打开但显示“Nothing Found”；Navigantis 主站 SSL 失败；Microbot 投资者新闻页超时或返回 403。这几家官网未能完整核验，改以新闻检索和 EDGAR 补充；Stereotaxis、Microbot 的 EDGAR 申报与上期一致。</li>
+<li><strong>关键临床试验</strong>：<strong>已查未发现</strong>监测范围内的关键性试验终点首次披露。ClinicalTrials.gov 中 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-15 的记录分别为 1,306、235、17 条；为 2026-12-13 和 2026-12-16 的均为 0；为 2026-12-14 的分别为 1,096、251、33 条。加入本刊关键词检索（日期范围 2026-12-13 至 2026-12-16），LastUpdatePostDate 共 163 条、StudyFirstPostDate 共 32 条、ResultsFirstPostDate 共 4 条，已全部翻页读取。ResultsFirstPostDate 中与卒中相关的仍是 12 月 14 日发布的药物研究 Scp776（NCT05585606），范围外。范围内的登记更新见背景。</li>
+<li><strong>融资并购</strong>：<strong>已查未发现</strong>本期窗口内新宣布或完成的范围内融资并购。已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions；新增申报仅为美敦力和 Merit Medical 的 Form 144，以及 InspireMD 的 Form 4，均属内部人交易披露。波士顿科学拟收购 Penumbra 未见交割 8-K。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-12</strong>，发布日期 2026-12-10 至 2026-12-16 的召回记录共 19 条，最新发布日期仍为 <strong>2026-12-11</strong>，包括此前已记录的 Heraeus 血管导丝召回，未见神经介入相关新召回。FDA 器械召回数据库本期返回 400，未能按发布日期核验。FDA 器械召回专题页本期连接被远端关闭。</li>
+<li><strong>中国资本市场相关</strong>：<strong>存在背景动态</strong>，即微创脑科学港股公告（见背景）。巨潮资讯网方面，赛诺医疗在 2026-12-14 至 2026-12-17 列表中没有新增公告；按“神经介入”“颅内”“取栓”“动脉瘤”全文检索 2026-12-15 至 2026-12-17 的公告，结果为 0；按“血流导向”检索只返回已记录的赛诺医疗公告。港股方面，微创脑科学、心玮医疗、沛嘉医疗在 12 月 10 日至 16 日的披露易列表中，除微创脑科学上述公告和心玮医疗回购报表外，未见其他范围内公告。北交所华脉泰科过会的后续报道已在 2026-12-12 日报作为背景记录，去重。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS 本期新增一篇技术文章（见背景）。Vascular News RSS 新增 Gore TAMBE 上市后研究一条，范围外。Endovascular Today 首页和新闻列表本期可打开，RSS 也可打开，最新新闻仍为 12 月 14 日。MedTech Dive 首页返回 403，其 RSS 可打开，窗口内未见本刊范围的新文章。MassDevice、Fierce Medtech、BusinessWire、GlobeNewswire 医疗设备 RSS 返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内与器械相关的新稿件为范围外的 Emboline CE 标志。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：过去 24 小时没有符合筛选标准的重大新增事件。背景中的微创脑科学公告，显示这家神经介入厂商仍处于停牌状态，复牌取决于法证调查、内控审查和补发财务业绩等条件的完成，调查结论尚未公布，不宜提前判断影响。科沃布热格医院选定 Brainomix，是卒中影像 AI 欧洲医院采购的小额案例，尚未签约。FDA 510(k) 和 PMA 摘录未更新，12 月 14 日之后的决定待摘录更新后核对。欧盟 M.12355 暂定截止日 12 月 18 日，是本周重点监管节点。以上为分析判断，不构成收益承诺。</p>
+<h2>自问理解题</h2>
+<p>微创脑科学公告写明收到了联交所复牌指引，并委任了独立法证调查员。为什么这两件事都不能写成“已复牌”或“调查已有结论”？科沃布热格医院“选定供应商”与“签订合同”之间又差在哪里？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-15）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-15</link>
