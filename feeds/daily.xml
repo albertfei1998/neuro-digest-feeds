@@ -5,9 +5,97 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:10:24 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 21:08:21 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-17）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-17</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 20:56:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看的背景，是 赛诺医疗公告其 Neuro LPS™ 颅内球囊扩张导管和控股子公司赛诺神畅的 APACHI™ 颅内血栓抽吸导管获得哥伦比亚 INVIMA 注册证。公告（编号 2026-098）的 PDF 在 2026-12-17 18:23（北京时间，即 05:23 EST）生成，在本期监测区间内首次公开；但公告载明的两份证书批准时间均为 2026 年 12 月 14 日，具体时分未披露。前几日日报对同一公司 AUCURA™ 血流导向密网支架的哥伦比亚注册证（2026-12-14 背景）和欧盟 MDR 认证（2026-12-15 背景）采用了同样的处理：批准日早于窗口、窗口内首次披露的，作为背景记录。本期沿用这一口径。
+
+它与你的关系在于：Neuro LPS™ 颅内球囊扩张导管的适用范围是颅内动脉粥样硬化性狭窄的介入治疗，通过球囊扩张改善颅内动脉血流灌注，与你关注的大血管狭窄—慢性低灌注—认知方向直接相关；APACHI™ 则是用于颅内大血管闭塞所致急性缺血性卒中的抽吸导管。哥伦比亚注册证是海外市场准入，不等于已经在当地销售，公告也说明无法预测对未来业绩的具体影响。本期没有新的临床数据。
+
+其他背景：美国卒中协会（ASA）发布新版成人脑出血（ICH）诊疗指南，NeuroNews 于 12 月 17 日 05:01 EST 报道；美敦力宣布对冠状动脉及外周血管内碎石（IVL）公司 Spectrumedics 进行最高 8,000 万美元的战略投资，属于冠脉与外周领域，范围外。FDA 官方摘录没有更新，没有新的神经介入或卒中影像 AI 决定可见；欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化，暂定截止日仍为 12 月 18 日；微创脑科学（港股 02172）没有新公告。
+
+建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的赛诺医疗背景。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-17<br>
+执行时间：2026-12-17 07:56（America/New_York，EST，UTC-5）；对应 2026-12-17 20:56（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-16 07:56 至 2026-12-17 07:56（America/New_York，EST，UTC-5）；对应 2026-12-16 20:56 至 2026-12-17 20:56（Asia/Shanghai，CST，UTC+8）<br>
+检索完成时间说明：一级来源采集于 2026-12-17 20:58–21:02（北京时间），补充检索与核验持续至约 21:10（北京时间，即 08:10 EST）。监测区间仍按上述窗口执行；窗口结束后至检索完成之间，未见需补入的范围内新事件。</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看的背景，是 <strong>赛诺医疗公告其 Neuro LPS™ 颅内球囊扩张导管和控股子公司赛诺神畅的 APACHI™ 颅内血栓抽吸导管获得哥伦比亚 INVIMA 注册证</strong>。公告（编号 2026-098）的 PDF 在 2026-12-17 18:23（北京时间，即 05:23 EST）生成，在本期监测区间内首次公开；但公告载明的两份证书批准时间均为 <strong>2026 年 12 月 14 日</strong>，具体时分未披露。前几日日报对同一公司 AUCURA™ 血流导向密网支架的哥伦比亚注册证（2026-12-14 背景）和欧盟 MDR 认证（2026-12-15 背景）采用了同样的处理：批准日早于窗口、窗口内首次披露的，作为背景记录。本期沿用这一口径。</p>
+<p>它与你的关系在于：Neuro LPS™ 颅内球囊扩张导管的适用范围是颅内动脉粥样硬化性狭窄的介入治疗，通过球囊扩张改善颅内动脉血流灌注，与你关注的大血管狭窄—慢性低灌注—认知方向直接相关；APACHI™ 则是用于颅内大血管闭塞所致急性缺血性卒中的抽吸导管。哥伦比亚注册证是海外市场准入，不等于已经在当地销售，公告也说明无法预测对未来业绩的具体影响。本期没有新的临床数据。</p>
+<p>其他背景：美国卒中协会（ASA）发布新版成人脑出血（ICH）诊疗指南，NeuroNews 于 12 月 17 日 05:01 EST 报道；美敦力宣布对冠状动脉及外周血管内碎石（IVL）公司 Spectrumedics 进行最高 8,000 万美元的战略投资，属于冠脉与外周领域，范围外。FDA 官方摘录没有更新，没有新的神经介入或卒中影像 AI 决定可见；欧盟 M.12355（波士顿科学拟收购 Penumbra）官方案件数据没有变化，暂定截止日仍为 12 月 18 日；微创脑科学（港股 02172）没有新公告。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看“重要动态”中的赛诺医疗背景。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>注册证的批准日期、公告的首次公开时间和公告落款日期，是三个不同的时间。</strong></p>
+<ul>
+<li><strong>证书批准时间</strong>：公告写明两款产品的 INVIMA 证书批准时间均为 2026 年 12 月 14 日，具体时分未披露。这是监管机构作出注册决定的日期。</li>
+<li><strong>首次公开时间</strong>：公告 PDF 的内部创建时间为 2026-12-17 18:23:48（北京时间），服务器 Last-Modified 为 2026-12-17 10:31:02 GMT（北京时间 18:31）；新浪财经快讯在 2026-12-17 18:25:17（北京时间）报道该公告。可以判断，公告在 2026-12-17 18:23 前后（北京时间）首次公开，即 05:23 前后（EST），在本期窗口内。</li>
+<li><strong>公告落款日期</strong>：公告落款为“2026 年 12 月 18 日”，巨潮资讯网列表日期也是 2026-12-18。落款日期晚于实际公开时间，不能当作披露日期使用。</li>
+<li>因此，“窗口内首次看到”不等于“窗口内发生”。按前几日口径，批准发生在窗口之前、窗口内首次披露的境外注册，作为背景记录。</li>
+<li>另外，境外注册证是上市准入，不是临床研究结果，也不是 FDA 决定；本期没有出现需要用 510(k) clearance、De Novo authorization、PMA approval 或 Breakthrough Device Designation 描述的新决定。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“新的 FDA 决定、已完成或新宣布的重大融资并购、关键临床结果首次披露、重大上市或产业变化”标准、发生在监测区间内、且此前 7 日日报未报告的主条目。</p>
+<h3>背景（不计入本期新事件）：赛诺医疗 Neuro LPS™ 颅内球囊扩张导管与 APACHI™ 颅内血栓抽吸导管获得哥伦比亚 INVIMA 注册证</h3>
+<ul>
+<li>事件时间：</li>
+<li>公告首次公开：公告 PDF 内部 CreationDate 为 <strong>2026-12-17 18:23:48（北京时间）</strong>，即 <strong>05:23（EST）</strong>；服务器 Last-Modified 为 2026-12-17 10:31:02 GMT，即北京时间 18:31（05:31 EST）。新浪财经 7×24 快讯时间为 2026-12-17 18:25:17（北京时间，即 05:25 EST）；智通财经经搜狐发布于 2026-12-17 19:28（北京时间，即 06:28 EST）。均在本期监测区间内。</li>
+<li>证书批准时间：公告载明两款产品的证书批准时间均为 <strong>2026 年 12 月 14 日</strong>，具体时分未披露，早于本期窗口。</li>
+<li>公告落款：董事会落款“2026 年 12 月 18 日”；巨潮资讯网列表日期为 2026-12-18。</li>
+<li>归类判断：批准发生在窗口之前、窗口内首次披露。按 2026-12-14 对 AUCURA 哥伦比亚注册证、2026-12-15 对 AUCURA 欧盟 MDR 认证的处理口径，作为背景记录，不计入新事件。此前 7 日日报未记录这两款产品的哥伦比亚注册。</li>
+<li>事件类型：境外监管注册（哥伦比亚 INVIMA 医疗器械注册证），不是 FDA 决定，也不是临床结果。</li>
+<li>公司及产品：赛诺医疗科学技术股份有限公司（688108）及控股子公司赛诺神畅医疗科技有限公司（SINOMED NEUROVITA）。</li>
+<li>Neuro LPS™ 颅内球囊扩张导管：注册证编号 INVIMA 2026DM-0034163，有效期 10 年。公告载明的适用范围为“颅内动脉粥样硬化性狭窄病人的介入治疗，通过球囊扩张，改善颅内动脉血管的血流灌注”。公告称该产品于 2020 年 06 月 19 日获得国家药监局注册证。</li>
+<li>APACHI™ 颅内血栓抽吸导管：注册证编号 INVIMA 2026DM-0034162，有效期 10 年。公告载明的适用范围为对颅内大血管阻塞（颈内动脉、大脑中动脉 M1 段和 M2 段、基底动脉和椎动脉内）继发急性缺血性脑卒中的患者进行血管再通，且必须在症状发作的 8 小时内；公告称该产品于 2023 年 03 月 13 日获得国家药监局注册证。公告中的“0.071in 大内腔”“更小 4F 规格”等为公司对产品设计的描述。</li>
+<li>核心事件：公告称，两款产品分别于 2026 年向哥伦比亚 INVIMA 递交注册申报资料，“公司于近日收到通知”，注册申报获得 INVIMA 批准。证据可信度：公司正式公告，属一级来源；本期未在 INVIMA 数据库中独立核对证书。</li>
+<li>临床意义：Neuro LPS™ 面向颅内动脉粥样硬化性狭窄，APACHI™ 面向大血管闭塞取栓，均为神经介入常用器械类别。本期公告不包含新的临床研究数据或安全性信息。</li>
+<li>商业及 VC/PE 投资意义：【分析判断】这是赛诺医疗一周内第三次披露神经介入产品的境外注册进展（此前为 AUCURA 哥伦比亚注册证和欧盟 MDR 认证），显示公司在持续推进神经介入产品的海外注册。注册证是市场准入，不等于已在哥伦比亚销售；公告写明上市后销售受海外法规、市场环境、准入政策、汇率和竞争等不确定因素影响，无法预测对未来业绩的具体影响。本期不推断销售规模或收入。</li>
+<li>主要风险：把公告落款 12 月 18 日当作披露日期；把证书批准日 12 月 14 日与首次公开日混为一谈；把境外注册证写成已开始销售；把公司对产品性能的描述当作临床研究结果。</li>
+<li>原始来源：</li>
+<li>赛诺医疗公告 2026-098（巨潮资讯网 PDF，列表日期 2026-12-18，实际约 2026-12-17 18:23 北京时间生成）：<a href="https://static.cninfo.com.cn/finalpage/2026-12-18/1225732261.PDF">https://static.cninfo.com.cn/finalpage/2026-12-18/1225732261.PDF</a></li>
+<li>新浪财经 7×24 快讯，2026-12-17 18:25:17（北京时间）：<a href="https://wap.cj.sina.cn/pc/7x24/5287115">https://wap.cj.sina.cn/pc/7x24/5287115</a></li>
+<li>智通财经经搜狐发布，2026-12-17 19:28（北京时间）：<a href="https://www.sohu.com/a/1116239607_323087">https://www.sohu.com/a/1116239607_323087</a></li>
+</ul>
+<h3>背景（不计入本期新事件）：窗口内首次看到或再次出现的其他动态与后续报道</h3>
+<ul>
+<li><strong>美国卒中协会（ASA）发布新版成人脑出血诊疗指南</strong>：NeuroNews International 于 2026-12-17 10:01 UTC（05:01 EST）报道，ASA 发布新版成人颅内出血（ICH）指南，发表于 Stroke，取代 2022 年版；报道提到指南建议医院建立标准化“Code ICH”流程，更新血压管理目标，并指出部分患者可能从微创手术清除血肿中获益。属于临床指南发布，不是监管、融资或企业事件。<a href="https://neuronewsinternational.com/new-asa-guideline-calls-for-faster-diagnosis-and-coordinated-treatment-of-haemorrhagic-strokes/">https://neuronewsinternational.com/new-asa-guideline-calls-for-faster-diagnosis-and-coordinated-treatment-of-haemorrhagic-strokes/</a></li>
+<li><strong>美敦力投资 Spectrumedics</strong>：美敦力新闻稿日期为 2026-12-17，PR Newswire 列表标注 06:45 ET（EST），在窗口内。美敦力称将对血管内碎石（IVL）公司 Spectrumedics 进行最高 8,000 万美元的战略投资，并在国际市场经销其冠脉 Sonico-CX™ IVL 系统，另附在达到预定里程碑后收购 Spectrumedics 的选择权。属于冠状动脉和外周血管领域，范围外。<a href="https://news.medtronic.com/2026-12-17-Medtronic-expands-coronary-and-peripheral-calcium-management-portfolio-with-investment-in-Spectrumedics">https://news.medtronic.com/2026-12-17-Medtronic-expands-coronary-and-peripheral-calcium-management-portfolio-with-investment-in-Spectrumedics</a></li>
+<li><strong>欧盟 M.12355（波士顿科学拟收购 Penumbra）</strong>：欧盟官方案件页本期改为跳转到新的案件检索页面，页面为脚本加载，无法直接比较正文；官方案件数据服务中 M.12355 的 3 条记录与上期逐字段一致，仍为第一阶段，暂定截止日 2026-12-18，最近一项决定日期仍为 2026-05-07（数据字段所示）。欧盟委员会新闻发布列表中 12 月 16 日至 17 日没有涉及该案的新闻稿。波士顿科学、Penumbra 的 SEC 申报记录与上期相同，未见交割 8-K。</li>
+<li><strong>美敦力完成收购 Contego Medical 的后续报道</strong>：窗口内仍有后续报道，包括 Yahoo Finance（12 月 17 日 05:08 EST）。该收购已在 2026-12-14 日报作为主事件报告，去重。</li>
+<li><strong>内部人交易披露</strong>：美敦力 EDGAR 新增一份 Form 144（2026-12-16 提交，受理时间 22:03 UTC，即 17:03 EST），高管 Harry Skip Kiil 拟于 12 月 16 日出售 33,955 股；Merit Medical 新增一份 Form 4（受理时间 21:04 UTC，即 16:04 EST），首席财务官 Raul Parra Jr. 于 12 月 15 日出售 10,000 股。均属内部人交易披露，不是经营、融资或监管事件。</li>
+<li><strong>ClinicalTrials.gov 登记更新</strong>：本刊范围内、最近更新日期发布为 2026-12-16 的记录包括：中国科学技术大学附属第一医院新登记的中等血管闭塞卒中血管内治疗两年结局前瞻性队列研究（NCT07997613，研究类型为观察性，登记 564 例，为 ORIENTAL-MeVO 试验的随访延伸，首次发布 2026-12-16）；西班牙马尔克斯·德·巴尔德西亚研究所的双支架取栓与单支架取栓随机试验（NCT07113184，状态 RECRUITING）；德国的一站式管理加快血管内治疗启动随机试验（NCT07052045）；法国巴黎公立医院集团的替奈普酶静脉溶栓联合取栓对比单纯取栓治疗大面积缺血性卒中试验（NCT07603440，状态 NOT_YET_RECRUITING）。这些记录均无结果首次发布；版本历史接口返回 403，除新登记记录外，不能确认具体变更内容。登记不等于结果，均不作为新事件。</li>
+<li>范围外：Inquis Medical 肺栓塞取栓 IDE 研究完成入组（Endovascular Today 列表 12 月 15 日）；Subtle Medical 两款 AI 影像工具获巴西 ANVISA 批准；Johns Hopkins 利用乡村卫生拨款在救护车中用手机记录眼动辅助卒中诊断（WYPR，12 月 16 日 18:40 EST，远程卒中诊断项目，非神经介入器械或影像 AI 产品事件）；Edwards 召回 ECLIPTIS 左心耳封堵系统（CDRH 12 月 15 日 Early Alert）；Houston Methodist 引入 Aidoc 影像 AI 平台的西班牙语转载，原文为 2026 年 6 月发布，属旧闻重现。</li>
+<li>上期窗口止于 2026-12-16 07:56（EST），本期窗口始于同一时刻，无间隔、无重叠。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：<strong>已查，官方摘录无更新。</strong> pmn96cur.zip、pmnlstmn.zip 和 pma.zip 与 2026-12-16 保存的文件逐字节相同，HTTP Last-Modified 仍为 2026-12-14 10:28 GMT；510(k) 摘录最新决定日仍为 <strong>2026-12-13</strong>，PMA 摘录最新决定日仍为 <strong>2026-12-11</strong>。denovo.zip、res.zip、pmadec.zip 仍返回 404。FDA 在线 De Novo 数据库本期可检索，决定日期 2026-11-01 至 2026-12-17 的记录仍为 4 条，与上期相同，最新决定日仍为 2026-12-10（DEN260005，乳腺定位系统，范围外），未见神经介入相关 De Novo。FDA 在线 510(k)、PMA 检索本期返回挑战验证页（HTTP 400），未能按决定日期直接核验 12 月 14 日之后的 510(k) 和 PMA 决定。openFDA 510(k) 和 PMA 接口 last_updated 仍为 <strong>2026-12-07</strong>。因此，12 月 14 日之后的 510(k) 和 PMA 决定目前无法通过上述来源确认，不能写成“已确认无新决定”。第三方 AI 器械追踪页（Innolitics，标注更新于 12 月 16 日）列出的 12 月最新条目为 12 月 15 日，未见范围内新决定，但该页不是一级来源。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面可打开，可见文字与上期相同；该页面不是认定名单。本期通过新闻检索查找范围内新认定，只见到 XCath Iris 突破性器械认定的旧报道（2026 年 9 月及 11 月），未完成认定名单的专项检索，不能写成“已确认无新认定”。</li>
+<li><strong>卒中影像 AI</strong>：<strong>已查未发现</strong>新的范围内监管、融资或商业化公告。已打开 Viz.ai 新闻页、RapidAI 新闻页和博客页、Aidoc 新闻页、Brainomix 新闻页，与上期相比无变化。Avicenna.AI 新闻路径仍返回 404，其首页可见文字与上期相同。新闻检索中的 Houston Methodist 引入 Aidoc 平台报道为 2026 年 6 月旧闻的转载。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置等神经血管器械</strong>：<strong>存在背景动态</strong>，即赛诺医疗两款神经介入产品获哥伦比亚注册证（见背景，不计入本期新事件）。已打开 Stryker、Penumbra、波士顿科学、Route 92 Medical、Contego 新闻或投资者页，可见文字与上期相比无变化；Medtronic 新闻页新增 Spectrumedics 投资公告（范围外）；Imperative Care 新闻页仅少了一处“Read the press release”链接文字。Terumo Neuro 的 /news/ 路径返回 404，其 newsroom 与上期保存的页面文字相同。MicroVention 旧路径跳转至 Terumo Neuro 首页。Balt 站点 SSL 失败；InspireMD 投资者新闻页超时或返回 403，这两家官网本期未能核验，改以新闻检索和 SEC 申报补充。</li>
+<li><strong>神经介入机器人</strong>：<strong>已查未发现</strong>新的神经介入机器人监管、上市或融资公告。XCath 首页与上期逐字节相同；Remedy Robotics 页面与上期逐字节相同。Robocath 的 /news/ 路径跳转至法语订阅页，未能看到新闻列表。Stereotaxis 投资者页证书主机名不匹配，其新闻分类页可打开但显示“Nothing Found”；Navigantis 主站 SSL 失败；Microbot 投资者新闻页超时或返回 403。这几家官网未能完整核验，改以新闻检索和 EDGAR 补充；Stereotaxis、Microbot 的 EDGAR 申报与上期一致。</li>
+<li><strong>关键临床试验</strong>：<strong>已查未发现</strong>监测范围内的关键性试验终点首次披露。ClinicalTrials.gov 中 LastUpdatePostDate、StudyFirstPostDate、ResultsFirstPostDate 为 2026-12-16 的记录分别为 956、191、24 条；为 2026-12-15 的分别为 1,293、235、17 条；为 2026-12-17 的均为 0。加入本刊关键词检索（日期范围 2026-12-14 至 2026-12-17），LastUpdatePostDate 共 236 条、StudyFirstPostDate 共 44 条、ResultsFirstPostDate 共 4 条，已全部翻页读取。ResultsFirstPostDate 的 4 条与上期相同，仍是 12 月 14 日发布的记录，其中与卒中相关的是药物研究 Scp776（NCT05585606），范围外。范围内的登记更新见背景。</li>
+<li><strong>融资并购</strong>：<strong>已查未发现</strong>本期窗口内新宣布或完成的范围内融资并购。已查 Penumbra、Stryker、Medtronic、Boston Scientific、InspireMD、Stereotaxis、Microbot、Merit Medical 的 EDGAR submissions；新增申报仅为美敦力的 Form 144 和 Merit Medical 的 Form 4，均属内部人交易披露。波士顿科学拟收购 Penumbra 未见交割 8-K。美敦力对 Spectrumedics 的投资属冠脉与外周领域，范围外。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-12</strong>，发布日期 2026-12-10 至 2026-12-17 的召回记录共 19 条，最新发布日期仍为 <strong>2026-12-11</strong>，包括此前已记录的 Heraeus 血管导丝召回，未见神经介入相关新召回。FDA 器械召回数据库本期返回挑战验证页（400），未能按发布日期核验。FDA 器械召回专题页本期连接被远端关闭。CDRH “News and Updates”列表中 12 月 15 日有 Edwards ECLIPTIS 左心耳封堵系统 Early Alert，范围外。</li>
+<li><strong>中国资本市场相关</strong>：<strong>存在背景动态</strong>，即赛诺医疗公告 2026-098（见背景）。巨潮资讯网赛诺医疗列表中，除 2026-098 外，另一条 2026-12-18 列表日期的公告为临时股东会会议资料。按“神经介入”“颅内”“取栓”“动脉瘤”“卒中”全文检索 2026-12-15 至 2026-12-18 的公告，结果为 0；按“血流导向”检索只返回已记录的赛诺医疗公告。港股披露易方面，微创脑科学（02172）在 12 月 10 日至 18 日的列表中只有 12 月 15 日的复牌指引公告（上期已作背景），没有新公告；心玮医疗（06609）最新一条仍为 12 月 16 日的股份回购翌日披露报表；沛嘉医疗（09996）、归创通桥（02190）在该时段没有公告。</li>
+<li><strong>行业媒体覆盖</strong>：NeuroNews International RSS 本期新增一篇，即 ASA 脑出血指南报道（见背景）。Vascular News RSS 本期无新增条目。Endovascular Today 首页和新闻列表本期可打开，最新新闻为 12 月 15 日；其 RSS 地址本期返回的是新闻列表网页而非 RSS。MedTech Dive 首页返回 403，其 RSS 可打开，窗口内新文章为“Medtronic to boost investment in M&amp;A”（12 月 16 日 11:40 EST）等，未见本刊范围的新文章。MassDevice、Fierce Medtech、BusinessWire、GlobeNewswire 医疗设备 RSS 返回 403，改用新闻检索补充。PR Newswire 医疗设备列表可打开，窗口内与器械相关的新稿件为范围外的美敦力 Spectrumedics 投资。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>本期判断：过去 24 小时没有符合筛选标准的重大新增事件。背景中的赛诺医疗公告显示，公司在一周内连续披露神经介入产品的境外注册进展，其中 Neuro LPS™ 面向颅内动脉粥样硬化性狭窄，与大血管狭窄方向相关；但注册证是准入，不等于销售，公告本身也未预测业绩影响。FDA 510(k) 和 PMA 摘录仍未更新，12 月 14 日之后的决定待摘录更新后核对。欧盟 M.12355 暂定截止日 12 月 18 日，是近期最重要的监管节点，需继续跟踪官方决定和交割披露。以上为分析判断，不构成收益承诺。</p>
+<h2>自问理解题</h2>
+<p>赛诺医疗公告 2026-098 的落款是 2026 年 12 月 18 日，证书批准时间是 2026 年 12 月 14 日，而公告实际在 2026 年 12 月 17 日傍晚（北京时间）首次公开。为什么本期把它作为背景而不是新事件？如果只看公告落款日期，会得出什么错误判断？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-16）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-16</link>
