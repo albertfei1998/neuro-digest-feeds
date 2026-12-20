@@ -5,9 +5,50 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:09:50 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:02:17 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-20）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-20</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 21:00:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。本期监测区间覆盖欧美周末（周六 08:00 至周日 08:00 EST），FDA 数据库、SEC EDGAR 及 ClinicalTrials.gov 均无新增更新，全球神经介入 AI、神经血管器械与血管内手术机器人领域未见新的监管决定、投融资、并购或关键临床结果披露。
+
+今天仅有一项需要留意的去重说明：2026-12-19 有多家财经与法律媒体（如 Law360、INSIGHT EU MONITORING、TradingView）跟进报道欧盟委员会有条件批准波士顿科学收购 Penumbra（案件号 M.12355），但该一级决定发布于 2026-12-18 14:26 UTC（09:26 EST）且已作为上期（2026-12-19）主条目完整交付，本期按近 7 日去重规则不再重复计入。
+
+建议先读：直接快速浏览下方“其他领域监测结果”确认周末各数据源状态，随后看“今日投资观察”把握下周欧美交易日（12 月 21 日起）的重点追踪窗口。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-20<br>
+执行时间：2026-12-20 08:00（America/New_York，EST，UTC-5）；对应 2026-12-20 21:00（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-19 08:00 至 2026-12-20 08:00（America/New_York，EST，UTC-5）；对应 2026-12-19 21:00 至 2026-12-20 21:00（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。本期监测区间覆盖欧美周末（周六 08:00 至周日 08:00 EST），FDA 数据库、SEC EDGAR 及 ClinicalTrials.gov 均无新增更新，全球神经介入 AI、神经血管器械与血管内手术机器人领域未见新的监管决定、投融资、并购或关键临床结果披露。</p>
+<p>今天仅有一项需要留意的<strong>去重说明</strong>：2026-12-19 有多家财经与法律媒体（如 Law360、INSIGHT EU MONITORING、TradingView）跟进报道欧盟委员会有条件批准波士顿科学收购 Penumbra（案件号 M.12355），但该一级决定发布于 2026-12-18 14:26 UTC（09:26 EST）且已作为上期（2026-12-19）主条目完整交付，本期按近 7 日去重规则不再重复计入。</p>
+<p>建议先读：直接快速浏览下方“其他领域监测结果”确认周末各数据源状态，随后看“今日投资观察”把握下周欧美交易日（12 月 21 日起）的重点追踪窗口。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>（注：已核验近 7 日 2026-12-13 至 2026-12-19 全部历史日报与去重记录。2026-12-19 出现的波士顿科学/Penumbra 欧盟有条件放行媒体二次报道，均对应 2026-12-18 一级决定，已去重排除；周末零星医学影像综述/学术转载如光子计数 CT 区分取栓后出血与造影剂等，不属于器械注册、临床试验里程碑或商业事件，亦不计入主条目。）</p>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已核查 FDA 官方提取文件（<code>pmn96cur.zip</code> 与 <code>pma.zip</code> 的 HTTP Last-Modified 仍为 2026-12-14 10:28 GMT，尚未到下周一例行更新窗口）及 openFDA API（510(k)/PMA 数据集最后更新 2026-12-07；设备召回数据集最后更新 2026-12-18，2026 年 12 月以来无神经血管/卒中/取栓/动脉瘤/颈动脉支架相关召回），并辅以 fda.gov 公开检索；<strong>已查未发现</strong>新增神经介入或卒中 AI 监管决定及召回。</li>
+<li><strong>突破性器械认定（Breakthrough Device Designation）</strong>：FDA 不公开未授权企业的实时认定清单，经检索企业公告与主流新闻线（PR Newswire、Business Wire、GlobeNewswire），<strong>已查未发现</strong>本期新增认定披露。</li>
+<li><strong>卒中影像 AI（Viz.ai、RapidAI、Avicenna.AI、Aidoc、Brainomix 等）</strong>：已检索公司公开动态、新闻线及全网公开报道，<strong>已查未发现</strong>新增 FDA 许可、商业合作、临床结果或融资动态。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置（FD）/ 颅内与颈动脉支架 / MMA 栓塞</strong>：已检索 Stryker、Medtronic、Penumbra、Terumo Neuro / MicroVention、Balt、InspireMD、Route 92 Medical、Imperative Care 及国内主要神经介入上市企业（微创脑科学、归创通桥、心玮医疗、沛嘉医疗、赛诺医疗等）公开公告与新闻，<strong>已查未发现</strong>新增产品上市、监管批准或重大商业化事件。</li>
+<li><strong>神经介入与血管内手术机器人（XCath、Robocath、Stereotaxis、Remedy Robotics 等）</strong>：已检索企业动态、SEC EDGAR（Stereotaxis）及行业媒体，<strong>已查未发现</strong>新增融资、临床试验或监管进展。</li>
+<li><strong>关键临床试验（ClinicalTrials.gov）</strong>：已直连 ClinicalTrials.gov v2 API 检索 <code>LastUpdatePostDate</code> 位于 2026-12-19 至 2026-12-20 且涉及取栓、神经血管、颅内动脉瘤、血流导向装置、卒中 AI、颈动脉支架、MMA 栓塞及血管内机器人的全部条目（HTTP 200），返回 0 条更新，<strong>已查未发现</strong>新增注册、状态变更或结果披露。</li>
+<li><strong>融资与并购</strong>：已直连 SEC EDGAR 核查 Boston Scientific、Penumbra、Stryker、Medtronic、InspireMD、Stereotaxis、Merit Medical 最新申报（均 HTTP 200，2026-12-19 至 2026-12-20 零新增），并检索全球投融资新闻，<strong>已查未发现</strong>新宣布或新交割交易。</li>
+<li><strong>检索范围与限制说明</strong>：NeuroNews International、MassDevice、Fierce Medtech、Endovascular Today 的直连 RSS 返回 HTTP 403，且 Google News 部分细分补充检索触发 HTTP 429 限流，均已改由全网定向检索及 MedTech Dive RSS（HTTP 200）交叉补查；上述源均未见本期窗口内新增神经介入重大事件。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为基于公开信息的产业分析判断，不构成确定收益承诺或投资建议。）</p>
+<p>周末信息静默期本身不改变行业中期逻辑，但下周（2026-12-21 起）恰逢欧美圣诞假期前的最后完整监管与信息披露窗口，建议重点跟踪三条主线：一是 <strong>FDA 12 月 21 日例行周度数据库更新</strong>，核实 12 月中旬是否有卒中 AI 或神经血管耗材 510(k)/PMA 决定落地；二是 <strong>波士顿科学收购 Penumbra 的美国 FTC 审查动态</strong>及欧盟针对 Merit Medical 买方资格的后续程序进展；三是年底前神经介入及手术机器人一级市场是否出现“压哨”交割公告。</p>
+<hr>
+<p><strong>下一步阅读提示</strong></p>
+<p>今日为空日报，无需额外深读。明天（周一）可重点关注 FDA 周度数据库更新与欧美交易日重启后的 SEC 8-K 及临床试验登记变动。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-19）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-19</link>
