@@ -5,9 +5,78 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:02:17 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:05 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-21）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-21</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 20:54:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看的一组背景动态，是 FDA 官方 510(k) 与 PMA 周度数据库在今晨（2026-12-21 05:19 EST）完成例行更新，首次公开入库了上周签发的 3 条与神经介入或影像分诊相关的 510(k) 实质等同决定（SESE）：Penumbra 的 BMX88 ULTRA 输送导管（K262879，决定日 2026-12-16）、Pure Vascular 的 UnBound 微导管（K262162，决定日 2026-12-17），以及 Aidoc 的 BriefCase-Triage 专项更新（K263209，决定日 2026-12-14）。按本报口径，由于三项决定的 FDA 签发日期均早于本期 24 小时窗口，不计入本期新增主条目，单列为背景供跟踪。建议先看下方“今日需要分清的一个概念”，再快速扫一眼这 3 条 FDA 入库记录即可。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-21<br>
+执行时间：2026-12-21 07:54（America/New_York，EST，UTC-5）；对应 2026-12-21 20:54（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-20 07:54 至 2026-12-21 07:54（America/New_York，EST，UTC-5）；对应 2026-12-20 20:54 至 2026-12-21 20:54（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看的一组<strong>背景动态</strong>，是 <strong>FDA 官方 510(k) 与 PMA 周度数据库在今晨（2026-12-21 05:19 EST）完成例行更新</strong>，首次公开入库了上周签发的 3 条与神经介入或影像分诊相关的 510(k) 实质等同决定（SESE）：<strong>Penumbra 的 BMX88 ULTRA 输送导管（K262879，决定日 2026-12-16）</strong>、<strong>Pure Vascular 的 UnBound 微导管（K262162，决定日 2026-12-17）</strong>，以及 <strong>Aidoc 的 BriefCase-Triage 专项更新（K263209，决定日 2026-12-14）</strong>。按本报口径，由于三项决定的 FDA 签发日期均早于本期 24 小时窗口，不计入本期新增主条目，单列为背景供跟踪。建议先看下方“今日需要分清的一个概念”，再快速扫一眼这 3 条 FDA 入库记录即可。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>FDA 决定日期（Decision Date）≠ 官方摘录首次公开日期（Extract Update Date）</strong></p>
+<p>FDA 的 510(k) 与 PMA 决定通常在工作日陆续签发，但官方可下载全量摘录（<code>pmn96cur.zip</code> / <code>pma.zip</code>）通常仅在每周一上午（约 05:00–06:00 EST）批量更新一次，且 510(k) 摘要 PDF（Summary）往往还会再晚数日上线。因此，周一早晨集中“冒出来”的 510(k) 记录，多数实际签发于上一周；在行业研究与二级市场跟踪中，必须把<strong>监管决定日</strong>、<strong>数据库公开日</strong>和<strong>企业公告日</strong>分开记账，避免把上周已落地的审批误判为当日突发催化。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“发生在 2026-12-20 07:54 至 2026-12-21 07:54（EST）内、且近 7 日（2026-12-14 至 2026-12-20）日报未报告”标准的 FDA 重大监管决定、投融资、并购、关键临床结果首次披露或商业化事件。</p>
+<h3>背景（不计入本期新事件）：FDA 周度 510(k) 摘录今晨更新，首次公开 Penumbra BMX88 ULTRA 等 3 项上周签发的 510(k) 实质等同决定</h3>
+<p>以下 3 项记录均来自 FDA 官方可下载 510(k) 摘录（<code>https://www.accessdata.fda.gov/premarket/ftparea/pmn96cur.zip</code>，服务器 <code>Last-Modified: Mon, 21 Dec 2026 10:19:39 GMT</code>，即 <strong>2026-12-21 05:19 EST</strong>，最新决定日由 2026-12-13 推进至 2026-12-20）。截至执行时，对应的 FDA 510(k) 摘要 PDF 尚未上传（返回 404），企业亦未发布公开新闻稿，故仅列示已由 FDA 官方摘录一级核实的字段，不对未披露的适应证或产品规格作推断。</p>
+<ol>
+<li>
+<p><strong>Penumbra, Inc. — BMX88 ULTRA Delivery Catheter（K262879）</strong>
+   - <strong>原始决定日期 / 首次公开日期</strong>：FDA 决定日 <strong>2026-12-16</strong>（具体时分未披露）；官方摘录首次公开 <strong>2026-12-21 05:19 EST</strong>（10:19:39 GMT）。
+   - <strong>监管详情</strong>：Traditional 510(k)，决定代码 <code>SESE</code>（实质等同，510(k) clearance，非 PMA approval），受理日 2026-08-17，神经科审评组（<code>NE</code>），产品代码 <code>QJP</code>（经皮神经血管导管）。
+   - <strong>简评（分析判断）</strong>：Penumbra 的 BMX88 系列为临床常用 0.088 英寸神经介入通路导管平台。在波士顿科学收购 Penumbra 于 2026-12-18 刚获欧盟第一阶段有条件批准（已于 2026-12-19 日报覆盖）的背景下，Penumbra 核心神经通路产品线仍维持常规迭代节奏；待 510(k) 摘要 PDF 上线或公司披露后，再核实 ULTRA 版本相对既有 BMX88 的结构与适用范围变化。</p>
+</li>
+<li>
+<p><strong>Pure Vascular — UnBound Microcatheter（K262162）</strong>
+   - <strong>原始决定日期 / 首次公开日期</strong>：FDA 决定日 <strong>2026-12-17</strong>（具体时分未披露）；官方摘录首次公开 <strong>2026-12-21 05:19 EST</strong>。
+   - <strong>监管详情</strong>：Traditional 510(k)，决定代码 <code>SESE</code>，受理日 2026-06-26，神经科审评组（<code>NE</code>），产品代码 <code>DQY</code>（经皮导管）。具体适应证与技术特点待摘要 PDF 上线后核验。</p>
+</li>
+<li>
+<p><strong>Aidoc Medical, Ltd. — BriefCase-Triage（K263209）</strong>
+   - <strong>原始决定日期 / 首次公开日期</strong>：FDA 决定日 <strong>2026-12-14</strong>（具体时分未披露）；官方摘录首次公开 <strong>2026-12-21 05:19 EST</strong>。
+   - <strong>监管详情</strong>：Special 510(k)，决定代码 <code>SESE</code>，受理日 2026-09-15，放射科审评组（<code>RA</code>），产品代码 <code>QFM</code>（放射影像计算机辅助分诊与通知软件）。因摘要 PDF 尚未上线，本次 Special 510(k) 具体变更内容（以及是否涉及卒中 LVO/ICH 等神经影像分诊模块）暂未核实。</p>
+</li>
+</ol>
+<h3>窗口内其他媒体转载与核验排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>波士顿科学收购 Penumbra 获欧盟有条件批准</strong>：The European Sting 于 2026-12-21 09:04 GMT 转载，系 2026-12-18 欧盟委员会决定（M.12355，IP/26/2863）的二次转载，2026-12-19 日报已完整覆盖，按 7 日去重规则排除。</li>
+<li><strong>Microbot Medical（MBOT）LIBERTY 机器人 CE 标志推迟至 2027 年 Q2</strong>：聚合站点 Minichart 于 2026-12-21 10:11 GMT 刊发文章，但核查 SEC EDGAR（CIK 0000883975），MBOT 在 2026-12-18 之后无任何新 8-K（12-18 8-K 仅披露 12-14 年度股东大会表决结果），属既有信息的延迟转述且主要面向外周血管介入，不计入本期新事件。</li>
+<li><strong>Boston Scientific TruSelect 2.6 Microcatheter（K262728，决定日 2026-12-18）</strong>：FDA 摘录显示归属心血管审评组（<code>CV/KRA</code>）外周微导管，非神经介入适应证，排除。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：</li>
+<li><strong>510(k)</strong>：已查官方周度摘录（<code>pmn96cur.zip</code>，更新于 2026-12-21 05:19 EST，最新决定日 2026-12-20，12-14 以来新增 106 条）。2026-12-20 窗口内仅 1 条非神经领域记录（K263526）；12-14 至 12-18 有上述 3 条神经介入/影像 AI 相关记录，已列为背景。受限说明：单条网页详情（<code>pmn.cfm</code>）返回 400、最新 PDF 摘要返回 404，openFDA 510(k) API 仍停留在 <code>last_updated: 2026-12-07</code>。</li>
+<li><strong>PMA</strong>：已查官方周度摘录（<code>pma.zip</code>，更新于 2026-12-21 05:19 EST，最新决定日 2026-12-19，12-14 以来新增 118 条）。无重大神经血管新 PMA 批准；仅见 3 条颈动脉支架 30 日常规变更通知获准（<code>OK30</code>：Boston Scientific ENROUTE <code>P140026/S036</code>、Carotid WALLSTENT <code>P050019/S045</code>，决定日 2026-12-17；Cordis PRECISE PRO <code>P030047/S057</code>，决定日 2026-12-16）。</li>
+<li><strong>De Novo 与召回</strong>：经公开网络检索未见 24 小时内神经介入相关 De Novo 授权；openFDA recall 端点响应截断且 FDA 2026 召回静态汇总页返回 404，本次未能完成全量实时召回库核验。</li>
+<li><strong>突破性器械认定（Breakthrough Device Designation）</strong>：FDA 不公开全量实时认定名单；经新闻线与公开网络检索，过去 24 小时未见企业公告新增神经介入相关突破性认定（不能排除未公开认定）。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix、Avicenna.AI 公开动态，窗口内无新发监管决定、融资或临床结果；仅见 Aidoc <code>K263209</code>（决定日 2026-12-14）于今晨入库 FDA 摘录（见背景）。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置（FD）</strong>：已查 Stryker、Medtronic、Penumbra、Terumo Neuro、MicroVention、Balt、InspireMD、Route 92 及国内主要上市神经介入企业，窗口内无新发重大监管、商业或并购公告；Penumbra <code>K262879</code> 与 Pure Vascular <code>K262162</code> 见背景。</li>
+<li><strong>神经介入机器人</strong>：已查 XCath、Robocath、Stereotaxis、Navigantis 及相关检索，窗口内无新增神经介入机器人监管或融资事件（Stereotaxis <code>P240014/S003</code> 为 12-18 心电生理消融导管 PMA 补充批准，非神经介入）。</li>
+<li><strong>关键临床试验</strong>：已查 ClinicalTrials.gov API v2（<code>LastUpdatePostDate</code> 2026-12-20 至 2026-12-21），覆盖卒中取栓、神经血管、血流导向装置、颈动脉支架、脑动脉瘤、硬膜下血肿/MMA 栓塞、血管内机器人及主要公司检索词，均返回 0 条新增更新。</li>
+<li><strong>融资与并购</strong>：已查 SEC EDGAR（BSX、PEN、SYK、MDT、STXS、NSPR、MMSI、MBOT）及英文/中文新闻线，窗口内无新增神经介入领域融资、并购或重大 8-K 披露（仅 NSPR 于 2026-12-18 窗口前提交常规 424B3 招股书补充）。</li>
+<li><strong>检索限制说明</strong>：NeuroNews、Endovascular Today、MassDevice、Fierce Medtech 直连 RSS 返回 403，已通过 MedTech Dive RSS、Google News RSS 及多组公开检索交叉补全；近 7 日去重覆盖 2026-12-14 至 2026-12-20 全部已归档日报。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）欧美圣诞假期前夕，周一早盘尚未出现新的神经介入监管或资本催化，但今晨 FDA 周度摘录补录的 Penumbra BMX88 ULTRA（<code>K262879</code>）与 Aidoc BriefCase-Triage（<code>K263209</code>）提示头部厂商仍在保持高频微迭代节奏。后续 1–2 周内，建议重点跟踪两项指标：一是上述 510(k) 摘要 PDF 上线后的具体适应证与技术差异；二是波士顿科学收购 Penumbra 在欧盟第一阶段有条件放行后，美国 FTC 审查及 Merit Medical 外周弹簧圈剥离交割的进度公告。</p>
+<hr>
+<p><strong>下一步阅读提示</strong></p>
+<p>今日为空日报，无需额外深读。若关注 Penumbra 通路导管迭代，可在未来数日待 <code>K262879</code> 510(k) Summary PDF 上线后，核对其内径、远端柔顺性与目标血管段是否相对现款 BMX88 有实质扩展。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-20）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-20</link>
