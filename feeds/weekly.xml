@@ -5,9 +5,84 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经外科、神经介入及相关领域 SCI 文献周报全文订阅源。用于阅读已发表文献的要点，不是官方期刊或学会公报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:23:03 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:09:36 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/weekly.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>每周SCI文献速览（2026-12-21）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-12-21</link>
+      <guid isPermaLink="false">weekly-sci-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+      <description>- 本周最重要的结论： 临床试验拿到的“漂亮数字”，落地到真实世界往往会打折扣或出现分化——一边是 cSDH 脑膜中动脉栓塞在日常病例中近七成超出了五大 RCT 的入排门槛、复发率显著升高；另一边是 ENRICH 试验发表一年内，脑叶出血微创清除率已在学术中心率先提升 40%，而非学术中心与深部皮层下出血尚未松动。
+- 与你的关系： 第 1 篇直接对接你的 cSDH / MMA 栓塞及 MAGIC-MT 亚组分析主线，给出了真实世界“谁被 RCT 挡在门外”以及为何临床复发率高于试验数据的直接参照；第 2 篇是中国 47 中心神经介入前瞻性队列，讨论后循环最棘手的串联病变取栓边界；第 3 篇反映脑出血微创手术在真实世界的扩散节奏；第 4、5 篇分别覆盖立体定向神经外科基因递送与胶质瘤起源的顶刊机制进展。
+- 建议先读的 1 篇及理由： 建议先读第 1 篇（Journal of NeuroInterventional Surgery，MMAE 试验真实世界外推性评估）。它把 EMBOLISE、MAGIC-MT、MEMBRANE、EMPROTECT、STEM 五大试验的入排标准和复发定义直接套到连续真实世界病例上，最能帮助你校准“试验疗效”与“华山日常收治病例”之间的预期差。
+
+先读这篇时需要的一个概念：外推性（Generalizability）与“疗效—实效落差”
+
+做 RCT 时，为了看清干预到底有没有用，入排标准通常会把合并症复杂、既往做过开颅、双侧血肿或基线功能较差的患者筛掉，这时测出来的是理想条件下的疗效（efficacy）。等技术进入日常病房，医生面对的是一大批被试验排除在外的复杂患者，这时看到的才是真实世界的实效（effectiveness）。所谓外推性（generalizability），就是 RCT 结论能覆盖日常门诊与病房多少比例的患者。如果近七成日常患者压根进不了 RCT，那么直接拿 RCT 里的低复发率去跟患者谈预期，或去评价单中心手术质量，就会产生偏差——这并不意味着 MMAE 无效，而是提示我们需要针对“试验外人群”做亚组证据补充与分层管理。
+
+---</description>
+      <content:encoded><![CDATA[
+<h1>华山神外 · 周刊 SCI Digest（2026-12-21）</h1>
+<p><strong>TLDR：</strong> 本周 5 篇：JNIS 真实世界队列显示，约 68.6% 的慢性硬膜下血肿（cSDH）脑膜中动脉栓塞（MMAE）患者不符合五大标志性 RCT 的任何一项入组标准（MAGIC-MT 符合率仅 8.8%），复发率明显高于试验报告；Neurology 中国 47 中心前瞻注册研究显示，急性椎基底动脉串联病变（VBTL）行血管内取栓（EVT）的 90 天良好结局（mRS 0–3）显著高于药物治疗（43.0% vs 17.2%），但获益集中在 NIHSS ≥10 患者；Stroke 全国电子病历队列证实 ENRICH 试验发表后脑叶出血 24 小时内手术清除率上升 40%（主要发生在学术中心）；Lancet Neurology 报告亨廷顿病纹状体 AAV 基因治疗（AMT-130）3 年随访较外部对照减缓功能恶化；Science 揭示 IDH 突变通过甲基化沉默 GSX2 重编程神经祖细胞命运、推动胶质瘤起始。</p>
+<hr>
+<h2>约一分钟概览</h2>
+<ul>
+<li><strong>本周最重要的结论：</strong> 临床试验拿到的“漂亮数字”，落地到真实世界往往会打折扣或出现分化——一边是 cSDH 脑膜中动脉栓塞在日常病例中近七成超出了五大 RCT 的入排门槛、复发率显著升高；另一边是 ENRICH 试验发表一年内，脑叶出血微创清除率已在学术中心率先提升 40%，而非学术中心与深部皮层下出血尚未松动。</li>
+<li><strong>与你的关系：</strong> 第 1 篇直接对接你的 cSDH / MMA 栓塞及 MAGIC-MT 亚组分析主线，给出了真实世界“谁被 RCT 挡在门外”以及为何临床复发率高于试验数据的直接参照；第 2 篇是中国 47 中心神经介入前瞻性队列，讨论后循环最棘手的串联病变取栓边界；第 3 篇反映脑出血微创手术在真实世界的扩散节奏；第 4、5 篇分别覆盖立体定向神经外科基因递送与胶质瘤起源的顶刊机制进展。</li>
+<li><strong>建议先读的 1 篇及理由：</strong> 建议先读第 1 篇（<em>Journal of NeuroInterventional Surgery</em>，MMAE 试验真实世界外推性评估）。它把 EMBOLISE、MAGIC-MT、MEMBRANE、EMPROTECT、STEM 五大试验的入排标准和复发定义直接套到连续真实世界病例上，最能帮助你校准“试验疗效”与“华山日常收治病例”之间的预期差。</li>
+</ul>
+<h3>先读这篇时需要的一个概念：外推性（Generalizability）与“疗效—实效落差”</h3>
+<p>做 RCT 时，为了看清干预到底有没有用，入排标准通常会把合并症复杂、既往做过开颅、双侧血肿或基线功能较差的患者筛掉，这时测出来的是理想条件下的<strong>疗效（efficacy）</strong>。等技术进入日常病房，医生面对的是一大批被试验排除在外的复杂患者，这时看到的才是真实世界的<strong>实效（effectiveness）</strong>。所谓<strong>外推性（generalizability）</strong>，就是 RCT 结论能覆盖日常门诊与病房多少比例的患者。如果近七成日常患者压根进不了 RCT，那么直接拿 RCT 里的低复发率去跟患者谈预期，或去评价单中心手术质量，就会产生偏差——这并不意味着 MMAE 无效，而是提示我们需要针对“试验外人群”做亚组证据补充与分层管理。</p>
+<hr>
+<h2>1. Generalizability of middle meningeal artery embolization trials for chronic subdural hematoma to routine practice</h2>
+<ul>
+<li><em>Journal of NeuroInterventional Surgery</em>，online 2026-12-18；<a href="https://doi.org/10.1136/jnis-2026-026610">https://doi.org/10.1136/jnis-2026-026610</a></li>
+</ul>
+<p><strong>解说：</strong>
+- <strong>研究内容：</strong> 尽管多项 RCT 已证实脑膜中动脉栓塞（MMAE）治疗慢性硬膜下血肿（cSDH）的有效性，但其结果在日常临床实践中的适用范围尚不明确。本研究回顾性评估了单中心连续接受 MMAE 的 102 例 cSDH 患者（平均年龄 70.7±13.1 岁，男性 71.6%），发现 <strong>70 例（68.6%）不符合五大标志性 RCT 中任何一项的入组标准</strong>。各试验符合率从高到低依次为：EMBOLISE 22.5%、<strong>MAGIC-MT 8.8%</strong>、MEMBRANE 7.8%、EMPROTECT 4.9%、STEM 3.9%。最主要的排除原因包括既往同侧开颅手术史、采用开颅/去骨瓣减压术式、基线 mRS 评分偏高以及双侧病变。按各试验各自的复发定义与随访窗口计算，真实世界复发率分别为 EMBOLISE 定义 16.7%（试验栓塞组 4.1%）、MAGIC-MT 定义 18.6%（试验 6.7%）、MEMBRANE 定义 19.6%（试验 11.6%）、STEM 定义 21.6%（试验 15.8%）、EMPROTECT 定义 33.3%（试验 14.8%）。同时，符合试验标准者与全不符合者在预期寿命（P=0.002）、病前 mRS（P=0.04）、症状表现（P=0.02）、血肿厚度（P=0.005）及中线移位（P=0.002）上均存在显著差异。
+- <strong>研究方法：</strong> 单中心回顾性连续队列研究，纳入时间窗与五大 MMAE 随机对照试验（EMBOLISE、MAGIC-MT、MEMBRANE、EMPROTECT、STEM）的入组期对应；逐例对照各试验已发表的纳入/排除标准判定符合率，并分别采用对应试验的复发定义与随访时间窗评估复发率，比较试验符合组与全不符合组的基线特征。
+- <strong>创新点或行业突破：</strong> 首次在同一真实世界连续队列中横向对标全部五大 cSDH 脑膜中动脉栓塞 RCT 的外推性，量化揭示了“近七成常规 MMAE 病例处于 RCT 覆盖盲区”这一现实，为解释真实世界复发率高于 RCT 以及后续设计面向双侧病变、既往手术或高基线 mRS 患者的亚组研究提供了直接依据。<strong>证据边界：</strong> 单中心回顾性设计、样本量有限（n=102），且未设同期非栓塞对照组，不能据此否定 MMAE 疗效，结果外推到不同转诊结构中心（如以微创钻孔为主的中心）时亦需谨慎。</p>
+<hr>
+<h2>2. Endovascular Thrombectomy vs Medical Management for Acute Vertebrobasilar Tandem Artery Lesions</h2>
+<ul>
+<li><em>Neurology</em>，online 2026-12-17；<a href="https://doi.org/10.1212/WNL.0000000000218894">https://doi.org/10.1212/WNL.0000000000218894</a></li>
+</ul>
+<p><strong>解说：</strong>
+- <strong>研究内容：</strong> 急性椎基底动脉串联病变（VBTL，定义为颅内椎动脉 V4 段或基底动脉闭塞合并颅外椎动脉 V1–V3 段 &gt;70% 狭窄/闭塞）是致残率和病死率极高的后循环卒中亚型，但缺乏针对性的循证证据。这项中国多中心前瞻性注册研究共纳入 639 例患者（EVT 组 435 例 vs 单纯药物治疗 MM 组 204 例；中位年龄 67 岁，女性 20.6%），结果显示 EVT 组 90 天功能结局 mRS 0–3 比例显著高于 MM 组（<strong>43.0% [187/435] vs 17.2% [35/204]</strong>），多因素回归（aOR 9.19，95% CI 5.14–16.41）、逆概率加权（IPTW OR 6.38，95% CI 3.43–11.86）及 1:1 倾向评分匹配（PSM OR 5.26，95% CI 2.86–9.68）结果一致；EVT 组 90 天死亡率更低（aOR 0.17，95% CI 0.11–0.29），但症状性颅内出血（sICH）更高（15.3% vs 2.5%；aOR 6.06，95% CI 2.14–17.12）。基线严重程度存在显著交互作用（交互 P&lt;0.001）：在 <strong>NIHSS &lt;10</strong> 的轻症患者中，校正后未观察到 EVT 获益。
+- <strong>研究方法：</strong> 覆盖中国 47 家中心的前瞻性多中心注册研究（ChiCTR2300076130，2023 年 10 月—2025 年 11 月），纳入基线 NIHSS ≥6、pc-ASPECTS ≥6 且有 90 天 mRS 随访的成人急性 VBTL 患者；采用未校正及多因素 Logistic 回归、IPTW、1:1 PSM 和预设亚组交互分析比较 EVT 与 MM（被期刊评定为 Class II 级证据）。
+- <strong>创新点或行业突破：</strong> 迄今规模领先的后循环串联病变前瞻性多中心对照队列，不仅明确了 EVT 在中重度 VBTL 中的潜在功能与生存优势，也坦诚标出了“NIHSS &lt;10 未见明确获益”和 15.3% sICH 风险的临床决策红线。<strong>证据边界：</strong> 作者明确提醒，受限于观察性设计与适应证混杂（重症 MM 组几乎无良好结局），OR 幅度会被放大，不能直接等同于因果效应，仍需 RCT 证实。</p>
+<hr>
+<h2>3. Real-World Trends in Intracerebral Hemorrhage Evacuation After the ENRICH Trial</h2>
+<ul>
+<li><em>Stroke</em>，online 2026-12-16；<a href="https://doi.org/10.1161/STROKEAHA.126.056886">https://doi.org/10.1161/STROKEAHA.126.056886</a></li>
+</ul>
+<p><strong>解说：</strong>
+- <strong>研究内容：</strong> ENRICH 试验（2024 年 4 月发表）证实早期微创血肿清除可改善自发性脑出血功能结局，且获益主要集中在脑叶出血。本研究评估了该试验发表前后各 1 年真实世界手术实践是否出现变化：经倾向评分匹配后，脑叶出血主要分析每组纳入 4,764 例患者，<strong>ENRICH 发表后 24 小时内手术清除率显著高于发表前（2.77% vs 1.97%；RR 1.40，95% CI 1.08–1.82，P=0.011）</strong>。分层分析显示，增长几乎完全来自<strong>学术医学中心（2.95% vs 1.98%；RR 1.49，95% CI 1.11–2.01，P=0.008）</strong>，而非学术中心以及深部皮层下脑出血的手术清除率均未见显著变化。
+- <strong>研究方法：</strong> 基于美国 TriNetX 全国去标识化电子病历研究网络（覆盖约 110 家医疗机构、逾 1.09 亿患者）的回顾性队列研究，筛选 ENRICH 发表前后各 1 年的 18–80 岁自发性脑出血成人，采用倾向评分匹配计算脑叶出血诊断后 24 小时内行手术清除的相对风险，并按出血部位（脑叶 vs 皮层下）和医院类型（学术 vs 非学术）做次要分析。
+- <strong>创新点或行业突破：</strong> 首次在全国大样本电子病历层面量化追踪 ENRICH 试验向临床落地的早期轨迹，发现神经外科界呈现出“精准对齐试验证据的选择性采纳”——只在有明确阳性证据的脑叶出血及具备微创团队条件的学术中心率先增量，而非盲目扩大手术指征。<strong>证据边界：</strong> 依赖 EHR 编码数据，无法细致区分具体微创术式（如经沟通道 vs 传统开颅）及长期功能结局，且脑叶出血总体手术比例绝对值仍不高（2.77%）。</p>
+<hr>
+<h2>4. Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls</h2>
+<ul>
+<li><em>The Lancet Neurology</em>，online 2026-12-14；<a href="https://doi.org/10.1016/S1474-4422(26)00427-8">https://doi.org/10.1016/S1474-4422(26)00427-8</a></li>
+</ul>
+<p><strong>解说：</strong>
+- <strong>研究内容：</strong> 亨廷顿病目前尚无获批的疾病修饰疗法。Ifezuntirgene inilparvovec（AMT-130）是一种靶向降低亨廷顿蛋白的基因治疗药物，通过 <strong>MRI 引导下双侧纹状体内立体定向注射</strong>一次性给药。在两项 1/2 期试验汇总的 29 例接受治疗的早期症状性患者中，24 例完成 3 年随访（高剂量 12 例、低剂量 12 例）。与倾向评分匹配的 Enroll-HD 自然史外部对照（n=940）相比，高剂量组 3 年主要终点综合评分 cUHDRS 恶化幅度更小（最小二乘均值变化 <strong>-0.38 vs -1.52</strong>，差值 1.14，95% CI 0.38–1.90，P=0.0033），关键次要终点总功能能力 TFC 恶化亦更慢（<strong>-0.36 vs -0.88</strong>，差值 0.53，95% CI 0.04–1.01，P=0.033）；但第二项次要终点符号数字模态测验 SDMT 未达统计学显著（差值 3.29，95% CI -0.10 至 6.67，P=0.057），中断了预设的分层检验序列。安全性方面总体可耐受，4 例高剂量患者发生归因于中枢神经系统炎症的严重不良事件，均无后遗症缓解。
+- <strong>研究方法：</strong> 汇总两项多中心 1/2 期试验（美国随机双盲假手术对照 NCT04120493 与欧洲开放标签 NCT05243017）数据，按 3 年锁库前预设的统计分析计划，以 Enroll-HD 自然史研究构建倾向评分匹配外部对照组（ECA），采用分层假设检验评估高剂量组 3 年临床进展。
+- <strong>创新点或行业突破：</strong> 首次在神经退行性疾病顶刊给出神经外科立体定向纹状体递送 AAV 基因治疗长达 3 年的临床功能延缓信号，验证了单次靶向给药长期耐受的可行性，为即将启动的 3 期 RCT 奠定基础。<strong>证据边界：</strong> 完成 3 年随访的高剂量样本极小（仅 12 例），且疗效比较依赖外部自然史对照，无法排除适应证混杂、安慰剂/手术期望效应及队列差异，不能据此确立因果疗效。</p>
+<hr>
+<h2>5. Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis</h2>
+<ul>
+<li><em>Science</em>，online 2026-12-17；<a href="https://doi.org/10.1126/science.aeb4238">https://doi.org/10.1126/science.aeb4238</a></li>
+</ul>
+<p><strong>解说：</strong>
+- <strong>研究内容：</strong> 异柠檬酸脱氢酶（IDH）突变是胶质瘤最早期驱动事件之一，但突变型 IDH 如何塑造胶质瘤特有的神经发育细胞层级并真正促成肿瘤起始，此前并不清楚。本研究在基因工程小鼠模型中捕捉到 <em>Idh</em> 突变驱动胶质瘤起始的动态过程：突变型 IDH 会激活神经祖细胞（NPC）并诱导其<strong>谱系转换（lineage switching）</strong>——以牺牲中间神经元分化为代价，扩增更易发生恶性转化的少突胶质前体细胞（OPC）。其核心机制在于突变型 IDH 引起神经发生关键同源盒基因 <strong><em>Gsx2</em> 的启动子高甲基化与转录沉默</strong>。敲除 <em>Gsx2</em> 可直接模拟突变型 IDH 造成的 NPC 命运重编程，而重新恢复 <em>Gsx2</em> 表达则能显著抑制突变型 IDH 驱动的胶质瘤发生。
+- <strong>研究方法：</strong> 构建 <em>Idh</em> 突变驱动胶质瘤起始的基因工程小鼠模型，结合时间分辨单细胞基因组学追踪肿瘤起源期的细胞谱系动态，并通过启动子甲基化分析及 <em>Gsx2</em> 基因敲除/回补功能实验验证因果机制。
+- <strong>创新点或行业突破：</strong> 从发育生物学视角打通了“IDH 突变 → 表观遗传高甲基化沉默 <em>Gsx2</em> → 祖细胞谱系偏转至易转化 OPC → 胶质瘤起始”的完整因果链条，不仅解释了 IDH 突变型胶质瘤独特的神经发育层级来源，也提示表观遗传/发育命运重编程节点（GSX2 轴）可能成为未来早期干预的新方向。<strong>证据边界：</strong> 属于小鼠模型中的基础机制研究，尚未在人类胶质瘤早期演化或临床转化干预中验证。</p>
+<hr>
+<p><strong>阅读提示：</strong> 如果把本周第 1 篇（cSDH 脑膜中动脉栓塞近七成常规病例不符合五大 RCT 标准）和第 3 篇（ENRICH 发表后学术中心率先提升脑叶出血微创清除率）放在一起看，在你自己的临床或课题设计中，面对“RCT 严格入排”与“真实世界复杂病例”之间的落差，你更倾向于先从哪一类被排除人群（例如双侧血肿、既往手术史或高基线 mRS）切入补充真实世界证据？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>每周SCI文献速览（2026-12-14）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/weekly.xml#weekly-sci-2026-12-14</link>
