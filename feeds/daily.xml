@@ -5,9 +5,55 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:05 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:01:48 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-22）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-22</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 20:56:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+随着欧美圣诞假期临近，FDA 官方周度数据库自昨晨（2026-12-21 05:19 EST）例行更新后未再推送新批次，SEC EDGAR 重点上市标的零新增披露，ClinicalTrials.gov 与同行评审期刊亦未出现关键性神经介入器械、卒中影像 AI 或血管内机器人试验状态变化。窗口内行业媒体出现的数条相关标题经一级核验均属旧闻转载或非神经介入适应证，已按规则排除。今日保持简短空日报，直接浏览下方排除核验与各领域监测状态即可。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-22<br>
+执行时间：2026-12-22 07:56（America/New_York，EST，UTC-5）；对应 2026-12-22 20:56（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-21 07:56 至 2026-12-22 07:56（America/New_York，EST，UTC-5）；对应 2026-12-21 20:56 至 2026-12-22 20:56（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>随着欧美圣诞假期临近，FDA 官方周度数据库自昨晨（2026-12-21 05:19 EST）例行更新后未再推送新批次，SEC EDGAR 重点上市标的零新增披露，ClinicalTrials.gov 与同行评审期刊亦未出现关键性神经介入器械、卒中影像 AI 或血管内机器人试验状态变化。窗口内行业媒体出现的数条相关标题经一级核验均属旧闻转载或非神经介入适应证，已按规则排除。今日保持简短空日报，直接浏览下方排除核验与各领域监测状态即可。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>本期无符合“发生在 2026-12-21 07:56 至 2026-12-22 07:56（EST）内、且近 7 日（2026-12-15 至 2026-12-21）日报未报告”标准的 FDA 重大监管决定、投融资、并购、关键临床结果首次披露或商业化事件。</p>
+<h3>窗口内媒体报道核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>Medtronic 完成 3.8 亿美元收购 Contego Medical（MedReps 2026-12-21 16:12 GMT 报道）</strong>：核验 Medtronic 官方新闻稿（<code>https://news.medtronic.com/2026-12-14-Medtronic-completes-acquisition-of-Contego-Medical,-expanding-leadership-in-next-generation-carotid-therapies?asPDF=1</code>），交易实际交割公告日期为 <strong>2026-12-14</strong>，属一周前的既有事件二次转述，排除。</li>
+<li><strong>Emboline Emboliner 栓塞保护系统获广泛 CE 标志（MassDevice 2026-12-21 报道）</strong>：核验 PR Newswire 原始通稿（<code>https://www.prnewswire.com/news-releases/emboline-announces-ce-mark-for-emboliner-embolic-protection-system-302968902.html</code>），首次公开时间为 <strong>2026-12-16 07:30 ET</strong>（早于本期 24 小时窗口），且产品为主动脉弓部跨导管结构性心脏/血管介入脑保护装置，非颈动脉支架或神经血管介入器械，排除。</li>
+<li><strong>Elucid 将 D 轮融资增资至 8,000 万美元（MedTech Dive 2026-12-21 02:31 EST 报道）</strong>：核验原文（<code>https://www.medtechdive.com/news/elucid-upsizes-series-d-funding-round-to-80m/886399/</code>），该公司上周已披露该轮增资，核心产品 Plaque-IQ 与 FFR-IQ 为冠状动脉 CTA 斑块与血流储备分析软件，非卒中/神经介入适应证，排除。</li>
+<li><strong>Quantivly 完成 750 万美元影像运营 AI 融资（AuntMinnie 2026-12-22 00:07 GMT 报道）</strong>：核心为放射科扫描仪机队与运营效率软件，不涉及卒中分诊或神经血管影像诊断，排除。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：</li>
+<li><strong>510(k) 与 PMA</strong>：已查官方可下载摘录文件头（<code>pmnlstmn.zip</code> <code>Last-Modified: Mon, 21 Dec 2026 10:19:39 GMT</code>；<code>pma.zip</code> <code>Last-Modified: Mon, 21 Dec 2026 10:19:33 GMT</code>），自昨日（2026-12-21 05:19 EST）更新以来无新批次发布。昨日背景条目中 3 项 510(k)（Penumbra <code>K262879</code>、Pure Vascular <code>K262162</code>、Aidoc <code>K263209</code>）的 FDA 官方摘要 PDF（<code>cdrh_docs/pdf26/K*.pdf</code>）截至今日仍返回 404，尚无法补充适应证细节。openFDA 510(k)/PMA 接口 <code>last_updated</code> 停留在 <code>2026-12-14</code>（滞后于官方周度摘录）。</li>
+<li><strong>De Novo 与召回</strong>：经公开检索 <code>fda.gov</code> 未见过去 24 小时内新增神经介入相关 De Novo 授权或新发召回公告（检索到的 Boston Scientific ENROUTE 经颈动脉神经保护系统召回公告系 2026-07-09 旧事件）。openFDA recall 接口 <code>last_updated</code> 为 <code>2026-12-18</code>，存在约 4 日滞后，未能覆盖窗口内未单独公告的潜在低级别召回入库。</li>
+<li><strong>突破性器械认定（Breakthrough Device Designation）</strong>：FDA 不公开全量实时名单；经公开新闻线与网络检索，过去 24 小时未见企业公告新增神经介入相关突破性认定（不能排除未公开认定）。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix、Avicenna.AI 公开动态及 Google News RSS，窗口内未见新增监管决定、融资、合作或关键临床结果。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置（FD）</strong>：已查 Stryker、Medtronic、Penumbra、Terumo Neuro、MicroVention、Balt、InspireMD、Route 92、Imperative Care 及国内主要神经介入上市企业（微创脑科学、沛嘉医疗、归创通桥、赛诺医疗、心玮医疗），窗口内无新增重大监管、商业化或并购公告。</li>
+<li><strong>神经介入机器人</strong>：已查 XCath、Robocath、Stereotaxis 及血管内手术机器人相关检索，窗口内无新增神经介入机器人监管、临床或融资动态。</li>
+<li><strong>关键临床试验</strong>：已查 ClinicalTrials.gov API v2（<code>LastUpdatePostDate</code> 2026-12-21 至 2026-12-23），窗口内仅检出 4 项常规更新（<code>NCT08006180</code> 浙大二院取栓无效再通预测模型观察性研究、<code>NCT07982806</code> 全麻取栓二氧化碳管理研究、<code>NCT07430917</code> 急性缺血性卒中药物 J147 试验、<code>NCT01524276</code> Medtronic 产品上市后常规登记研究），无关键性器械/AI/机器人试验新发布或主要终点状态变更；PubMed E-utilities（2026-12-21 至 2026-12-22）检索神经介入随机/关键性试验返回 0 条。</li>
+<li><strong>融资与并购</strong>：已查 SEC EDGAR（SYK、MDT、PEN、BSX、NSPR、STXS、MBOT）自 2026-12-19 以来的申报记录，均返回 0 条新增；中英文新闻线未见窗口内神经介入领域新增融资或并购公告。</li>
+<li><strong>检索限制说明</strong>：NeuroNews International、MassDevice、Fierce Medtech 直连 RSS 返回 HTTP 403，已通过 MedTech Dive RSS、Google News RSS 及针对上述站点与三大英文新闻线的限定日期检索交叉补全；近 7 日去重覆盖 2026-12-15 至 2026-12-21 全部已归档日报及去重记录（完整无缺失）。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）欧美医疗器械与资本市场已进入圣诞—新年假期静默期，本周初连续两日出现零重大新增属典型季节性现象。短期内更值得关注的是存量催化事件的后续落地：一是 Penumbra <code>K262879</code>（BMX88 ULTRA）与 Aidoc <code>K263209</code>（BriefCase-Triage）摘要 PDF 上线后的产品差异核验；二是波士顿科学收购 Penumbra 获欧盟第一阶段有条件放行后，美国 FTC 反垄断审查进展及向 Merit Medical 剥离外周弹簧圈资产的交易执行节点。</p>
+<hr>
+<p><strong>下一步阅读提示</strong></p>
+<p>今日为空日报，无需额外展开。若后续需快速回看昨日 FDA 入库的 3 条背景 510(k)（<code>K262879</code>、<code>K262162</code>、<code>K263209</code>）或波士顿科学收购 Penumbra 的欧盟放行条件，可随时回复对应主题继续深读。</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-21）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-21</link>
