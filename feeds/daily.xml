@@ -5,9 +5,87 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 20:59:47 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:00:44 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-24）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-24</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 20:55:00 +0800</pubDate>
+      <description>过去 24 小时核实到 1 条重大新增产业事件：Gravity Medical Technology 宣布其 Supernova 取栓支架（Supernova Stent Retriever / Supernova Revascularization Device）获得欧盟 MDR 下的 III 类 CE 标志。公司新闻稿由 EIN Presswire 发布，页面发布时间为 2026-12-23 22:45 GMT（即 17:45 EST，北京时间 2026-12-24 06:45），落在本期监测区间内；稿件落款写的是 2026 年 12 月 24 日。CE 证书本身的签发日期和证书编号均未披露。公司称该认证允许在欧盟 27 个成员国及欧洲经济区商业分销，并写明该产品尚未获得美国 FDA 许可，也不能在美国销售。
+
+这件事与你的关系在于：机械取栓的欧洲准入，是神经介入器械从临床证据走向区域商业化的关键门槛。它说明一家规模较小的取栓支架公司可以把多中心单臂研究推进到欧盟 III 类认证，但 CE 标志不等于已经形成欧洲收入，也不等于美国上市。
+
+建议先读：下面“今日需要分清的一个概念”，再看第 1 条的证据边界、临床含义和商业限制。随后可扫一眼 Penumbra 并购的后续沟通为何不另计为新事件。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-24<br>
+执行时间：2026-12-24 07:55（America/New_York，EST，UTC-5）；对应 2026-12-24 20:55（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-23 07:55 至 2026-12-24 07:55（America/New_York，EST，UTC-5）；对应 2026-12-23 20:55 至 2026-12-24 20:55（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去 24 小时核实到 <strong>1 条重大新增产业事件</strong>：<strong>Gravity Medical Technology 宣布其 Supernova 取栓支架（Supernova Stent Retriever / Supernova Revascularization Device）获得欧盟 MDR 下的 III 类 CE 标志</strong>。公司新闻稿由 EIN Presswire 发布，页面发布时间为 <strong>2026-12-23 22:45 GMT（即 17:45 EST，北京时间 2026-12-24 06:45）</strong>，落在本期监测区间内；稿件落款写的是 2026 年 12 月 24 日。CE 证书本身的签发日期和证书编号均未披露。公司称该认证允许在欧盟 27 个成员国及欧洲经济区商业分销，并写明该产品<strong>尚未获得美国 FDA 许可，也不能在美国销售</strong>。</p>
+<p>这件事与你的关系在于：机械取栓的欧洲准入，是神经介入器械从临床证据走向区域商业化的关键门槛。它说明一家规模较小的取栓支架公司可以把多中心单臂研究推进到欧盟 III 类认证，但 CE 标志不等于已经形成欧洲收入，也不等于美国上市。</p>
+<p>建议先读：下面“今日需要分清的一个概念”，再看第 1 条的证据边界、临床含义和商业限制。随后可扫一眼 Penumbra 并购的后续沟通为何不另计为新事件。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>欧盟 MDR 下的 CE 标志，不等于美国 FDA 的 510(k) 实质等同认定，也不等于 PMA 批准。</strong></p>
+<ul>
+<li>CE 标志是产品符合欧盟医疗器械法规、可以在相应欧洲市场投放的合规标志。新闻稿称 Supernova 按 EU MDR 2017/745 获得 III 类认证，并标注 <strong>CE 0297</strong>。0297 是公告机构识别号的写法，<strong>证书编号未披露</strong>，本期也没有取得公告机构证书原件。</li>
+<li>美国路径是另一套决定。公司自己写明：Supernova <strong>is not cleared or approved by the U.S. FDA and is not available for sale in the United States</strong>。因此不能把这次欧洲认证写成 FDA 510(k) clearance。</li>
+<li>“允许商业分销”也不等于“已经完成欧洲上市销售”。分销合作是否已签约、首批医院是否已使用、订单和收入，新闻稿都没有给出可核验数字。</li>
+</ul>
+<h2>重要动态</h2>
+<h3>1. Gravity Medical Technology：Supernova 取栓支架获得欧盟 MDR III 类 CE 标志</h3>
+<ul>
+<li><strong>事件时间</strong>：公司新闻稿的公开发布时间为 <strong>2026-12-23 22:45 GMT</strong>（EIN Presswire 页面标注 “December 23, 2026, 22:45 GMT”，结构化数据 <code>datePublished</code> 为 <code>2026-12-23T22:45:00Z</code>），对应 <strong>2026-12-23 17:45 EST</strong>、<strong>2026-12-24 06:45（Asia/Shanghai）</strong>。稿件落款为 “LAKE FOREST, CA, UNITED STATES, December 24, 2026”，与页面发布时间不是同一日历日，原因未说明。<strong>CE 证书签发日期未披露</strong>，不能把新闻稿发布时间直接写成证书决定日期。首次公开日期：按该新闻稿页面，为 2026-12-23（GMT）。</li>
+<li><strong>事件类型</strong>：监管与商业化（欧盟 MDR III 类 CE 标志；公司称据此可在欧盟及欧洲经济区商业分销。不是美国 FDA 许可）。</li>
+<li><strong>公司及产品</strong>：Gravity Medical Technology, Inc.（美国加州 Lake Forest）。产品为 Supernova Stent Retriever，又称 Supernova Revascularization Device。公司描述其为用于急性缺血性卒中、在脑血管中临时恢复血流的取栓支架，特点包括专利螺旋梭形网孔设计和动态支撑杆结构，并称其径向支撑力、迂曲颅内血管中的通过性和血栓取出表现是设计目标。这些是<strong>公司主张</strong>，不是本期独立复核的工程或临床结论。适应证按新闻稿：用于急性缺血性卒中患者脑血管内临时恢复血流。当前阶段：公司称已获欧盟 MDR III 类 CE 标志；同时明确尚未获美国 FDA 许可或批准，美国不可销售。公司官网同时把该新闻稿列为 “Supernova receives landmark CE mark approval for use across the EU”。</li>
+<li><strong>核心事件</strong>：公司宣布 Supernova 获得 EU MDR 2017/745 下的 III 类 CE 标志，并称认证授权其在全部 27 个欧盟成员国及欧洲经济区国家商业分销，同时有助于拉丁美洲、中东、非洲和亚太的监管路径。后一句是公司对后续路径的预期，不是这些地区已经获批的证据。公司称认证过程使用了多中心 GRASSROOT 试验（NCT06249776）的临床安全性和有效性数据。</li>
+<li>ClinicalTrials.gov 记录：NCT06249776，题目 “Gravity Stent-Retriever System For Reperfusion Of Large Vessel Occlusion Stroke Trial”，申办方 Gravity Medical Technology, INC；干预性、单组、无对照、非盲；状态 COMPLETED；开始日期 2024-02-09，完成日期 2026-04-14；实际入组 <strong>55</strong> 例。主要结局包括术后即刻成功再灌注（mTICI ≥ 2b）、按 SITS-MOST 定义的症状性颅内出血，以及 90 天全因死亡。<strong>ClinicalTrials.gov 未发布结果</strong>（results first posted 为空）。</li>
+<li>公司官网链接了 JNIS 文章页，标题线索为多中心 GRASSROOT 主要结局发表。本期<strong>没有打开并核对论文全文中的成功率、出血率或死亡率</strong>，因此不转述具体疗效百分比。</li>
+<li>证据置信度：新闻稿由公司提供、并由公司官网链接，事件“公司宣布获得 CE 标志”有一级公司传播来源支持；<strong>公告机构证书、签发日期和证书编号未能独立核验</strong>。因此“已获 CE”按公司公告记录，不升级为已核对证书原件的监管数据库事实。</li>
+<li><strong>临床意义</strong>：若认证属实，欧洲受训医师在符合说明书的前提下，多了一种用于急性缺血性卒中取栓的支架型器械选择。对操作和再通的实际影响，取决于当地准入、术者经验和后续真实世界使用，<strong>尚未被这次公告本身证实</strong>。GRASSROOT 在登记信息上是 55 例单臂研究，没有对照组，不能据此推断它优于现有取栓支架。公司关于“可预期的首次再通”和延长时间窗的表述，属于公司主张。</li>
+<li><strong>商业及VC/PE投资意义</strong>：分析判断，不是收益承诺。对一家尚未进入美国市场的取栓支架公司，欧盟 III 类 CE 是区域商业化的准入条件，可能降低部分欧洲以外市场把 CE 作为参考的沟通成本，但新闻稿没有披露欧洲分销协议、定价、订单或收入。取栓支架市场已有 Stryker、Medtronic、Penumbra、Terumo Neuro 等成熟产品线，新进入者的壁垒不只是认证，还包括医院采购、术者习惯、临床对照证据和渠道。没有可靠来源的市场规模数字，本期不做规模测算。退出或并购含义目前没有交易事实支持。</li>
+<li><strong>主要风险</strong>：证书原件未核验；CE 决定日期未披露；美国 FDA 路径尚未打通；单臂 55 例证据不能替代对照研究；欧洲商业化进度、报销和竞争结果未披露；私营公司财务未披露，不能推断现金消耗或后续融资需求。</li>
+<li><strong>原始来源</strong>：</li>
+<li>公司新闻稿（EIN Presswire，页面发布时间 2026-12-23 22:45 GMT）：<a href="https://www.einpresswire.com/article/964327390/gravity-medical-technology-secures-ce-mark-for-supernova-stent-retriever-accelerating-global-commercial-expansion">https://www.einpresswire.com/article/964327390/gravity-medical-technology-secures-ce-mark-for-supernova-stent-retriever-accelerating-global-commercial-expansion</a></li>
+<li>公司官网首页链接上述新闻稿：<a href="https://www.gravitymedtech.com/">https://www.gravitymedtech.com/</a></li>
+<li>ClinicalTrials.gov NCT06249776：<a href="https://clinicaltrials.gov/study/NCT06249776">https://clinicaltrials.gov/study/NCT06249776</a></li>
+<li>公司官网所链 JNIS 页面（本期未核对全文数字）：<a href="https://jnis.bmj.com/content/early/2025/12/09/jnis-2025-024470">https://jnis.bmj.com/content/early/2025/12/09/jnis-2025-024470</a></li>
+</ul>
+<h3>背景（不计入本期新事件）</h3>
+<ul>
+<li><strong>Penumbra / Boston Scientific 并购对价选择的后续内部沟通</strong>：Penumbra 于 2026-12-23 向 SEC 提交两份 Form 425。受理时间分别为 <strong>2026-12-23 14:00:27 UTC（09:00 EST）</strong> 和 <strong>2026-12-23 19:01:05 UTC（14:01 EST）</strong>，均在本期窗口内。第一份收录 2026-12-22 发给员工股东的邮件和问答。邮件写员工股东不晚于 2026-12-29 可在 E*Trade 作出选择，并写选择截止日 “currently January 22, 2027”；同一文件中的问答却写选择截止日 <strong>尚未知</strong>，且将至少开放 20 个工作日，双方会在截止日前至少 5 个工作日发新闻稿公布。第二份是 2026-12-23 发给全体员工的说明，称前一日已启动股东对价选择，该过程约需 20 个工作日，之后进入交割前最后阶段。这是 2026-12-22 已寄出对价选择材料、并已在 2026-12-23 日报作为主事件报道之后的过程沟通，<strong>交易仍未交割</strong>，也没有新的监管批准。因同一文件内部对截止日表述不一致，不把 “January 22, 2027” 写成已经正式锁定的截止日。</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1321732/000095010326019701/dp259051_425.htm">https://www.sec.gov/Archives/edgar/data/1321732/000095010326019701/dp259051_425.htm</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1321732/000095010326019726/dp259103_425.htm">https://www.sec.gov/Archives/edgar/data/1321732/000095010326019726/dp259103_425.htm</a></li>
+<li><strong>Microbot Medical 获得以色列经销商 Medtechnica 的首笔国际采购订单</strong>：Form 8-K 报告日期 2026-12-23，SEC 受理时间 <strong>2026-12-23 13:30:43 UTC（08:30 EST）</strong>。订单为多台 LIBERTY 血管内机器人系统，数量未给出具体台数，金额未披露；公司称以色列初始手术预计在 2027 年第一季度。新闻稿写明 LIBERTY 是用于<strong>外周</strong>血管内操作的远程机器人系统，不是神经介入适应证产品。因此记为血管内机器人相关背景，不计入神经介入主事件。</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/883975/000149315226058010/form8-k.htm">https://www.sec.gov/Archives/edgar/data/883975/000149315226058010/form8-k.htm</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/883975/000149315226058010/ex99-1.htm">https://www.sec.gov/Archives/edgar/data/883975/000149315226058010/ex99-1.htm</a></li>
+<li><strong>InspireMD 提交 Form S-8</strong>：受理时间 <strong>2026-12-23 21:15:43 UTC（16:15 EST）</strong>。文件目的是为 2021 年股权激励计划额外登记 <strong>14,950,000</strong> 股普通股。这是员工股权计划的股份登记，不是已完成的融资，也不披露融资额。不计入资本事件。</li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226058148/forms-8.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226058148/forms-8.htm</a></li>
+<li><strong>美国国会医疗延伸法案中的突破性器械医保覆盖条款</strong>：MedTech Dive 于 2026-12-23 10:30 EST 报道，国会通过的一揽子法案拟把突破性器械更快获得 Medicare 覆盖的安排写入法律，并提及诊断产品和对 CMS 的资金支持。这是跨领域支付政策，不是某一神经介入产品获得 Breakthrough Device Designation，也不是上市许可。投票发生在“本周最后表决时段”，更早的参议院通过报道日期为 2026-12-21，因此不作为本期神经介入新产品事件。</li>
+<li><a href="https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/">https://www.medtechdive.com/news/breakthrough-device-policy-passes-in-congress-healthcare-package/886718/</a></li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查未发现窗口内新的神经介入或卒中影像 AI 决定。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 仍为 <strong>Mon, 21 Dec 2026 10:19:39 GMT</strong>，最新决定日仍为 <strong>2026-12-20</strong>；<code>pma.zip</code> 的 Last-Modified 仍为 <strong>Mon, 21 Dec 2026 10:19:33 GMT</strong>，最新决定日仍为 <strong>2026-12-19</strong>。openFDA 510(k) 与 PMA 的 last_updated 仍为 <strong>2026-12-14</strong>。此前背景中的 K262879、K263209 摘要 PDF 仍返回 404。De Novo 数据库页面显示 “Page Last Updated: 12/21/2026”，未见可确认的窗口内神经介入 De Novo 授权。<code>denovo.zip</code> 下载地址返回 404。</li>
+<li><strong>突破性器械认定</strong>：公开公司新闻和行业媒体未见窗口内新的神经介入突破性器械认定公告。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。上述国会医保覆盖立法不是单项认定。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页及新闻检索。窗口内未见新的 FDA 许可、融资、关键验证结果或重大商业化公告。Brainomix 页面有一条 2026-12-21 的 CEO 媒体专访，早于窗口且不是监管或商业化事件。Avicenna.AI 的 /news 路径返回 404，改以新闻检索补充，未见窗口内重大新增。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置</strong>：存在动态，即 Gravity Medical Technology 的 Supernova 欧盟 MDR III 类 CE 标志，见第 1 条。Stryker、Medtronic、Boston Scientific 新闻页未见窗口内新的神经介入公告。Penumbra 的新增 SEC 文件是并购对价选择的后续沟通，见背景。</li>
+<li><strong>神经介入机器人</strong>：已查 XCath、Robocath 页面。XCath 页面最新相关条目仍是 2026-10-08 的 TAP 接纳和 2026-09-10 的突破性器械认定，不是本期新事件。Stereotaxis 投资者新闻页本期 SSL 证书主机名不匹配，未能打开该页面；其 SEC 申报在 2026-12-18 之后未见新增。Microbot Medical 的以色列订单见背景，适应证为外周。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 的 dataTimestamp 为 <strong>2026-12-22T10:00:05</strong>，按更新日期检索到的记录最新为 2026-12-22，<strong>未能覆盖 12 月 23 日至 24 日可能尚未进入该时间戳的登记更新</strong>。已返回的 12 月 22 日更新中，与神经介入相关的多为既往已排除的招募维护或观察性记录，未见关键性结果首次发布。不能把这一滞后写成 12 月 23 日之后“确认无更新”。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、Stryker、Medtronic、InspireMD、Stereotaxis、Microbot Medical、Merit Medical 的 SEC submissions。窗口内没有新宣布或完成的神经介入融资并购。Penumbra 并购仍处交割前对价选择阶段。InspireMD 的 S-8 见背景。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-18</strong>，按发布日期检索到的近期记录最新仍在 2026-12-16 前后，未见神经介入新召回。该接口滞后，不能排除尚未入库的召回。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“神经介入、颅内、取栓、动脉瘤、血流导向、赛诺医疗”检索 2026-12-22 至 2026-12-24，返回 0 条。赛诺医疗代码检索同样为 0。港交所最新公告列表覆盖约 2026-12-23 18:52 至 2026-12-24 20:51（列表未注明时区），其中未见微创脑科学（02172）公告。上交所公告查询返回 403，未能单独核验上交所页面。</li>
+<li><strong>行业媒体</strong>：NeuroNews International RSS 可读取，但其中最新条目停在 2026-12-18，本期不能据此判断其后没有新闻。Endovascular Today RSS 在窗口内有 InVera Medical 欧洲商业手术和 BRIGHT 痔疮栓塞研究入组，均非神经介入。MassDevice 与 Fierce Medtech RSS 返回 403。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-17 至 2026-12-23 的已交付日报和去重记录，未见 Gravity / Supernova CE 标志。覆盖完整。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为基于公开信息的产业分析判断，不构成投资建议或收益承诺）本期最值得记下的是取栓器械的欧洲准入，而不是新的美国监管或融资。Gravity 的公司公告把 Supernova 放到欧盟 MDR III 类 CE 之后的商业分销阶段，但证书原件、签发日、欧洲订单和美国路径都还没有可核验结果。后续更有信息量的指标是：公告机构证书能否公开核对、欧洲是否出现可核实的首批商业使用，以及公司是否披露美国申报。另一条继续跟踪的线仍是波士顿科学收购 Penumbra：12 月 23 日的 Form 425 只说明对价选择流程在进行，且员工邮件与问答对截止日的表述并不一致，不能把它读成交割日已经确定。</p>
+<h2>自问理解题</h2>
+<p>如果有人把“Supernova 获得欧盟 CE 标志”说成“已经获得美国 FDA 510(k) 许可并在欧美上市”，这句话至少错在哪两点？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-23）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-23</link>
