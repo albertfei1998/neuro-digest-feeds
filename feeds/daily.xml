@@ -5,9 +5,58 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:06:32 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:07:28 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-26）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-26</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 21:02:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天仍处欧美圣诞假期之后的周末前夜。窗口内能核对到的相关报道，主要是印度媒体对 Gravity Medical Technology 的 Supernova 取栓支架获得欧盟 CE 标志的再次报道。该 CE 标志已在 2026-12-24 日报作为主事件报道，这次没有新的证书编号、签发决定或美国 FDA 决定。另一篇 12 月 25 日的 Boston Scientific 评论提到导管召回，核对后指向的是心脏脉冲电场消融导管 Farawave，不是神经介入器械，也不是并购交割。
+
+建议先读：下方排除说明，确认这两条为什么不另计为今日新事件，再看各领域监测状态。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-26<br>
+执行时间：2026-12-26 08:02（America/New_York，EST，UTC-5）；对应 2026-12-26 21:02（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-25 08:02 至 2026-12-26 08:02（America/New_York，EST，UTC-5）；对应 2026-12-25 21:02 至 2026-12-26 21:02（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天仍处欧美圣诞假期之后的周末前夜。窗口内能核对到的相关报道，主要是印度媒体对 Gravity Medical Technology 的 Supernova 取栓支架获得欧盟 CE 标志的再次报道。该 CE 标志已在 2026-12-24 日报作为主事件报道，这次没有新的证书编号、签发决定或美国 FDA 决定。另一篇 12 月 25 日的 Boston Scientific 评论提到导管召回，核对后指向的是心脏脉冲电场消融导管 Farawave，不是神经介入器械，也不是并购交割。</p>
+<p>建议先读：下方排除说明，确认这两条为什么不另计为今日新事件，再看各领域监测状态。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<h3>窗口内相关动态核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>Gravity Medical Technology / Supernova 欧盟 CE 标志的印度媒体再报道</strong>：The Hawk 转载 Hindusthan Samachar 稿件，页面时间为 <strong>25 Dec 2026, 07:11 PM IST</strong>（印度标准时间，UTC+5:30；对应 <strong>2026-12-25 08:41 EST</strong>），落在本期窗口内。Google News 对该条的收录时间为 <strong>2026-12-25 13:26:02 GMT（08:26 EST）</strong>。文章写明，在加尔各答 CMRI 参与试验的 Supernova 取栓支架获得欧洲 CE 标志，并复述 GRASSROOT 试验：32 例成人大血管闭塞患者、症状出现后 24 小时内治疗，血流恢复 93.8%，90 天日常生活独立 50%，24 小时内脑出血 3.1%，90 天死亡率 9.4%。这些是既有试验结果的再叙述，不是新的监管决定。公司新闻稿首次公开时间为 <strong>2026-12-23 22:45 GMT（17:45 EST）</strong>，已在 2026-12-24 日报作为主事件报道；Endovascular Today 在 2026-12-24 的转述也已在 2026-12-25 日报排除。本期报道没有新的证书编号、CE 决定日期、FDA 决定或可核验的欧洲销售数字，按近 7 日去重不重复计入。公司此前称该产品未获 FDA 许可或批准、不在美国销售；CE 标志也不等于 FDA 上市许可。</li>
+<li><a href="https://www.thehawk.in/news/states-and-uts/west-bengal/stroke-device-tested-in-kolkata-receives-european-clearance-cmri-creates-history">https://www.thehawk.in/news/states-and-uts/west-bengal/stroke-device-tested-in-kolkata-receives-european-clearance-cmri-creates-history</a></li>
+<li><a href="https://www.einpresswire.com/article/964327390/gravity-medical-technology-secures-ce-mark-for-supernova-stent-retriever-accelerating-global-commercial-expansion">https://www.einpresswire.com/article/964327390/gravity-medical-technology-secures-ce-mark-for-supernova-stent-retriever-accelerating-global-commercial-expansion</a></li>
+<li><strong>Boston Scientific 导管召回评论</strong>：Google News 显示 Simply Wall St 评论时间为 <strong>2026-12-25 15:11:15 GMT（10:11 EST）</strong>，落在本期窗口内。Longbridge 转载页标注 “Dec 25, 2026 at 03:12 PM”，未注明时区。正文讨论的是 Health Canada 对 Farawave 脉冲电场消融导管的 Type II 召回，以及波士顿科学收购 Penumbra 相关的盈利摊薄担忧。Farawave 是心脏电生理消融导管，不属于神经血管介入器械。文中没有新的 Penumbra 交割披露，也没有新的神经介入召回。因此不计入本期重大新增产业事件。波士顿科学收购 Penumbra 仍按此前披露处于交割前阶段。</li>
+<li><a href="https://longbridge.com/en/news/309755068">https://longbridge.com/en/news/309755068</a></li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查未发现窗口内新的神经介入或卒中影像 AI 决定。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 仍为 <strong>Mon, 21 Dec 2026 10:19:39 GMT</strong>；<code>pma.zip</code> 的 Last-Modified 仍为 <strong>Mon, 21 Dec 2026 10:19:33 GMT</strong>。本次打开摘录后，最新决定日为 510(k) <strong>2026-12-20</strong>、PMA <strong>2026-12-19</strong>。12 月 10 日以来摘录中的相关命中，包括已在此前日报处理的 Penumbra、Pure Vascular、Aidoc 等记录，以及外周或非神经介入产品，没有 12 月 21 日之后的新决定。openFDA 510(k) 对 2026-12-14 至 2026-12-26 的决定日检索返回无匹配；openFDA PMA 的 last_updated 仍为 <strong>2026-12-14</strong>。De Novo 数据库页面仍显示 “Page Last Updated: 12/21/2026”。按决定日 2026-12-14 至 2026-12-26 检索，仅有 2 条，均为 2026-12-18 的木糖嗪检测试剂（DEN250036、DEN260008），与神经介入无关。</li>
+<li><strong>突破性器械认定</strong>：公开公司新闻和行业媒体未见窗口内新的神经介入突破性器械认定公告。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix 页面。Viz.ai 可见最新新闻日期仍为 2026-11-16；Aidoc 可见最新条目为 2026-11-30；Brainomix 可见较新条目为 2026-12-21 的 CEO 媒体专访和 2026-12-17 的病例/访谈类内容，不是监管或商业化事件。Avicenna.AI 首页可打开，但页面未显示带日期的窗口内新闻。新闻检索未见窗口内新的卒中影像 AI 许可、融资或商业化公告。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置</strong>：存在窗口内相关报道，但不构成新的主事件：Supernova 为 12 月 23 日已公开、12 月 24 日已报 CE 标志的再报道。Stryker 新闻页本次未解析出 12 月下旬新稿。Medtronic 新闻页可见最新相关日期为 2026-12-17。Terumo Neuro 新闻室最新新闻稿仍为 2026-12-10 的 EMEA 颅内自膨式药物洗脱支架介绍。Penumbra 新闻页未显示 12 月下旬新稿。Boston Scientific 新闻页可见最新日期为 2026-12-02。Imperative Care 新闻页最新仍为 2026-12-17 的人事任命，已在 2026-12-18 日报作为背景记录。InspireMD 新闻稿页面返回 403，改以 SEC 申报核对，最新仍为 2026-12-23 的 S-8，不是融资。</li>
+<li><strong>神经介入机器人</strong>：已查 Robocath 与 XCath 页面。Robocath 打开的是通讯订阅页，未见带日期的窗口内新公告。XCath 可见最新日期为 2026-10-08。Stereotaxis 的 SEC 申报最新仍为 2026-12-14 的 Form 4。Microbot Medical 的 SEC 申报最新仍为 2026-12-23 的 8-K，此前已记录其 LIBERTY 为外周血管内机器人系统，且不是本期新文件。新闻检索未见窗口内新的神经介入机器人监管、临床或融资公告。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 的 dataTimestamp 仍为 <strong>2026-12-22T10:00:05</strong>。按更新日期检索神经介入相关记录，最新仍为 2026-12-22，未见结果首次发布日期落在本期窗口的匹配。该时间戳滞后，<strong>不能据此写成 12 月 23 日之后确认无登记更新</strong>。PubMed 按入库日期 2026-12-25 至 2026-12-26 检索到 8 条相关或关键词命中，包括取栓失败后补救支架的系统评价、取栓后 miR-744-5p 预后研究，以及创伤、康复等非产业条目，均不是产业监管、融资或关键性器械试验结果的首次产业披露。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、Stryker、Medtronic、InspireMD、Stereotaxis、Microbot Medical、Merit Medical 的 SEC submissions，最新申报均不晚于 2026-12-23。SEC 最新 8-K 列表的最新更新时间停在 <strong>2026-12-23 17:27 EST</strong>，Form 425 列表中 Penumbra 仍是 2026-12-22 至 2026-12-23 已处理的对价选择文件。SEC 全文检索 “Penumbra” 以及 neurovascular / thrombectomy / flow diverter 在 2026-12-24 至 2026-12-26 返回 0 条。波士顿科学收购 Penumbra 仍处交割前阶段，本期没有新的交割披露。欧盟竞争案件页此前记录维护至 2027-01-04，本期未再把该案件页当作已完成复核。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-24</strong>。按 “neurovascular” 描述检索返回的是较早年份记录，未见 2026 年 12 月下旬的神经血管召回。窗口内出现的 Boston Scientific 导管召回评论，核对后是 Farawave 心脏消融导管，不纳入神经介入召回。接口更新不等于覆盖所有尚未公开的召回。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“神经介入、颅内、取栓、动脉瘤、血流导向、赛诺医疗、心玮”检索 2026-12-24 至 2026-12-26，返回 0 条。港交所最新公告列表生成时间为 <strong>2026-12-26 09:15（Asia/Shanghai）</strong>，列表内最新条目时间为 <strong>24/12/2026 22:54</strong>（列表未注明时区）。其中微创脑科学仅见 2026-12-24 已排除的持续关连交易公告。12 月 25 日、26 日为香港圣诞及翌日假期，该列表在生成时没有更晚的港股公告；若假期后补发，不在这一列表覆盖范围内。</li>
+<li><strong>行业媒体</strong>：Endovascular Today RSS 可读取，最新条目仍为 2026-12-24 的 Gravity / Supernova CE 转述。MedTech Dive RSS 最新仍为 2026-12-23 的突破性器械医保覆盖政策报道。NeuroNews International RSS 本次可读取，最新条目仍为 2026-12-18 的 Imperative Care 人事任命。MassDevice RSS 与 Fierce Medtech RSS 返回 403。这些被拦截的媒体站点未能直接逐篇核验，已用 Google News、公司页面、SEC 和交易所公告交叉补充。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-19 至 2026-12-25 的已交付日报和去重记录，无缺失。Gravity / Supernova CE 标志已在 2026-12-24 入库。上期窗口止于 2026-12-25 08:01 EST，本期窗口始于 2026-12-25 08:02 EST，中间约 1 分钟间隙，未见需补记的间隙内重大事件。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为基于公开信息的产业分析判断，不构成投资建议或收益承诺）圣诞假期后的首个监测日，可核验的神经介入监管、融资和并购新增仍然很少。不宜把印度媒体再报道的 Supernova 欧盟 CE 标志读成新催化，也不宜把 Boston Scientific 的 Farawave 召回评论读成神经介入质量事件或 Penumbra 交易进展。后续可关注 FDA 周度摘录下次更新是否出现相关决定，以及波士顿科学收购 Penumbra 是否出现新的交割或对价选择截止日公告。</p>
+<h2>下一步阅读提示</h2>
+<p>如果只记一件事：同一项 CE 标志被另一家媒体再次报道，为什么不能算作今天的新产业事件？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-25）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-25</link>
