@@ -5,9 +5,85 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:07:28 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:12:06 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-28）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-28</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 21:11:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天最值得先看清的一条，是 InspireMD 在 2026-12-28 宣布：FDA 已批准其原研 CGuard 颈动脉支架系统用于颈动脉支架成形术（CAS）。公司把这写成重返美国经股动脉 CAS 市场。但 FDA 数据库记录的补充批准决定日是 2026-12-23，早于本期 24 小时窗口。按本报口径，决定日早于窗口、本期才首次由公司公开宣布的监管事件，不计入本期重大新增主事件，只作为背景。
+
+与你有关的一点是：这关系到颈动脉支架在 CAS 路径上的美国可及性，但今天的新闻稿不是一项发生在窗口内的新决定，也不能写成 CGuard Prime 135 cm 输送系统已经重新上市。
+
+建议先读：下方概念，分清“FDA 决定日”和“公司公告日”，再看背景条目里的编号、适应证表述和公司主张。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-28<br>
+执行时间：2026-12-28 08:11（America/New_York，EST，UTC-5）；对应 2026-12-28 21:11（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-27 08:11 至 2026-12-28 08:11（America/New_York，EST，UTC-5）；对应 2026-12-27 21:11 至 2026-12-28 21:11（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天最值得先看清的一条，是 InspireMD 在 <strong>2026-12-28</strong> 宣布：FDA 已批准其原研 CGuard 颈动脉支架系统用于颈动脉支架成形术（CAS）。公司把这写成重返美国经股动脉 CAS 市场。但 FDA 数据库记录的补充批准决定日是 <strong>2026-12-23</strong>，早于本期 24 小时窗口。按本报口径，决定日早于窗口、本期才首次由公司公开宣布的监管事件，不计入本期重大新增主事件，只作为背景。</p>
+<p>与你有关的一点是：这关系到颈动脉支架在 CAS 路径上的美国可及性，但今天的新闻稿不是一项发生在窗口内的新决定，也不能写成 CGuard Prime 135 cm 输送系统已经重新上市。</p>
+<p>建议先读：下方概念，分清“FDA 决定日”和“公司公告日”，再看背景条目里的编号、适应证表述和公司主张。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>FDA 作出决定的日期，不等于公司对外公告的日期；PMA 补充批准，也不等于一项全新的原始 PMA。</strong></p>
+<ul>
+<li>FDA 补充记录显示：P240029/S003，器械名称为 CGuard Carotid Stent System，决定日 <strong>2026-12-23</strong>，具体时分未披露。批准说明写的是 “Approval for a modified stent delivery system.” 补充类型为 Normal 180 Day Track，补充原因为标签变更（适应证/说明书/货架期/商品名）。</li>
+<li>同一 PMA 的原始批准对象是 CGuard Prime Carotid Stent System，原始决定日为 <strong>2025-06-23</strong>。2026-11-09 的 P240029/S005 批准的是用于 TCAR 的 CGuard Prime TransCarotid Stent System，不是今天这条 CAS 公告。</li>
+<li>公司 8-K 和新闻稿的日期是 <strong>2026-12-28</strong>。SEC 受理时间为 <strong>2026-12-28 08:05:25 EST</strong>，落在本期窗口内。新闻稿本身未披露具体时分。</li>
+<li>因此可以记录“公司于 12 月 28 日宣布一项 12 月 23 日的 PMA 补充批准”，不能把公告日写成 FDA 决定日，也不能把补充批准写成新的原始 PMA。</li>
+</ul>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<h3>背景（不计入本期新事件）：InspireMD 于 2026-12-28 宣布 FDA 已批准原研 CGuard 颈动脉支架系统用于 CAS</h3>
+<ul>
+<li><strong>事件时间</strong>：FDA 决定日为 <strong>2026-12-23</strong>，具体时分未披露，早于本期监测区间。公司新闻稿落款为 Miami, FL — December 28, 2026，具体时分未披露。Form 8-K 载明最早事件日为 December 23, 2026；Item 7.01 写明公司于 December 28, 2026 发布新闻稿。SEC acceptanceDateTime 为 <strong>2026-12-28T13:05:25.000Z</strong>，即 <strong>2026-12-28 08:05:25 EST</strong>，落在本期窗口内。</li>
+<li><strong>首次公开日期</strong>：公司层面的 8-K 与新闻稿为 <strong>2026-12-28</strong>。FDA 官方 PMA 周度摘录 <code>pma.zip</code> 的 Last-Modified 为 <strong>Mon, 28 Dec 2026 10:29:35 GMT</strong>，即 <strong>2026-12-28 05:29 EST</strong>；与 2026-12-27 已下载摘录相比，P240029/S003 是本次新出现的记录。FDA 在线补充页面显示 “Page Last Updated: 12/28/2026”。本期未发现早于 12 月 28 日的公司公告。即便首次公开落在窗口内，决定日本身仍早于窗口。</li>
+<li><strong>事件类型</strong>：FDA 监管（PMA 补充批准）。不是 510(k) clearance，不是 Breakthrough Device Designation，也不是融资或并购。</li>
+<li><strong>公司及产品</strong>：InspireMD, Inc.（Nasdaq: NSPR）；申请人在 FDA 记录中为 InspireMD, Ltd.。本次补充记录的器械名称为 CGuard Carotid Stent System。公司称其为 original CGuard Carotid Stent System，支架带有永久性保护性微网 MicroNet，用于颈动脉支架成形术（CAS）。公司称该系统已在国际市场用于超过 75,000 例手术，并称其中包括 CGUARDIANS 关键性试验的多数病例。这些例数是公司主张，本期未独立复核。</li>
+<li><strong>核心事件</strong>：公司宣布 FDA 批准原研 CGuard 用于 CAS，并称这将使其携已在国际市场使用的 CGuard 重返美国经股动脉 CAS 市场。公司同时称，2026 年 11 月已获批的 CGuard Prime TransCarotid Stent System 用于 TCAR，加上本次批准，使其可以覆盖 CAS 与 TCAR 两类路径。FDA 补充页将本次批准表述为改良支架输送系统的批准，页面未在批准说明中重述完整适应证原文。因此，“用于 CAS”主要依据公司公告；FDA 记录可以确认补充已获批准、决定日和器械名称，但不能仅凭该页把适应证细节写成已逐字核对的标签全文。证据置信度：公司 8-K、新闻稿和 FDA 数据库为一级来源。S003 的批准函和 SSED PDF 本次请求返回 404，未能打开批准函原文。</li>
+<li><strong>临床意义</strong>：若标签确实允许原研 CGuard 用于 CAS，经股动脉路径的医生可能重新获得这一微网覆盖支架。这是监管可及性变化，不是新的随机对照结果。公司所称 best-in-class 属于公司主张，不是本期核实的比较效果结论。新闻稿还写明，公司继续推进 CGuard Prime 135 支架输送平台用于 CAS 的重新引入，预期在 2027 年上半年；这是预期，不是已经完成的重新上市。</li>
+<li><strong>商业及VC/PE投资意义</strong>：分析判断，不是收益承诺。公司称 CAS 与 TCAR 合计约每年 75,000 例美国颈动脉支架手术，并明确这是公司估计。本期不把该估计当作独立市场规模数据。若美国 CAS 销售随后恢复，可能扩大可覆盖的术式和医院客户，但新闻稿没有披露本次批准后的售价、销量或收入。CGuard Prime 用于 TCAR 的既有批准，与原研 CGuard 用于 CAS 的补充批准，应分开看。</li>
+<li><strong>主要风险</strong>：决定日与公告日容易被混写；S003 批准函未打开，标签全文未逐字核对；公司对临床优势和市场规模的表述未经独立验证；新闻稿风险因素提到 CGuard Prime 135 cm 输送系统的美国自愿召回，以及持续亏损、经营现金流为负和持续经营重大疑虑。这些是公司在同一新闻稿中列出的风险，本期未另核召回数据库中的召回编号。Prime 135 重新引入仍是 2027 年上半年的公司预期。</li>
+<li><strong>原始来源</strong>：</li>
+<li>FDA PMA 补充记录 P240029/S003（决定日 2026-12-23；页面更新 12/28/2026）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029S003">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029S003</a></li>
+<li>FDA 原始 PMA P240029（CGuard Prime Carotid Stent System，决定日 2025-06-23）：<a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029">https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P240029</a></li>
+<li>FDA 补充 P240029/S005 批准函（CGuard Prime TransCarotid Stent System，2026-11-09）：<a href="https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005A.pdf">https://www.accessdata.fda.gov/cdrh_docs/pdf24/P240029S005A.pdf</a></li>
+<li>InspireMD Form 8-K（受理 2026-12-28 08:05:25 EST）：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226058330/form8-k.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226058330/form8-k.htm</a></li>
+<li>新闻稿 Exhibit 99.1（日期 2026-12-28）：<a href="https://www.sec.gov/Archives/edgar/data/1433607/000149315226058330/ex99-1.htm">https://www.sec.gov/Archives/edgar/data/1433607/000149315226058330/ex99-1.htm</a></li>
+</ul>
+<h3>窗口内其他相关记录核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>Boston Scientific Enroute Transcarotid Stent System，P140026/S034</strong>：决定日 <strong>2026-12-21</strong>，具体时分未披露。补充原因为标签变更。批准说明为更新标签，加入 ROADSTER 3 上市后研究结果。该记录在 2026-12-28 的 PMA 摘录中相对昨日新出现，但决定日早于本期窗口，且不是新的产品上市批准。不计入主事件。</li>
+<li><strong>Philips Allura / Azurion 早期警示</strong>：FDA 列表将第一则 Early Alert 标为 <strong>12/21/2026</strong>，第二则 Roadmap 相关 Early Alert 标为 <strong>12/22/2026</strong>。Google News 收录的 MedReps 条目时间为 <strong>2026-12-27 23:26:56 GMT（18:26 EST）</strong>，属于窗口内的媒体再报道。两则警示涉及介入透视系统，FDA 写明风险场景包括卒中等时间紧迫操作，但首次公开早于本期窗口，且此前日报未将其列为主事件。本期不作为新事件重复展开。</li>
+<li><strong>心玮医疗科创板辅导验收</strong>：港交所自愿公告已在 2026-12-27 日报作为背景记录。辅导验收不等于上市或完成融资。本期没有新的后续公告。</li>
+<li><strong>其他报道</strong>：窗口内可见 CADASIL 解剖变异、脑冷却与卒中、外周取栓系统市场评论、Penumbra 技术指标和评级维持等条目。它们不是神经介入器械监管、融资并购或关键性试验结果的新产业披露。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 为 <strong>Mon, 28 Dec 2026 10:29:40 GMT</strong>（05:29 EST）；<code>pma.zip</code> 为 <strong>Mon, 28 Dec 2026 10:29:35 GMT</strong>。摘录中最新决定日为 510(k) <strong>2026-12-23</strong>、PMA <strong>2026-12-24</strong>。与昨日摘录相比，新出现且与颈动脉相关的 PMA 补充是 InspireMD P240029/S003 和 Boston Scientific Enroute P140026/S034，均见背景或排除说明。新出现的 510(k) 记录中，Aidoc BriefCase-Triage: CARE Triage Chest X-ray（K263226，决定日 2026-12-22）是胸部 X 线分诊，不是卒中影像适应证。De Novo 数据库页面显示 “Page Last Updated: 12/28/2026”；按决定日 2026-12-18 至 2026-12-28 检索仅有 2 条，均为 2026-12-18 的木糖嗪检测试剂，不是神经介入器械。openFDA 510(k) 对 2026-12-14 至 2026-12-28 的决定日检索返回无匹配；openFDA PMA 的 last_updated 仍为 <strong>2026-12-14</strong>，滞后于官方周度摘录。</li>
+<li><strong>突破性器械认定</strong>：已打开 FDA Breakthrough Devices Program 介绍页，未见窗口内新的神经介入认定名单。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix、Avicenna.AI 页面。Viz.ai 可见最新新闻日期仍为 2026-11-16；Aidoc 可见最新条目仍为 2026-11-30；Brainomix 可见较新条目仍为 2026-12-21。Avicenna.AI 与 RapidAI 页面可打开，未解析出窗口内带日期的新稿。新闻检索未见窗口内新的卒中影像 AI 许可、融资或商业化公告。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置</strong>：已查未发现窗口内新的主事件。Stryker 新闻页未解析出 12 月下旬新稿。Medtronic 新闻页可见最新相关日期仍为 2026-12-17。Terumo Neuro 新闻室可见最新日期仍为 2026-12-10。Penumbra 新闻页未显示 12 月下旬新稿。Boston Scientific 新闻页可见最新日期仍为 2026-12-02。Imperative Care 新闻页最新仍为 2026-12-17。InspireMD 新闻稿页面返回 403，改以 SEC 8-K 和 FDA 记录核对，见背景。Gravity Medical Technology 官网未见窗口内新的监管公告。Balt 站点可打开，未解析出带日期的窗口内新闻。</li>
+<li><strong>神经介入机器人</strong>：已查 Robocath 与 XCath 页面。Robocath 打开的是通讯订阅页，未见带日期的窗口内新公告。XCath 页面未见窗口内新日期。Stereotaxis 的 SEC 申报最新仍为 2026-12-14。Microbot Medical 的 SEC 申报最新仍为 2026-12-23。新闻检索未见窗口内新的神经介入机器人监管、临床或融资公告。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 的 dataTimestamp 仍为 <strong>2026-12-22T10:00:05</strong>。按更新日期检索神经介入相关记录，最新仍为 2026-12-22。该时间戳滞后，<strong>不能据此写成 12 月 23 日之后确认无登记更新</strong>。PubMed 按入库日期 2026-12-27 至 2026-12-28 检索到 3 条，其中与脑血管相关的是颅内动脉粥样硬化相关大血管闭塞取栓后补救治疗的单中心研究，不是产业监管或融资事件。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、Stryker、Medtronic、InspireMD、Stereotaxis、Microbot Medical、Merit Medical 的 SEC submissions。除 InspireMD 于 2026-12-28 提交的上述 8-K 外，其余最新申报均不晚于 2026-12-23。该 8-K 是监管披露，不是融资。波士顿科学收购 Penumbra 仍按此前披露处于交割前阶段，本期没有新的交割披露。SEC 全文检索 neurovascular / thrombectomy / flow diverter 在 2026-12-26 至 2026-12-28 返回 0 条；“Penumbra” 全文检索本次返回服务器错误，未能用该接口复核。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 仍为 <strong>2026-12-24</strong>。默认列表未按神经血管过滤成功，不能据此写成已完成神经介入召回的穷尽阴性检索。Philips Allura / Azurion 早期警示见排除说明。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“神经介入、颅内、取栓、动脉瘤、血流导向、赛诺医疗、心玮”检索 2026-12-26 至 2026-12-28，返回 0 条。港交所最新公告列表生成时间为 <strong>2026-12-28 21:06（Asia/Shanghai）</strong>。神经介入相关发行人中，仅见心玮医疗 2026-12-27 已记录的辅导验收自愿公告。</li>
+<li><strong>行业媒体</strong>：Endovascular Today RSS 最新条目仍为 2026-12-24 的 Gravity / Supernova CE 转述。MedTech Dive RSS 最新仍为 2026-12-23。NeuroNews International RSS 最新条目仍为 2026-12-17。MassDevice、Fierce Medtech、Business Wire 与 GlobeNewswire 订阅返回 403，这些站点未能直接逐篇核验，已用 Google News、公司页面、SEC、FDA 和交易所公告交叉补充。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-21 至 2026-12-27 的已交付日报和去重记录，无缺失。上期窗口止于 2026-12-27 08:06 EST，本期窗口始于 2026-12-27 08:11 EST，中间约 5 分钟间隙，未见需补记的间隙内重大事件。InspireMD 原研 CGuard 的 CAS 补充批准未在上述 7 日日报中作为主事件交付；因其 FDA 决定日早于本期窗口，本期仅列背景。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）InspireMD 今日宣布原研 CGuard 获批用于 CAS，但 FDA 决定日是 12 月 23 日，不宜读成窗口内新批准，也不宜与 11 月的 CGuard Prime TCAR 批准混同。后续可看 S003 标签是否公开完整适应证、美国 CAS 是否出现可核验销售，以及 CGuard Prime 135 能否按公司预期在 2027 年上半年重新引入。</p>
+<h2>下一步阅读提示</h2>
+<p>如果只记一件事：为什么 12 月 28 日的公司公告，不能写成 FDA 在 12 月 28 日才作出这项批准？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-27）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-27</link>
