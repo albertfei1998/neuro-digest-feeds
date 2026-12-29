@@ -5,9 +5,80 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:12:06 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:09:24 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-29）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-29</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 21:03:00 +0800</pubDate>
+      <description>今天有 1 条符合筛选标准的新增：上海心玮医疗科技股份有限公司（港股代码 06609）的科创板首次公开发行 A 股申请，已获上海证券交易所受理，申报稿招股说明书已预先披露。这是上市申请进入审核程序的节点，不是已经发行，也不是已经完成融资。
+
+与你有关的一点是：心玮医疗是国内神经介入器械公司，申报材料把募投方向写在脑科学医疗器械建设、血管介入医疗器械研发及生产、研发及注册和补充流动资金。若后续审核和发行推进，可能影响其研发与产能资金安排；现在还不能把它读成资金已经到位。
+
+建议先读：下方概念，分清“受理”和“发行完成”，再看第 1 条里的股数上限、拟投入金额和公告日期。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-29<br>
+执行时间：2026-12-29 08:03（America/New_York，EST，UTC-5）；对应 2026-12-29 21:03（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-28 08:03 至 2026-12-29 08:03（America/New_York，EST，UTC-5）；对应 2026-12-28 21:03 至 2026-12-29 21:03（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>今天有 1 条符合筛选标准的新增：上海心玮医疗科技股份有限公司（港股代码 06609）的科创板首次公开发行 A 股申请，已获上海证券交易所受理，申报稿招股说明书已预先披露。这是上市申请进入审核程序的节点，不是已经发行，也不是已经完成融资。</p>
+<p>与你有关的一点是：心玮医疗是国内神经介入器械公司，申报材料把募投方向写在脑科学医疗器械建设、血管介入医疗器械研发及生产、研发及注册和补充流动资金。若后续审核和发行推进，可能影响其研发与产能资金安排；现在还不能把它读成资金已经到位。</p>
+<p>建议先读：下方概念，分清“受理”和“发行完成”，再看第 1 条里的股数上限、拟投入金额和公告日期。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>交易所受理上市申请，不等于审核通过，更不等于完成发行或完成融资。</strong></p>
+<ul>
+<li>上交所项目记录显示，上海心玮医疗科技股份有限公司“首次公开发行股票并在科创板上市”的申请日期为 <strong>2026-12-28 22:46:46</strong>，记录更新时间为 <strong>2026-12-28 22:50:00</strong>。接口未标注时区。若按交易所所在地的北京时间理解，22:46 对应 <strong>2026-12-28 09:46 EST</strong>，落在本期监测区间内。</li>
+<li>公司港交所公告落款为 Shanghai, December 29, 2026，具体时分未披露。公告写明公司已收到上交所就本次 A 股发行申请发出的受理函，并写明申报稿招股说明书已在上交所网站预先披露。</li>
+<li>同一公告明确：本次发行尚需上海证券交易所审核及中国证监会同意注册，可能进行，也可能不进行。</li>
+<li>因此可以记录“申请已获受理、申报稿已预先披露”，不能写成科创板已经上市，也不能写成 5.08 亿元已经募到。</li>
+</ul>
+<h2>重要动态</h2>
+<h3>1. 心玮医疗：科创板 A 股发行申请获上交所受理，申报稿招股说明书预先披露</h3>
+<ul>
+<li><strong>事件时间</strong>：上交所项目记录的申请日期为 <strong>2026-12-28 22:46:46</strong>，更新时间为 <strong>2026-12-28 22:50:00</strong>，披露日期字段为 <strong>2026-12-28</strong>；接口未标注时区，具体是否为北京时间未在字段中写明。公司两份港交所公告落款均为 <strong>Shanghai, December 29, 2026</strong>，具体时分未披露。港交所最新公告列表给出的列表时间为受理公告 <strong>29/12/2026 19:16</strong>、预先披露公告 <strong>29/12/2026 19:23</strong>，列表本身未注明时区。</li>
+<li><strong>首次公开日期</strong>：上交所披露文件的更新时间记录为 <strong>2026-12-28 22:50:00</strong>，披露日期为 <strong>2026-12-28</strong>。公司向港交所作出的受理公告和预先披露公告日期为 <strong>2026-12-29</strong>。本期未发现早于 2026-12-28 的受理披露。</li>
+<li><strong>事件类型</strong>：资本事件（科创板 IPO 申请获受理及申报稿预先披露）。不是已完成的发行，不是已完成的融资，也不是并购。</li>
+<li><strong>公司及产品</strong>：上海心玮医疗科技股份有限公司（Shanghai HeartCare Medical Technology Corporation Limited，港股代码 06609）。申报稿称公司聚焦脑血管及神经功能性疾病，产品线涵盖急性缺血性卒中、出血性卒中以及神经血管狭窄的介入治疗和通路器械。当前阶段是港股已上市、A 股发行申请已获受理、尚未完成科创板发行上市。保荐机构为国金证券股份有限公司。</li>
+<li><strong>核心事件</strong>：公司拟发行不超过 <strong>7,025,592</strong> 股 A 股，不含主承销商超额配售；申报稿写明本次发行均为新股，并授予主承销商不超过本次发行股票数量 15% 的超额配售选择权。每股发行价格和预计发行日期在申报稿中仍为占位符。上交所项目字段 planIssueCapital 为 <strong>5.08</strong>。申报稿募投项目表中，“拟使用募集资金投入金额”合计为 <strong>50,800.00 万元</strong>，对应脑科学医疗器械建设项目 15,500.00 万元、血管介入医疗器械研发及生产项目 13,200.00 万元、研发及注册项目 17,100.00 万元、补充流动资金 5,000.00 万元。发行概况中的“募集资金总额”仍为【·】万元，最终募资额未确定。申报稿披露：2025 年度营业收入 <strong>40,599.37 万元</strong>，归属于母公司股东的净利润 <strong>7,945.99 万元</strong>；2026 年 1–6 月营业收入 <strong>29,492.84 万元</strong>，归属于母公司股东的净利润 <strong>6,726.10 万元</strong>。市场份额“国内神经介入企业排名第三”等表述是申报稿中的公司陈述，并注明依据灼识咨询分析，本期未独立复核该排名。证据置信度：上交所项目记录、申报稿和港交所公告为一级来源。受理不等于审核通过或注册生效。</li>
+<li><strong>临床意义</strong>：这是资本市场程序进展，不改变现有取栓、通路、出血性卒中或狭窄治疗器械的注册状态、适应证或医院使用方式。募投项目若日后实施，可能支持产能、研发和注册，但临床获益尚未由本次受理产生。</li>
+<li><strong>商业及VC/PE投资意义</strong>：以下为分析判断，不构成收益承诺。受理使 A+H 路径从辅导验收推进到审核申请已被接收，信息披露也更完整，便于观察拟发行规模和资金用途。它仍取决于后续审核、注册和发行条件。申报稿中的拟投入金额是计划用途，不是已到账资金。没有发行价格，不能推断估值。对行业的意义主要是：一家已在港股上市的神经介入公司正在寻求境内上市融资渠道，后续若发行成功，可能增加其产能和注册投入的资金来源；本次文件不能证明这一结果会发生。</li>
+<li><strong>主要风险</strong>：审核或注册可能不通过，发行可能中止；最终发行数量、价格和募资额未确定；申报稿财务数据是发行人披露，后续审核可能问询；不能把受理、预先披露或计划募投金额当成已完成融资。稀释影响要等实际发行后才能判断，本次未披露发行价格。</li>
+<li><strong>原始来源</strong>：</li>
+<li>港交所受理公告（公告日期 2026-12-29）：<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901176.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901176.pdf</a></li>
+<li>港交所预先披露公告（公告日期 2026-12-29）：<a href="https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901223.pdf">https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1229/2026122901223.pdf</a></li>
+<li>上交所申报稿招股说明书（文件名日期 2026-12-28）：<a href="http://static.sse.com.cn/stock/disclosure/announcement/c/202612/010075_20261228_HLNV.pdf">http://static.sse.com.cn/stock/disclosure/announcement/c/202612/010075_20261228_HLNV.pdf</a></li>
+</ul>
+<h3>窗口内其他相关报道核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>InspireMD 原研 CGuard 颈动脉支架系统用于 CAS</strong>：公司于 2026-12-28 宣布，FDA 补充批准决定日为 2026-12-23。该事项已在 2026-12-28 日报作为背景记录。本期窗口内及窗口后可见多家媒体继续转述，包括 Endovascular Today RSS 条目时间 <strong>Mon, 28 Dec 2026 14:02:03 GMT</strong>（09:02 EST）。没有新的 FDA 决定，不重复列为主事件。</li>
+<li><strong>Penumbra THUNDER / THUNDERBOLT</strong>：Google News 收录 scanx.trade 标题时间为 <strong>Mon, 28 Dec 2026 14:34:21 GMT</strong>（09:34 EST），落在本期窗口内。对应公司新闻稿为 PR Newswire <strong>Jul 22, 2026, 14:35 ET</strong>，内容是 THUNDER 研究结果在 SNIS 公布，不是本期新的临床结果披露。按旧事件不充新，排除。</li>
+<li><strong>波士顿科学收购 Penumbra 的欧盟有条件批准</strong>：AD HOC NEWS 页面写明发布于 <strong>12/29/2026 at 02:05</strong>，页面未标注时区。正文回顾的是欧盟委员会 <strong>2026-12-18</strong> 的有条件批准。该决定已在此前日报报道，不是本期新的监管决定。Penumbra 的 SEC 申报最新仍为 2026-12-23 的 Form 425，未见新的交割文件。</li>
+<li><strong>Microbot Medical LIBERTY 首笔国际订单</strong>：原始披露在 2026-12-23，2026-12-24 日报已记为外周血管内机器人背景。2026-12-28 的 weekly recap 不是新订单。</li>
+<li><strong>国产磁控血管介入机器人首例临床研究手术</strong>：澎湃新闻页面时间为 <strong>2026-12-28 10:30</strong>，未标注时区。若该时间为北京时间，则对应 2026-12-27 21:30 EST，早于本期窗口起点。报道使用“日前”，手术本身的日期未披露。内容是首次临床研究手术，报道称后续还需多中心评价、型式检验和注册，不是获准上市。不计入本期主事件。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 仍为 <strong>Mon, 28 Dec 2026 10:29:40 GMT</strong>（05:29 EST）；<code>pma.zip</code> 仍为 <strong>Mon, 28 Dec 2026 10:29:35 GMT</strong>。三份摘录与 2026-12-28 已下载文件内容一致。摘录中最新决定日仍为 510(k) <strong>2026-12-23</strong>、PMA <strong>2026-12-24</strong>。PMA 中与颈动脉相关、且已在上期处理的记录仍是 InspireMD P240029/S003（决定日 2026-12-23）和 Boston Scientific Enroute P140026/S034（决定日 2026-12-21）。De Novo 数据库页面显示 “Page Last Updated: 12/28/2026”；按决定日检索时，列表最新决定日仍为 <strong>12/18/2026</strong>，为木糖嗪检测相关项目，不是神经介入器械。openFDA 510(k) 对决定日检索返回无匹配；openFDA PMA 的 last_updated 仍为 <strong>2026-12-14</strong>，滞后于官方周度摘录。</li>
+<li><strong>突破性器械认定</strong>：已打开 FDA Breakthrough Devices Program 介绍页，未见窗口内新的神经介入认定名单。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。</li>
+<li><strong>卒中影像 AI</strong>：已查 Viz.ai、RapidAI、Aidoc、Brainomix、Avicenna.AI 页面。Aidoc 可见日期仍包括 2026-11-30；Brainomix 可见较新条目仍为 2026-12-17；Avicenna.AI 页面可见日期停在 2026-11-13；RapidAI 页面可见日期停在 2026-10-15。Viz.ai 页面本次未解析出 12 月下旬新闻日期。新闻检索未见窗口内新的卒中影像 AI 许可、融资或商业化公告。</li>
+<li><strong>机械取栓 / 导管 / 血流导向装置</strong>：已查未发现窗口内新的器械监管或商业化主事件。Stryker 新闻页未解析出 12 月下旬新稿。Medtronic 新闻页可见日期包括 2026-12-17。Penumbra 新闻页未显示 12 月下旬新稿。Boston Scientific 新闻页可见最新日期仍为 2026-12-02。Imperative Care 新闻页最新仍为 2026-12-17。Terumo Neuro 新闻页返回 404，未能直接核对该新闻室。InspireMD 新闻稿页面返回 403，相关事项以上期已核的 SEC 与 FDA 记录及本期媒体转述排除。Gravity Medical Technology 官网未见窗口内新的监管公告。Balt 站点可打开，页面修改日期记录为 2026-12-04，未见窗口内新公告。</li>
+<li><strong>神经介入机器人</strong>：已查 Robocath 与 XCath 页面。Robocath 打开的是通讯订阅页，未见带日期的窗口内新公告。XCath 可见最新日期为 2026-10-08。Stereotaxis 的 SEC 申报最新仍为 2026-12-14。Microbot Medical 的 SEC 申报最新仍为 2026-12-23。新闻检索未见窗口内新的神经介入机器人监管、临床或融资公告。国产磁控介入机器人报道见排除说明。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 的 dataTimestamp 为 <strong>2026-12-28T10:00:05</strong>。按更新日期排序的神经介入相关记录中，可见多条 LastUpdatePostDate 为 2026-12-28 的登记，包括 MMA 栓塞、取栓辅助治疗和 Medtronic 神经血管产品监测登记等；这些条目没有 ResultsFirstPostDate。登记状态更新不等于新的关键性试验结果。本期未把这些登记更新列为主事件。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、Stryker、Medtronic、InspireMD、Stereotaxis、Microbot Medical、Merit Medical 的 SEC submissions。InspireMD 最新仍为 2026-12-28 的 8-K，上期已作为背景处理。其余上述公司最新申报均不晚于 2026-12-23。波士顿科学收购 Penumbra 仍处交割前阶段，本期没有新的交割披露。SEC 全文检索 neurovascular / thrombectomy / flow diverter 在 2026-12-27 至 2026-12-29 返回 0 条。心玮医疗科创板申请受理见第 1 条。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-25</strong>。本次未完成按神经血管产品过滤的穷尽召回检索，不能据此写成已确认无神经介入召回。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“神经介入、颅内、取栓、动脉瘤、血流导向、赛诺医疗、心玮”检索 2026-12-27 至 2026-12-29，返回 0 条。港交所最新公告列表生成时间为 <strong>2026-12-29 21:01（Asia/Shanghai）</strong>。心玮医疗的两份公告见第 1 条。微创脑科学在该列表中未见新的神经介入产业公告。</li>
+<li><strong>行业媒体</strong>：Endovascular Today RSS 最新相关条目为 2026-12-28 的 InspireMD 原研 CGuard 转述，上期已作背景。MedTech Dive RSS 最新仍为 2026-12-23。NeuroNews International RSS 最新条目仍为 2026-12-18。MassDevice、Fierce Medtech、Business Wire 与 GlobeNewswire 订阅返回 403，这些站点未能直接逐篇核验，已用 Google News、公司页面、SEC、FDA 和交易所公告交叉补充。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-22 至 2026-12-28 的已交付日报和去重记录，无缺失。上期窗口止于 2026-12-28 08:11 EST，本期窗口始于 2026-12-28 08:03 EST，两段窗口重叠约 8 分钟。心玮医疗 2026-12-24 的辅导验收已在 2026-12-27 作为背景记录；本期受理是后续新节点，不是同一事件的重复推送。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）心玮医疗科创板申请获受理，是辅导验收之后的申报节点，披露了拟发行股数上限和募投项目拟投入金额，但发行价格、最终募资额和审核结果都还没有。后续更有信息量的指标是：上交所是否发出问询、审核状态是否变化，以及是否出现注册或发行安排。同期 FDA 周度摘录尚未出现新的神经介入或卒中影像 AI 决定，波士顿科学收购 Penumbra 也没有新的交割披露。</p>
+<h2>下一步阅读提示</h2>
+<p>如果只记一件事：为什么“科创板 IPO 获受理”不能写成心玮医疗已经完成 A 股融资？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-28）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-28</link>
