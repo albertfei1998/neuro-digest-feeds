@@ -5,9 +5,60 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:09:24 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:02:50 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2026-12-30）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-30</link>
+      <guid isPermaLink="false">ai-medtech-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 20:57:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天没有需要作为主事件展开的新监管决定、新融资交割或新的关键临床结果。窗口内能看到的相关公开信息，主要是对已经交付过的事项的后续转述：心玮医疗科创板 A 股发行申请获上交所受理，已在 2026-12-29 日报作为主事件记录；InspireMD 原研 CGuard 的 CAS 补充批准，已在 2026-12-28 作为背景记录。
+
+与你有关的一点是：这些转述没有把“受理”推进到审核通过或发行完成，也没有把 12 月 23 日的 FDA 决定变成窗口内的新决定。建议先看下方排除说明，确认哪些标题只是旧事重提。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2026-12-30<br>
+执行时间：2026-12-30 07:57（America/New_York，EST，UTC-5）；对应 2026-12-30 20:57（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2026-12-29 07:57 至 2026-12-30 07:57（America/New_York，EST，UTC-5）；对应 2026-12-29 20:57 至 2026-12-30 20:57（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天没有需要作为主事件展开的新监管决定、新融资交割或新的关键临床结果。窗口内能看到的相关公开信息，主要是对已经交付过的事项的后续转述：心玮医疗科创板 A 股发行申请获上交所受理，已在 2026-12-29 日报作为主事件记录；InspireMD 原研 CGuard 的 CAS 补充批准，已在 2026-12-28 作为背景记录。</p>
+<p>与你有关的一点是：这些转述没有把“受理”推进到审核通过或发行完成，也没有把 12 月 23 日的 FDA 决定变成窗口内的新决定。建议先看下方排除说明，确认哪些标题只是旧事重提。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<h3>窗口内相关报道核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>心玮医疗科创板受理的后续转述</strong>：2026-12-29 日报已记录，上交所项目记录的申请日期为 2026-12-28 22:46:46，更新时间为 2026-12-28 22:50:00，接口未标注时区。本期复查同一项目：<code>updateDate</code> 仍为 <strong>20261228225000</strong>，<code>auditApplyDate</code> 仍为 <strong>20261228224646</strong>，<code>currStatus</code> 仍为 <strong>1</strong>，<code>planIssueCapital</code> 仍为 <strong>5.08</strong>。未见问询、审核通过、注册或发行完成的状态变化。港交所最近公告列表覆盖至 <strong>2026-12-30 20:57（Asia/Shanghai）</strong>，心玮医疗（06609）在该列表中最新相关公告仍是 2026-12-29 19:16 的受理公告和 19:23 的申报稿预先披露，列表未注明时区。巨潮资讯收录的“海外监管公告A股招股说明书预披露”时间为 <strong>2026-12-29 19:34:08（Asia/Shanghai）</strong>，对应 <strong>2026-12-29 06:34 EST</strong>，早于本期窗口起点。其后媒体稿，包括 2026-12-30 的解读文章，是对已受理申请的转述，不是新的资本节点。</li>
+<li><strong>InspireMD 原研 CGuard</strong>：FDA 补充批准 P240029/S003 的决定日为 <strong>2026-12-23</strong>，公司于 <strong>2026-12-28</strong> 宣布。2026-12-28 已作为背景记录，2026-12-29 记为后续媒体转述。本期 Endovascular Today 最新相关条目仍为 2026-12-28 14:02:03 GMT 的该批准稿。12 月 29 日至 30 日的媒体标题继续转述同一批准，没有新的 FDA 决定或新的公司 8-K。SEC 上 InspireMD 最新文件仍是 2026-12-28 受理的 8-K（acceptanceDateTime 2026-12-28T13:05:25.000Z）。</li>
+<li><strong>Philips Allura / Azurion</strong>：NeuroNews International 于 <strong>2026-12-30 11:22:25 +0000</strong>（<strong>06:22 EST</strong>，落在本期窗口内）刊出更新使用说明的报道。稿件写明，这对应 FDA 于 <strong>2026-12-22</strong> 分享的早期警示，原始警示早于本期窗口。2026-12-28 日报已记录两则 Early Alert 分别标为 12/21/2026 和 12/22/2026。本期不作为新事件。</li>
+<li><strong>Boston Scientific / Penumbra</strong>：欧盟附条件批准的决定日为 <strong>2026-12-18</strong>。AD HOC NEWS 在 2026-12-29 01:05:36 GMT 的再报道不是新的监管决定。Penumbra 最新 SEC 文件仍为 2026-12-23 的 Form 425；Boston Scientific 最新文件仍为 2026-12-07 的 8-K。未见交割完成的新披露。此前文件提到股东对价选择可在不晚于 2026-12-29 开始，这是已披露安排的时间节点，不是本期新公告。</li>
+<li><strong>Penumbra THUNDER / THUNDERBOLT</strong>：scanx.trade 条目时间为 2026-12-28 14:34:21 GMT。原始新闻稿日期为 2026-07-22，上期已排除。</li>
+<li><strong>Stryker 证券集体诉讼相关律师公告</strong>：涉及 Inari 相关披露争议，不是神经介入产品的监管、临床或商业化新事件，不纳入。</li>
+<li><strong>华科精准科创板相关报道</strong>：公开描述指向神经外科设备和颅内电极等，不属于本期神经介入器械或卒中影像 AI 的监测主范围，且不是已完成融资。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 仍为 <strong>Mon, 28 Dec 2026 10:29:40 GMT</strong>（05:29 EST）；<code>pma.zip</code> 仍为 <strong>Mon, 28 Dec 2026 10:29:35 GMT</strong>。摘录中最新决定日仍为 510(k) <strong>2026-12-23</strong>、PMA <strong>2026-12-24</strong>。PMA 中与颈动脉相关、且已处理的记录仍是 InspireMD P240029/S003（决定日 2026-12-23）。De Novo 数据库页面显示 “Page Last Updated: 12/28/2026”；按决定日 2026-11-01 至 2026-12-30 检索，最新决定日仍为 <strong>12/18/2026</strong>，为木糖嗪检测相关项目，不是神经介入器械。openFDA 510(k) 对近期决定日检索返回无匹配；openFDA PMA 的 last_updated 仍为 <strong>2026-12-14</strong>，滞后于官方周度摘录。官方摘录尚未覆盖到本期执行日，因此不能把“摘录中无更新”写成 FDA 在 12 月 29–30 日一定没有作出任何决定。</li>
+<li><strong>突破性器械认定</strong>：已打开 FDA Breakthrough Devices Program 介绍页，未见窗口内新的神经介入认定名单。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻页，并检索 Avicenna.AI 相关页面。未见窗口内可核验的新 FDA 决定、融资或关键临床结果首次披露。Brainomix 新闻页可见的较新日期包括 2026-12-17 和 2026-12-21，均早于窗口。Aidoc 新闻页较新条目为 2026-11-30。</li>
+<li><strong>机械取栓 / 导管 / FD</strong>：已查公司新闻页、Endovascular Today、NeuroNews、SEC 和交易所公告。Penumbra 新闻页未见窗口内新的神经取栓产品公告。Stryker 新闻列表较新相关条目为 2026-12-10 的 Amplified IVL 510(k)，属血管内碎石，不是本期神经介入新事件。Medtronic 新闻页较新条目为 2026-12-17 的冠脉及外周钙化产品组合，以及 2026-12-14 完成收购 Contego Medical，均早于窗口且已超出本期新增口径。Terumo Neuro 新闻页返回 404，该公司页面未能直接核验。</li>
+<li><strong>神经介入机器人</strong>：已查 XCath、Robocath 页面，并检索 Stereotaxis 与 endovascular robot。Stereotaxis 最新 SEC 文件为 2026-12-14 的 Form 4。未见窗口内机器人辅助神经介入或远程血管内操作的新监管、融资或首次人体结果。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 数据时间戳为 <strong>2026-12-29T10:00:05</strong>，具体时区未在该字段标明。按最近更新日期查看的记录中，可见 2026-12-29 的登记更新，例如 Stryker Neurovascular 的 Surpass Elite with GUARDian 血流导向装置研究 NCT06872684 仍为招募中。这些是登记信息更新，不是结果首次披露，也不构成关键性试验结果发布。PubMed 按录入日检索到的条目，出版日期并不都落在本期窗口，且未见可作为产业主事件的新关键试验结果。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、InspireMD、Stryker、Medtronic、Stereotaxis、Merit Medical、Microbot 的 SEC 提交记录。窗口内未见这些公司新的并购交割、完成融资或新的重大 8-K。心玮医疗科创板项目状态未变，仍是已受理、未完成发行。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“神经介入、颅内、取栓、动脉瘤、血流导向、赛诺医疗”检索 2026-12-28 至 2026-12-30，返回 0 条；“心玮”返回 1 条，即上述 2026-12-29 的招股说明书预披露海外监管公告。港交所列表中，微创脑科学（02172）最近一条仍是 2026-12-24 21:18 的持续关连交易公告，早于窗口。国家药监局送达信息页面本次返回 412，未能逐条打开 2026-12-29 的医疗器械批准证明文件送达列表，因此不能写成已完成 NMPA 当日清单的穷尽核验。检索摘要未显示 12 月 30 日新的送达列表。</li>
+<li><strong>召回</strong>：openFDA 器械召回接口 last_updated 为 <strong>2026-12-25</strong>。默认列表未按神经血管过滤成功，不能据此写成已完成神经介入召回的穷尽阴性检索。Philips Allura / Azurion 见排除说明。</li>
+<li><strong>行业媒体</strong>：Endovascular Today RSS 最新相关条目仍为 2026-12-28 的 InspireMD 原研 CGuard 转述。MedTech Dive RSS 最新仍为 2026-12-23。NeuroNews International RSS 最新相关条目为 2026-12-30 的 Philips 更新使用说明，原始警示日期为 2026-12-22。MassDevice、Fierce Medtech、Business Wire 与 GlobeNewswire 订阅返回 403，这些站点未能直接逐篇核验，已用 Google News、公司页面、SEC、FDA 和交易所公告交叉补充。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-23 至 2026-12-29 的已交付日报和去重记录，无缺失。上期窗口止于 2026-12-29 08:03 EST，本期窗口始于 2026-12-29 07:57 EST，两段窗口重叠约 6 分钟。重叠段内没有需要补记的新主事件。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）本期没有新的监管许可、完成融资或关键试验结果可改变判断。心玮医疗仍停在科创板申请已受理、申报稿已预先披露的阶段，后续更有信息量的是审核状态是否变化。InspireMD 原研 CGuard 的 CAS 补充批准和波士顿科学收购 Penumbra 的欧盟附条件批准，都不是本期新决定，也还没有新的交割披露。FDA 周度摘录仍停在 12 月 28 日更新，后续应继续核对摘录是否补入更晚的决定日。</p>
+<h2>下一步阅读提示</h2>
+<p>如果只记一件事：为什么今天出现的心玮医疗和 CGuard 新闻标题，不能算作过去 24 小时的新产业事件？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2026-12-29）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2026-12-29</link>
