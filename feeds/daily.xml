@@ -5,9 +5,69 @@
     <link>https://github.com/albertfei1998/neuro-digest-feeds</link>
     <description>个人整理的神经介入、卒中影像AI与相关 MedTech 产业动态日报全文订阅源。内容来自公开信息的监测整理，不是官方期刊，也不代表 FDA 或其他监管机构。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:09:04 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 21:05:14 +0800</lastBuildDate>
     <atom:link href="https://github.com/albertfei1998/neuro-digest-feeds/raw/main/feeds/daily.xml" rel="self" type="application/rss+xml"/>
     <generator>neuro-digest-feeds</generator>
+    <item>
+      <title>神经介入AI与MedTech产业日报（2027-01-02）</title>
+      <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2027-01-02</link>
+      <guid isPermaLink="false">ai-medtech-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 21:04:00 +0800</pubDate>
+      <description>过去24小时未核实到符合筛选标准的重大新增产业事件。
+
+今天是周六，仍在元旦假期后的周末。窗口内能核对到的相关公开信息，主要是旧事的再次报道：多家印度媒体在 1 月 1 日至 2 日再次写到 Gravity Medical Technology 的 Supernova 取栓支架获得欧盟 CE 标志。这张 CE 标志已在 2026-12-24 日报作为主事件记录，这次没有新的证书编号、签发决定或美国 FDA 决定。另有两篇 1 月 2 日的卒中试验介绍，对应的是 2026-12-29 已在 ClinicalTrials.gov 首次发布、目前尚未开始招募的 III 期登记，不是试验结果。
+
+与你有关的一点是：这些内容容易被读成“今天又有新认证或新试验”，但它们没有带来新的上市许可、完成融资或首次披露的关键结果。建议先看下方概念，分清“再次报道 / 试验登记”和“新的产业事件”，再看排除说明。</description>
+      <content:encoded><![CDATA[
+<h1>神经介入AI与MedTech产业日报</h1>
+<p>日期：2027-01-02<br>
+执行时间：2027-01-02 08:04（America/New_York，EST，UTC-5）；对应 2027-01-02 21:04（Asia/Shanghai，CST，UTC+8）<br>
+监测区间：2027-01-01 08:04 至 2027-01-02 08:04（America/New_York，EST，UTC-5）；对应 2027-01-01 21:04 至 2027-01-02 21:04（Asia/Shanghai，CST，UTC+8）</p>
+<h2>今日概览（约1分钟）</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<p>今天是周六，仍在元旦假期后的周末。窗口内能核对到的相关公开信息，主要是旧事的再次报道：多家印度媒体在 1 月 1 日至 2 日再次写到 Gravity Medical Technology 的 Supernova 取栓支架获得欧盟 CE 标志。这张 CE 标志已在 2026-12-24 日报作为主事件记录，这次没有新的证书编号、签发决定或美国 FDA 决定。另有两篇 1 月 2 日的卒中试验介绍，对应的是 2026-12-29 已在 ClinicalTrials.gov 首次发布、目前尚未开始招募的 III 期登记，不是试验结果。</p>
+<p>与你有关的一点是：这些内容容易被读成“今天又有新认证或新试验”，但它们没有带来新的上市许可、完成融资或首次披露的关键结果。建议先看下方概念，分清“再次报道 / 试验登记”和“新的产业事件”，再看排除说明。</p>
+<h2>今日需要分清的一个概念</h2>
+<p><strong>媒体在窗口内再次报道一件旧事，或者介绍一项已经登记但尚未开始的试验，都不等于本期出现了新的监管决定或研究结果。</strong></p>
+<p>临床注册不等于研究结果。ClinicalTrials.gov 上的首次发布日期，记录的是研究登记公开的时间，不是入组开始，也不是主要终点结果公布。CE 标志也不等于美国 FDA 的 510(k) clearance、De Novo authorization 或 PMA approval。</p>
+<h2>重要动态</h2>
+<p>过去24小时未核实到符合筛选标准的重大新增产业事件。</p>
+<h3>窗口内相关报道核验与排除（不计入本期新事件）</h3>
+<ul>
+<li><strong>Gravity Medical Technology / Supernova 欧盟 CE 标志的再次报道</strong>：Google News 与 Bing News 在本期窗口内收录了多篇印度媒体稿，包括 NewsBytes 条目时间 <strong>Sat, 02 Jan 2027 01:48:54 GMT</strong>（<strong>2027-01-01 20:48 EST</strong>）、Mathrubhumi English <strong>Sat, 02 Jan 2027 07:03:07 GMT</strong>（<strong>2027-01-02 02:03 EST</strong>）、OC Academy <strong>Sat, 02 Jan 2027 04:41:23 GMT</strong>（<strong>2027-01-01 23:41 EST</strong>）、informeia.com <strong>Sat, 02 Jan 2027 10:58:54 GMT</strong>（<strong>2027-01-02 05:58 EST</strong>）。Bing News 另列出 The Times of India 标题，时间为 <strong>Fri, 01 Jan 2027 17:36:00 GMT</strong>（<strong>12:36 EST</strong>）。这些时间都落在本期监测区间内。标题仍是该取栓支架获得欧洲 CE 标志，并复述既有试验中的血流恢复比例。公司新闻稿首次公开时间为 <strong>2026-12-23 22:45 GMT（17:45 EST）</strong>，已在 2026-12-24 日报作为主事件报道；NeuroNews International 在 <strong>2026-12-31 16:14:57 GMT</strong> 的再报道已在 2027-01-01 日报排除。本期这些报道没有新的证书编号、CE 决定日期、FDA 决定或可核验的销售数字，按近 7 日去重不重复计入。CE 标志不等于 FDA 上市许可。</li>
+<li><a href="https://neuronewsinternational.com/gravity-lands-ce-mark-for-supernova-stent-retriever/">https://neuronewsinternational.com/gravity-lands-ce-mark-for-supernova-stent-retriever/</a></li>
+<li><a href="https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms">https://timesofindia.indiatimes.com/india/aiims-led-indian-trial-helps-stroke-device-secure-european-certification/articleshow/137237081.cms</a></li>
+<li><strong>TIMELESS-TNT 与 NORDLIGHT 的试验登记介绍</strong>：Witfire 页面的 article:published_time 分别为 <strong>2027-01-02T10:20:00+00:00</strong>（<strong>05:20 EST</strong>）和 <strong>2027-01-02T09:25:00+00:00</strong>（<strong>04:25 EST</strong>），落在本期窗口内。Bing News 对这两条的收录时间为 <strong>Fri, 01 Jan 2027 22:31:00 GMT</strong>（<strong>17:31 EST</strong>），也在窗口内，但与页面标注的发布时间不一致，具体以页面元数据为准，并保留这一差异。文章本身写明，两项记录都是 <strong>2026-12-29</strong> 首次发布在 ClinicalTrials.gov，当时距文章日期已有数日。</li>
+<li>TIMELESS-TNT，NCT08016840：官方标题为 Tenecteplase for the Treatment of Acute Stroke in the Late Time Window Before Inter-hospital Transfer for Thrombectomy: a Randomized Controlled Trial。状态为 NOT_YET_RECRUITING，首次发布日期 <strong>2026-12-29</strong>，预计开始 <strong>2027-04</strong>，预计样本量 <strong>592</strong>，阶段 PHASE3，申办方 Fondation Ophtalmologique Adolphe de Rothschild。这是药物辅助取栓路径的登记，不是结果。</li>
+<li>NORDLIGHT，NCT08018075：官方标题为 NORDLIGHT: A Nordic Weekly-Period Randomised Trial of Intra-Arterial Alteplase After Successful Endovascular Thrombectomy。状态为 NOT_YET_RECRUITING，首次发布日期 <strong>2026-12-29</strong>，预计开始 <strong>2027-09-01</strong>，预计样本量 <strong>950</strong>，阶段 PHASE3，申办方 Region Skane。同样是登记，不是结果。</li>
+<li>两项登记的首次发布日期早于本期窗口，且此前日报未将其作为主事件。即使本期媒体首次介绍，也不把窗口外已经公开的登记改记为本期新事件。临床注册不等于研究结果。</li>
+<li><a href="https://clinicaltrials.gov/study/NCT08016840">https://clinicaltrials.gov/study/NCT08016840</a></li>
+<li><a href="https://clinicaltrials.gov/study/NCT08018075">https://clinicaltrials.gov/study/NCT08018075</a></li>
+<li><a href="https://thewitfire.in/timeless-tnt-trial-tenecteplase-late-window-before-inter-hospital-transfer-thrombectomy-592-patients-rothschild-foundation-paris-nct08016840/">https://thewitfire.in/timeless-tnt-trial-tenecteplase-late-window-before-inter-hospital-transfer-thrombectomy-592-patients-rothschild-foundation-paris-nct08016840/</a></li>
+<li><a href="https://thewitfire.in/nordlight-trial-intra-arterial-alteplase-after-thrombectomy-950-patients-weekly-period-randomised-region-skane-sweden-choice-2-nct08018075/">https://thewitfire.in/nordlight-trial-intra-arterial-alteplase-after-thrombectomy-950-patients-weekly-period-randomised-region-skane-sweden-choice-2-nct08018075/</a></li>
+<li><strong>微创医疗创始人辞任的旧稿再出现</strong>：Google News 条目时间为 <strong>Sat, 02 Jan 2027 11:48:57 GMT</strong>（<strong>2027-01-02 06:48 EST</strong>），标题为“停牌55天后，微创医疗创始人常兆华辞任董事，12.58亿租赁疑云待解”。Bing News 对同一标题的较早条目时间为 <strong>Mon, 26 Oct 2026 03:30:00 GMT</strong>。已打开的相关报道显示，常兆华辞任董事及董事会主席、Jonathan W. Chen 出任执行董事和首席执行官，相关变动自 2026 年 10 月生效。这是 2026 年 10 月的公司治理事项，不是本期新发生的人事或重组决定，也不构成神经介入产品的新监管、融资或临床结果。因此不计入本期新事件。</li>
+<li><strong>Boston Scientific 与 Watchman FLX 的评论</strong>：Simply Wall St 条目时间为 <strong>Fri, 01 Jan 2027 13:09:35 GMT</strong>（<strong>08:09 EST</strong>），落在本期窗口内。内容讨论 Watchman FLX 器械移除及估值评论。Watchman FLX 是左心耳封堵器械，不是神经血管介入器械。Boston Scientific 的 SEC 最新文件仍为 2026-12-07 的 8-K，未见收购 Penumbra 交割完成的新披露。因此不计入本期重大新增产业事件。</li>
+</ul>
+<h2>其他领域监测结果</h2>
+<ul>
+<li><strong>FDA 510(k) / De Novo / PMA</strong>：已查官方摘录，未在摘录中发现窗口内新的神经介入或卒中影像 AI 决定。官方 510(k) 摘录 <code>pmn96cur.zip</code> 与 <code>pmnlstmn.zip</code> 的 Last-Modified 仍为 <strong>Mon, 28 Dec 2026 10:29:40 GMT</strong>；<code>pma.zip</code> 仍为 <strong>Mon, 28 Dec 2026 10:29:35 GMT</strong>。摘录中最新决定日仍为 510(k) <strong>2026-12-23</strong>、PMA <strong>2026-12-24</strong>。De Novo 数据库页面仍显示 “Page Last Updated: 12/28/2026”。按决定日检索 De Novo 时，返回结果把起止日期对调，并显示无记录，因此这次网页检索不能单独当作穷尽结论。510(k) 与 PMA 的交互检索提交遇到 Challenge Validation，未能取得结果页。openFDA 510(k) 与 PMA 的 last_updated 仍为 <strong>2026-12-14</strong>。官方摘录尚未更新到本期执行日，因此不能把“摘录中无更新”写成 FDA 在 12 月 29 日至 1 月 2 日一定没有作出任何决定。</li>
+<li><strong>突破性器械认定</strong>：FDA Breakthrough Devices Program 页面本次返回 401，未能打开。公开公司新闻和已取得的行业媒体订阅中，未见窗口内新的神经介入突破性器械认定公告。FDA 不实时公开全部尚未上市的认定，未主动公告的认定无法核验。</li>
+<li><strong>卒中影像 AI</strong>：已打开 Viz.ai、RapidAI、Aidoc、Brainomix 新闻或内容页。Viz.ai 可见较新日期仍为 2026-11-16。RapidAI 可见较新日期仍为 2026-11-02。Aidoc 可见较新日期仍为 2026-11-30。Brainomix 可见较新日期仍为 2026-12-17。Avicenna.AI 新闻路径返回 404。未见窗口内可核验的新 FDA 决定、融资或关键临床结果首次披露。</li>
+<li><strong>机械取栓 / 导管 / FD</strong>：已查公司新闻页、Endovascular Today、NeuroNews 和 SEC。Penumbra 新闻页未见 12 月下旬之后新的神经取栓产品公告。Stryker 新闻页可见较新相关条目仍为 2026-12-10 的 Amplified IVL，属血管内碎石，不是本期神经介入新事件。Medtronic 新闻页较新条目仍为 2026-12-17。Boston Scientific 新闻页较新新闻稿日期仍为 2026-12-02。Terumo Neuro 新闻路径返回 404。MicroVention 媒体中心返回 404。Balt 新闻页 SSL 连接失败。InspireMD 投资者新闻页返回 403。Gravity 新闻页返回内容过短，未能列出新闻。Route 92 Medical 新闻页较新条目仍为 2026-11-23。Imperative Care 新闻页较新条目仍为 2026-12-17。Endovascular Today RSS 最新相关条目仍为 2026-12-28 的 InspireMD 原研 CGuard 转述。该 FDA 批准不是本期新事件。</li>
+<li><strong>神经介入机器人</strong>：XCath 首页可见较新条目仍为 2026-10-08 的 TAP 接纳和 2026-09-10 的突破性器械认定。Robocath 打开的页面未列出窗口内新公告。Stereotaxis 投资者页证书主机名不匹配，未能打开；其 SEC 最新文件仍为 2026-12-14 的 Form 4。未见窗口内新的机器人商业化、融资或监管决定。</li>
+<li><strong>关键临床试验</strong>：ClinicalTrials.gov API 数据时间戳仍为 <strong>2026-12-29T10:00:05</strong>，具体时区未在该字段标明，滞后于本期执行日。按最近更新、首次登记和结果首次发布日期检索相关关键词，在 2026-12-31 至 2027-01-02 返回 0。这不能排除数据库尚未更新的记录。另核对到 TIMELESS-TNT 与 NORDLIGHT 的首次发布日期为 2026-12-29，见上方排除说明。PubMed 按出版日期检索到的近期条目包括综述和机制研究，未见可作为产业主事件的新关键器械或影像 AI 试验结果首次披露。</li>
+<li><strong>融资并购</strong>：已查 Penumbra、Boston Scientific、InspireMD、Stryker、Medtronic、Stereotaxis、Merit Medical 的 SEC 提交记录。窗口内未见这些公司新的并购交割、完成融资或新的重大 8-K。Penumbra 最新文件仍为 2026-12-23 的 Form 425；Boston Scientific 最新文件仍为 2026-12-07 的 8-K；InspireMD 最新文件仍为 2026-12-28 的 8-K。SEC 当前 8-K 订阅的最新条目仍为 <strong>2026-12-31 17:28:55 EST</strong>，当前 425 订阅的最新条目仍为 <strong>2026-12-31 17:24:11 EST</strong>。未见波士顿科学收购 Penumbra 交割完成的新披露。欧盟委员会 M.12355 案件页本次返回 503，未能重新读取案件阶段。</li>
+<li><strong>中国相关披露</strong>：巨潮资讯按“心玮、神经介入、颅内、取栓、动脉瘤、血流导向、微创脑”检索 2026-12-31 至 2027-01-02，返回 0 条。“赛诺医疗”返回 2026-12-31 的股东会决议及法律意见书，早于本期窗口，且此前已排除。上交所心玮医疗项目查询本次返回 0 行，未能重新读取审核状态。港交所最新列表生成时间为 <strong>2027-01-02 09:15（Asia/Shanghai）</strong>，列表最新条目仍为 <strong>31/12/2026 22:58</strong>，其中微创医疗、微创脑科学的可见公告仍是 12 月 31 日事项，早于本期窗口。国家药监局页面本次仍返回 412，因此不能写成已完成 NMPA 当日清单的穷尽核验。心玮医疗科创板申请此前已记录为受理，受理不等于审核通过，也不等于发行完成。</li>
+<li><strong>召回</strong>：FDA 召回与早期警示页面已打开，页面标注 “Content current as of: 12/29/2026”，较新条目仍为 12/29/2026 的 WATCHMAN FLX，属左心耳封堵，不是神经血管介入器械，且日期早于本期窗口。openFDA 器械召回接口 last_updated 为 <strong>2026-12-31</strong>，按启动日期排序的近期记录仍主要是 2026-12-10 的 PICC 导丝等，未见神经血管产品的新召回。未完成按神经血管产品代码的穷尽过滤。</li>
+<li><strong>行业媒体</strong>：Endovascular Today RSS 最新相关条目仍为 2026-12-28。MedTech Dive RSS 最新仍为 2026-12-23。NeuroNews International RSS 最新相关条目仍为 2026-12-31 的 Gravity CE 标志再报道。MassDevice、Fierce Medtech、Business Wire 与 GlobeNewswire 订阅本次返回 403。PR Newswire 健康类订阅已打开，窗口内条目未见神经介入器械或卒中影像 AI 的新产业事件。</li>
+<li><strong>近 7 日去重</strong>：已查阅 2026-12-26 至 2027-01-01 的已交付日报，以及相应去重记录。上期窗口止于 2027-01-01 08:07 EST，本期窗口始于 2027-01-01 08:04 EST，两段窗口重叠约 3 分钟。重叠段未见需要另计的新主事件。</li>
+</ul>
+<h2>今日投资观察</h2>
+<p>（以下为分析判断，不构成投资建议或收益承诺）本期没有新的监管许可、完成融资或关键试验结果。窗口内主要是 Supernova 欧盟 CE 标志的再次报道，以及两项 2026-12-29 已登记、尚未招募的卒中试验介绍；后者是注册，不是结果。分析判断：不宜把旧事项的再传播当成新催化。后续看 FDA 摘录是否补入更晚决定，以及波士顿科学收购 Penumbra 是否披露交割。</p>
+<h2>下一步阅读提示</h2>
+<p>如果只记一件事：为什么 1 月 2 日再次出现的 Supernova CE 标志报道，以及介绍 TIMELESS-TNT、NORDLIGHT 登记的文章，都不算今天过去 24 小时的重大新增产业事件？</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>神经介入AI与MedTech产业日报（2027-01-01）</title>
       <link>https://github.com/albertfei1998/neuro-digest-feeds/blob/main/feeds/daily.xml#ai-medtech-2027-01-01</link>
